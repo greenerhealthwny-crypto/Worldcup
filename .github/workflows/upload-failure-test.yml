@@ -1,0 +1,29 @@
+name: Upload failure test (temporary)
+# One-off live test: runs the real "Commit if anything changed" step from recall-radar.yml
+# with a read-only token, so GitHub rejects every push. Expected result: 3 attempts, then failure.
+on:
+  push:
+    branches: [claude/upload-failure-test]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract the real upload step
+        run: |
+          python3 -m pip install --quiet pyyaml
+          python3 - <<'PY'
+          import yaml
+          w = yaml.safe_load(open(".github/workflows/recall-radar.yml"))
+          step = next(s for s in w["jobs"]["refresh"]["steps"] if s.get("name") == "Commit if anything changed")
+          open("/tmp/upload_step.sh", "w").write(step["run"])
+          print(step["run"])
+          PY
+      - name: Make a data change
+        run: echo '{"test":true}' > recall/data/news.json
+      - name: Run the real upload step (expected to fail)
+        shell: bash
+        run: bash /tmp/upload_step.sh
