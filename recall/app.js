@@ -5,6 +5,30 @@
   var MONTHS_LONG = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var $ = function (s, el) { return (el || document).querySelector(s); };
 
+  /* ---------- visit counter (GoatCounter: free, no cookies, no personal data)
+     Set this to your GoatCounter code (the "recall-radar" part of recall-radar.goatcounter.com).
+     Left empty, nothing is loaded or counted. Page views are counted automatically; clicks on
+     anything with a data-track="name" attribute are counted as events. GoatCounter ignores
+     visits from localhost, so testing on your own computer doesn't add to the numbers. */
+  var GOATCOUNTER_CODE = '';
+  function track(name, title) {
+    if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+      window.goatcounter.count({ path: name, title: title || name, event: true });
+    }
+  }
+  if (/^[a-z0-9-]{2,50}$/.test(GOATCOUNTER_CODE)) {
+    var gc = document.createElement('script');
+    gc.async = true;
+    gc.src = 'https://gc.zgo.at/count.js';
+    gc.setAttribute('data-goatcounter', 'https://' + GOATCOUNTER_CODE + '.goatcounter.com/count');
+    document.head.appendChild(gc);
+    // One listener for the whole page, so cards drawn after load are counted too.
+    document.addEventListener('click', function (e) {
+      var el = e.target.closest && e.target.closest('[data-track]');
+      if (el) track(el.getAttribute('data-track'), (el.textContent || '').trim().slice(0, 100));
+    });
+  }
+
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -180,7 +204,7 @@
         (r.firm ? '<div class="mute">' + esc(r.firm) + '</div>' : '') +
         '<p class="reason"><strong>Why:</strong> ' + esc(r.reason.length > 260 ? r.reason.slice(0, 260) + '…' : r.reason) + '</p>' +
         (r.distribution ? '<div class="mute">Where: ' + esc(r.distribution) + '</div>' : '');
-      s += '<details><summary>What it does to the body</summary><dl>' +
+      s += '<details><summary data-track="open-biology">What it does to the body</summary><dl>' +
         '<dt>' + esc(h.type) + '</dt><dd>' + esc(h.biology) + '</dd>' +
         '<dt>Symptoms</dt><dd>' + esc(h.symptoms) + '</dd>' +
         '<dt>When symptoms start</dt><dd>' + esc(h.onset) + '</dd>' +
@@ -189,7 +213,7 @@
         (also.length ? '<dt>Also named in this notice</dt><dd>' + esc(also.join(', ')) + '</dd>' : '') +
         '</dl></details>';
       if (f) {
-        s += '<details><summary>Swap it for: crops with the same nutrients</summary>' +
+        s += '<details><summary data-track="open-swaps">Swap it for: crops with the same nutrients</summary>' +
           '<p class="mute" style="margin:.5rem 0 0">' + esc(f.label) + ' supply ' + esc(f.nutrients.join(', ')) +
           '. Pick a different brand or lot of anything on the recall, and wash, peel or cook produce as usual.</p><ul class="subs">' +
           f.substitutes.map(function (x) {
@@ -198,7 +222,7 @@
               '<br><span class="mute">' + esc(x.why) + '</span></li>';
           }).join('') + '</ul></details>';
       }
-      s += '<div class="row"><a class="btn ghost" href="' + esc(safeUrl(r.url)) + '" target="_blank" rel="noopener">Official notice</a></div></article>';
+      s += '<div class="row"><a class="btn ghost" data-track="official-notice-' + esc(r.source.toLowerCase()) + '" href="' + esc(safeUrl(r.url)) + '" target="_blank" rel="noopener">Official notice</a></div></article>';
       return s;
     }
 
@@ -230,7 +254,7 @@
       var ob = data.outbreaks || [];
       if (!ob.length) { obEl.hidden = true; return; }
       obEl.innerHTML = '<h3>Active CDC outbreak investigations</h3>' + ob.map(function (o) {
-        return '<a href="' + esc(safeUrl(o.url)) + '" target="_blank" rel="noopener">' + esc(o.title) + '</a>';
+        return '<a data-track="cdc-outbreak" href="' + esc(safeUrl(o.url)) + '" target="_blank" rel="noopener">' + esc(o.title) + '</a>';
       }).join('');
     }
 
@@ -285,7 +309,7 @@
       out.innerHTML = (list.length ? '' : '<div class="card mute">No articles on this topic right now.</div>') + list.map(function (a) {
         return '<article class="card article"><div class="meta">' + a.topics.map(function (t) { return '<span class="tag">' + esc(LABEL[t] || t) + '</span>'; }).join('') +
           '<span>' + esc(fmtDate(a.date)) + '</span><span>FreshPlaza</span></div>' +
-          '<h2><a href="' + esc(safeUrl(a.link)) + '" target="_blank" rel="noopener">' + esc(a.title) + '</a></h2>' +
+          '<h2><a data-track="freshplaza-article" href="' + esc(safeUrl(a.link)) + '" target="_blank" rel="noopener">' + esc(a.title) + '</a></h2>' +
           '<p class="mute">' + esc(a.summary) + '</p></article>';
       }).join('');
     }
@@ -330,7 +354,7 @@
       }).join('') + '</div>' : '<p class="mute">Little is harvested in the field this month. Look for storage crops (apples, potatoes, onions, squash), greenhouse greens and maple products at winter markets.</p>');
       if (soon.length) h += '<h3 class="sec">Starting in ' + MONTHS_LONG[next - 1] + '</h3><div class="grid">' + soon.map(function (c) { return tile(c); }).join('') + '</div>';
       h += '<p class="legend">Bars show Jan to Dec; green is harvest time and the outlined box is the month you picked. Windows are typical for the region and shift with weather, variety and greenhouses. Last month: ' + MONTHS_LONG[prev - 1] + '.</p>';
-      h += '<div class="row"><a class="btn ghost" href="' + esc(safeUrl(st.guide)) + '" target="_blank" rel="noopener">' + esc(st.name) + ' farm and agriculture guide</a></div></div>';
+      h += '<div class="row"><a class="btn ghost" data-track="state-guide-' + esc(state.toLowerCase()) + '" href="' + esc(safeUrl(st.guide)) + '" target="_blank" rel="noopener">' + esc(st.name) + ' farm and agriculture guide</a></div></div>';
       $('#list').innerHTML = h;
     }
   }

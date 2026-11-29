@@ -37,3 +37,12 @@ Site address once Pages is on: `https://greenerhealthwny-crypto.github.io/Worldc
 - Harvest windows are typical for each region. Weather, variety, elevation and greenhouses shift them, so the state guides have the final word.
 - The health text is general education based on food microbiology and FSMA preventive-controls references. It's not medical advice.
 - Hazard and food tags come from keyword rules, so an odd recall can be mis-tagged. The official notice link is always on the card.
+
+## Visit counter
+
+Recall Radar can count visits with [GoatCounter](https://www.goatcounter.com), which is free for small sites and doesn't use cookies or store personal data. It's off until you add a code:
+
+1. Sign up at goatcounter.com and pick a code, for example `recall-radar` (your dashboard is then `https://recall-radar.goatcounter.com`).
+2. In `recall/app.js`, set `var GOATCOUNTER_CODE = 'recall-radar';` and push.
+
+It counts page views on each tab, plus these clicks: `tab-*`, `open-biology`, `open-swaps`, `official-notice-fda` / `-usda`, `fda-live-check`, `fda-recalls-page`, `usda-recalls-page`, `cdc-outbreak`, `freshplaza-article` and `state-guide-<state>`. To count another link or button, give it `data-track="some-name"`. Visits from localhost aren't counted.
