@@ -290,11 +290,19 @@ def load(path, default):
 
 
 def save(path, obj):
+    """Write JSON atomically. On failure, remove the temp file and stop with a clear message."""
     tmp = path + ".tmp"
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(obj, f, indent=1, ensure_ascii=False)
-        f.write("\n")
-    os.replace(tmp, path)
+    try:
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(obj, f, indent=1, ensure_ascii=False)
+            f.write("\n")
+        os.replace(tmp, path)
+    except OSError as e:
+        try:
+            os.remove(tmp)
+        except OSError:
+            pass
+        sys.exit(f"could not write {path}: {e}")
 
 
 def run(name, fn, status, *args):
