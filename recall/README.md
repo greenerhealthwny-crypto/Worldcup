@@ -40,9 +40,6 @@ Site address once Pages is on: `https://greenerhealthwny-crypto.github.io/Worldc
 
 ## Visit counter
 
-Recall Radar can count visits with [GoatCounter](https://www.goatcounter.com), which is free for small sites and doesn't use cookies or store personal data. It's off until you add a code:
+Visits and clicks on every Worldcup site (the link page, Recall Radar, Magic 8 Ball and Daily Strategy Drill) are counted by the shared `counter.js` at the repo root, using [GoatCounter](https://www.goatcounter.com): free for small sites, no cookies, no personal data. It's off until you set `GOATCOUNTER_CODE` in `counter.js`.
 
-1. Sign up at goatcounter.com and pick a code, for example `recall-radar` (your dashboard is then `https://recall-radar.goatcounter.com`).
-2. In `recall/app.js`, set `var GOATCOUNTER_CODE = 'recall-radar';` and push.
-
-It counts page views on each tab, plus these clicks: `tab-*`, `open-biology`, `open-swaps`, `official-notice-fda` / `-usda`, `fda-live-check`, `fda-recalls-page`, `usda-recalls-page`, `cdc-outbreak`, `freshplaza-article` and `state-guide-<state>`. To count another link or button, give it `data-track="some-name"`. Visits from localhost aren't counted.
+Recall Radar's tracked clicks: `tab-*`, `open-biology`, `open-swaps`, `official-notice-fda` / `-usda`, `fda-live-check`, `fda-recalls-page`, `usda-recalls-page`, `cdc-outbreak`, `freshplaza-article` and `state-guide-<state>`. The link page tracks `link-<site>`. To count another link or button, give it `data-track="some-name"`.

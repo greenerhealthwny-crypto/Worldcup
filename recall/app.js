@@ -5,34 +5,7 @@
   var MONTHS_LONG = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var $ = function (s, el) { return (el || document).querySelector(s); };
 
-  /* ---------- visit counter (GoatCounter: free, no cookies, no personal data)
-     Set this to your GoatCounter code (the "recall-radar" part of recall-radar.goatcounter.com).
-     Left empty, nothing is loaded or counted. Page views are counted automatically; clicks on
-     anything with a data-track="name" attribute are counted as events. GoatCounter ignores
-     visits from localhost, so testing on your own computer doesn't add to the numbers. */
-  var GOATCOUNTER_CODE = '';
-  function track(name, title) {
-    // Counting is best-effort: a failure here must never affect the page.
-    try {
-      if (window.goatcounter && typeof window.goatcounter.count === 'function') {
-        window.goatcounter.count({ path: name, title: title || name, event: true });
-      }
-    } catch (e) { /* ignore */ }
-  }
-  if (/^[a-z0-9-]{2,50}$/.test(GOATCOUNTER_CODE)) {
-    var gc = document.createElement('script');
-    gc.async = true;
-    gc.src = 'https://gc.zgo.at/count.js';
-    gc.setAttribute('data-goatcounter', 'https://' + GOATCOUNTER_CODE + '.goatcounter.com/count');
-    // Ad blockers often block GoatCounter; if the script can't load, just skip counting.
-    gc.onerror = function () { if (gc.parentNode) gc.parentNode.removeChild(gc); };
-    try { document.head.appendChild(gc); } catch (e) { /* counting is optional */ }
-    // One listener for the whole page, so cards drawn after load are counted too.
-    document.addEventListener('click', function (e) {
-      var el = e.target.closest && e.target.closest('[data-track]');
-      if (el) track(el.getAttribute('data-track'), (el.textContent || '').trim().slice(0, 100));
-    });
-  }
+  // Visits and clicks are counted by ../counter.js (shared by all the Worldcup sites).
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
