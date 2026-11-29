@@ -1,0 +1,84 @@
+{
+ "_about": "Settings for the Greenerhealthlinktree page. update_links.py finds every live GitHub Pages site (each repo, plus each folder in a repo that has its own index.html) and lists it. Use 'overrides' to set a site's title, description, icon or section, or hide it. 'extra' adds links that aren't sites, like a PDF. Sites it finds that aren't in 'overrides' go under 'New sites' until you give them a section.",
+ "owner": "greenerhealthwny-crypto",
+ "page_title": "Greenerhealthlinktree",
+ "tagline": "Steven Jeanty · Modern Farmer · System Thinker",
+ "sections": [
+  "Food and farming",
+  "Play and think",
+  "Personal",
+  "New sites"
+ ],
+ "skip_folders": [
+  "tools",
+  "docs",
+  "tests",
+  "agent-team",
+  "node_modules"
+ ],
+ "overrides": {
+  "Worldcup/recall": {
+   "title": "Recall Radar",
+   "desc": "FDA food recalls explained, safer crop swaps, and what's in season from Florida to Maine.",
+   "icon": "🛡️",
+   "section": "Food and farming",
+   "order": 1,
+   "track": "link-recall-radar"
+  },
+  "recall-watch.html": {
+   "title": "Recall Watch",
+   "desc": "An iOS app prototype for food recall alerts.",
+   "icon": "📱",
+   "section": "Food and farming",
+   "order": 2,
+   "track": "link-recall-watch"
+  },
+  "Worldcup/8ball": {
+   "title": "Magic 8 Ball: Deep Talk",
+   "desc": "Shake the ball, get a deep question, and answer it together.",
+   "icon": "🎱",
+   "section": "Play and think",
+   "order": 1,
+   "track": "link-8ball"
+  },
+  "Worldcup/daily-strategy-drill": {
+   "title": "Daily Strategy Drill",
+   "desc": "10 minutes a day for logic, reasoning and strategy, plus an idea forge and a quiz.",
+   "icon": "♟️",
+   "section": "Play and think",
+   "order": 2,
+   "track": "link-strategy-drill"
+  },
+  "bad-intentions-tracker.": {
+   "title": "225 Pounds of Bad Intentions",
+   "desc": "A public 168 → 225 lb weight-gain tracker, synced daily from Apple Health.",
+   "icon": "🏋️",
+   "section": "Personal",
+   "order": 1,
+   "track": "link-bad-intentions"
+  },
+  "Worldcup": {
+   "hide": true
+  },
+  "Worldcup/food-watch": {
+   "hide": true
+  },
+  "Greenerhealthlinktree": {
+   "hide": true
+  },
+  "agency-agents": {
+   "hide": true
+  }
+ },
+ "extra": [
+  {
+   "key": "ag-bracket",
+   "title": "World Cup Agricultural Bracket",
+   "desc": "2026 World Cup countries, each paired with its signature crop. PDF.",
+   "icon": "⚽",
+   "section": "Food and farming",
+   "order": 3,
+   "url": "https://greenerhealthwny-crypto.github.io/Worldcup/wc-final.pdf"
+  }
+ ]
+}
