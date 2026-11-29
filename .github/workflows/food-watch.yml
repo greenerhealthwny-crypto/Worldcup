@@ -2,7 +2,10 @@ name: Food Watch daily refresh
 
 on:
   schedule:
-    - cron: "17 11 * * *"   # 11:17 UTC, about 6-7 am Eastern
+    # Every 12 hours: 00:17 and 12:17 UTC (about 7:17 pm and 7:17 am Eastern in winter).
+    # Each run rewrites the "updated" time, so it commits every time; that repo activity
+    # also keeps GitHub from pausing the schedule for inactivity.
+    - cron: "17 */12 * * *"
   workflow_dispatch: {}
 
 permissions:

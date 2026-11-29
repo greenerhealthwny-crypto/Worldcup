@@ -156,6 +156,7 @@ def from_openfda(days):
             "distribution": clean(r.get("distribution_pattern"))[:300],
             "states": states_in(r.get("distribution_pattern", "") + " " + r.get("state", "")),
             "date": iso_from_yyyymmdd(r.get("recall_initiation_date")) or iso_from_yyyymmdd(r.get("report_date")),
+            "reported": iso_from_yyyymmdd(r.get("report_date")),
             "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
         })
     return out
@@ -177,6 +178,7 @@ def from_fda_rss():
             "distribution": "",
             "states": states_in(text),
             "date": it["date"],
+            "reported": it["date"],
             "url": it["link"],
         })
     return out
@@ -206,6 +208,7 @@ def from_fsis(days):
             "distribution": clean(g("field_states"))[:300],
             "states": states_in(g("field_states")),
             "date": date,
+            "reported": date,
             "url": g("field_recall_url", "url") or "https://www.fsis.usda.gov/recalls",
         })
     return out
@@ -324,8 +327,9 @@ def merge(new_items, old_items, failed_sources, cutoff):
             by_id[it["id"]] = it
     for it in new_items:
         by_id[it["id"]] = it
-    keep = [it for it in by_id.values() if (it.get("date") or "9999") >= cutoff]
-    return sorted(keep, key=lambda x: x.get("date") or "", reverse=True)
+    when = lambda x: x.get("reported") or x.get("date") or ""  # noqa: E731
+    keep = [it for it in by_id.values() if (when(it) or "9999") >= cutoff]
+    return sorted(keep, key=when, reverse=True)
 
 
 def main():

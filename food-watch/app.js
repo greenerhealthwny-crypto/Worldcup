@@ -118,6 +118,13 @@
           return '<button data-g="' + k + '"' + (k === 'all' ? ' class="on"' : '') + '>' + esc(GROUPS[k].label) + '</button>';
         }).join('');
         bind(); renderOutbreaks(); render();
+        // The data refreshes every 12 hours. If it's older than 14, say so and ask FDA directly.
+        var age = (Date.now() - Date.parse(data.updated)) / 36e5;
+        if (!(age < 14)) {
+          var st = $('#stale'); st.hidden = false;
+          st.textContent = 'The saved recall list was last refreshed ' + ago(data.updated) + ', which is later than the usual 12-hour schedule. Checking FDA directly for newer recalls now.';
+          liveCheck.call($('#live'));
+        }
       })
       .catch(function (e) { out.innerHTML = '<div class="card err">Could not load recall data: ' + esc(e.message) + '</div>'; });
 
@@ -150,9 +157,10 @@
 
     function render() {
       statusEl.innerHTML = sourceStatus(data.sources, data.updated);
+      renderStats();
       var list = data.recalls.filter(matches);
       var region = regionOf(seasons, state);
-      var html = '<p class="mute">' + list.length + ' recall' + (list.length === 1 ? '' : 's') + ' in the last 120 days' +
+      var html = '<p class="mute">' + list.length + ' recall' + (list.length === 1 ? '' : 's') + ' published in the last 120 days' +
         (filters.mine ? ' that list ' + esc($('#state').selectedOptions[0].text) + ' or nationwide distribution' : '') + '.</p>';
       html += list.slice(0, shown).map(function (r) { return card(r, region); }).join('');
       if (list.length > shown) html += '<div class="row"><button class="btn ghost" id="more">Show 25 more</button></div>';
@@ -167,7 +175,7 @@
       var s = '<article class="card recall">' +
         '<div class="meta"><span class="tag ' + esc(h.severity) + '">' + esc(h.name) + '</span>' +
         '<span>' + esc(r.source) + (r.classification ? ' · ' + esc(r.classification) : '') + '</span>' +
-        '<span>' + esc(fmtDate(r.date)) + '</span>' + (r.live ? '<span class="tag">live</span>' : '') + '</div>' +
+        '<span>' + (r.reported ? 'Published ' + esc(fmtDate(r.reported)) : esc(fmtDate(r.date))) + '</span>' + (r.live ? '<span class="tag">live</span>' : '') + '</div>' +
         '<h2>' + esc(r.title || r.product) + '</h2>' +
         (r.firm ? '<div class="mute">' + esc(r.firm) + '</div>' : '') +
         '<p class="reason"><strong>Why:</strong> ' + esc(r.reason.length > 260 ? r.reason.slice(0, 260) + '…' : r.reason) + '</p>' +
@@ -192,6 +200,30 @@
       }
       s += '<div class="row"><a class="btn ghost" href="' + esc(safeUrl(r.url)) + '" target="_blank" rel="noopener">Official notice</a></div></article>';
       return s;
+    }
+
+    // Recall stats for the last 7 and 30 days, recalculated whenever data or the state changes.
+    function renderStats() {
+      var day = 864e5, now = Date.now();
+      var within = function (r, d) { var w = r.reported || r.date; return w && now - Date.parse(w) <= d * day; };
+      var all = data.recalls, d30 = all.filter(function (r) { return within(r, 30); });
+      var mine = d30.filter(function (r) { return (r.states || []).some(function (s) { return s === 'ALL' || s === state; }); });
+      var class1 = d30.filter(function (r) { return r.classification === 'Class I'; });
+      var counts = {};
+      d30.forEach(function (r) { counts[r.hazard] = (counts[r.hazard] || 0) + 1; });
+      var top = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; }).slice(0, 5);
+      var max = top.length ? counts[top[0]] : 1;
+      var stName = $('#state').selectedOptions[0] ? $('#state').selectedOptions[0].text : state;
+      var tile = function (n, label) { return '<div class="stat"><b>' + n + '</b><span>' + esc(label) + '</span></div>'; };
+      $('#stats').innerHTML = '<div class="stats">' +
+        tile(all.filter(function (r) { return within(r, 7); }).length, 'recalls, last 7 days') +
+        tile(d30.length, 'recalls, last 30 days') +
+        tile(class1.length, 'Class I (most serious), 30 days') +
+        tile(mine.length, 'sold in ' + stName + ' or nationwide, 30 days') +
+        '</div><h3 class="sec">Top reasons, last 30 days</h3>' +
+        (top.length ? top.map(function (k) {
+          return '<div class="hbar"><span>' + esc(clf.hazardByKey[k].name) + '</span><i style="width:' + Math.max(4, Math.round(counts[k] / max * 100)) + '%"></i><em>' + counts[k] + '</em></div>';
+        }).join('') : '<p class="mute">No recalls in the last 30 days.</p>');
     }
 
     function renderOutbreaks() {
@@ -220,11 +252,12 @@
               reason: x.reason_for_recall || '', firm: x.recalling_firm, classification: x.classification, status: x.status,
               distribution: (x.distribution_pattern || '').slice(0, 300), states: liveStates(x.distribution_pattern || ''),
               date: d8 ? d8.slice(0, 4) + '-' + d8.slice(4, 6) + '-' + d8.slice(6, 8) : null,
+              reported: x.report_date ? x.report_date.slice(0, 4) + '-' + x.report_date.slice(4, 6) + '-' + x.report_date.slice(6, 8) : null,
               url: 'https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts'
             }));
             added++;
           });
-          data.recalls.sort(function (a, b) { return (b.date || '').localeCompare(a.date || ''); });
+          data.recalls.sort(function (a, b) { return (b.reported || b.date || '').localeCompare(a.reported || a.date || ''); });
           btn.textContent = added ? added + ' new from FDA' : 'Up to date with FDA';
           render();
         })
