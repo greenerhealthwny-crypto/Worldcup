@@ -102,11 +102,11 @@ def discover(cfg, repos_arg, token):
 
 
 def build(cfg, candidates, previous):
-    over = cfg.get("overrides", {})
+    over = {k.lower(): v for k, v in cfg.get("overrides", {}).items()}  # repo names are case-insensitive
     prev = {s["key"]: s for s in previous}
     sites, notes = [], []
     for key, url in candidates:
-        o = over.get(key, {})
+        o = over.get(key.lower(), {})
         if o.get("hide"):
             continue
         status, text = http_get(url)
