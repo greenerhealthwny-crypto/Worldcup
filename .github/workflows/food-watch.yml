@@ -1,4 +1,4 @@
-name: Food Watch daily refresh
+name: Food Watch refresh (every 12 hours)
 
 on:
   schedule:
@@ -34,6 +34,6 @@ jobs:
           git config user.email "food-watch-bot@users.noreply.github.com"
           git add food-watch/data/recalls.json food-watch/data/news.json
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "Food Watch: daily recall and news refresh"
+          git commit -m "Food Watch: recall and news refresh"
           # If someone pushed meanwhile, rebase once and retry; otherwise the job fails visibly.
           git push || (git pull --rebase && git push)

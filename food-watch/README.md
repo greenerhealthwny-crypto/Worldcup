@@ -15,7 +15,7 @@ Site address once Pages is on: `https://greenerhealthwny-crypto.github.io/Worldc
 
 | File | What it holds | Updated by |
 |---|---|---|
-| `data/recalls.json` | Recalls and CDC outbreaks, already tagged by hazard and food group | `tools/fetch_feeds.py` (daily GitHub Action) |
+| `data/recalls.json` | Recalls and CDC outbreaks, already tagged by hazard and food group | `tools/fetch_feeds.py` (GitHub Action every 12 hours) |
 | `data/news.json` | Filtered FreshPlaza articles | same |
 | `data/knowledge.json` | Hazard biology explainers, the food groups' nutrients and substitute crops, and the matching rules | by hand |
 | `data/seasons.json` | Harvest months by growing region, the 16 states and their farm-guide links | by hand |
@@ -30,7 +30,7 @@ Site address once Pages is on: `https://greenerhealthwny-crypto.github.io/Worldc
 - **Add a food group or substitute** in `knowledge.json` → `foods`. Proteins come before produce so "chicken salad" counts as poultry.
 - **Fix a harvest window** in `seasons.json` → `crops[].months` (region → month numbers 1–12). Use `only` to limit a crop to certain states, as with cranberries (NJ, MA).
 - After editing, run `python3 food-watch/tools/fetch_feeds.py --offline` to re-tag saved recalls, then `python3 tests/validate_food_watch.py`.
-- To refresh the data by hand: `python3 food-watch/tools/fetch_feeds.py`, or run the "Food Watch daily refresh" workflow from the Actions tab.
+- To refresh the data by hand: `python3 food-watch/tools/fetch_feeds.py`, or run the "Food Watch refresh (every 12 hours)" workflow from the Actions tab.
 
 ## Caveats
 
