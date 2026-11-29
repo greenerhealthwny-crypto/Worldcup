@@ -285,11 +285,14 @@ def short_title(product):
 
 
 def load(path, default):
+    """Read a JSON object; fall back to `default` if the file is missing, unreadable,
+    not valid JSON (ValueError covers JSONDecodeError and UnicodeDecodeError) or not an object."""
     try:
         with open(path, encoding="utf-8") as f:
-            return json.load(f)
+            obj = json.load(f)
     except (OSError, ValueError):
         return default
+    return obj if isinstance(obj, dict) else default
 
 
 def save(path, obj):

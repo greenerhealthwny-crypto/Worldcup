@@ -29,11 +29,20 @@ jobs:
       - name: Validate data
         run: python3 tests/validate_recall.py
       - name: Commit if anything changed
+        shell: bash
         run: |
+          set -euo pipefail
           git config user.name "recall-radar-bot"
           git config user.email "recall-radar-bot@users.noreply.github.com"
           git add recall/data/recalls.json recall/data/news.json
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "Recall Radar: recall and news refresh"
-          # If someone pushed meanwhile, rebase once and retry; otherwise the job fails visibly.
-          git push || (git pull --rebase && git push)
+          git commit -m "Recall Radar: recall and news refresh" || { echo "::error::git commit failed"; exit 1; }
+          # Up to 3 tries; if someone pushed meanwhile, rebase onto their work first.
+          for attempt in 1 2 3; do
+            if git push; then echo "Pushed on attempt $attempt"; exit 0; fi
+            echo "::warning::push attempt $attempt failed, rebasing and retrying"
+            sleep $((attempt * 5))
+            git pull --rebase || { echo "::error::rebase failed"; git rebase --abort || true; exit 1; }
+          done
+          echo "::error::could not push refreshed data after 3 attempts"
+          exit 1
