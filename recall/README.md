@@ -40,6 +40,6 @@ Site address once Pages is on: `https://greenerhealthwny-crypto.github.io/Worldc
 
 ## Visit counter
 
-Visits and clicks on every Worldcup site (the link page, Recall Radar, Magic 8 Ball and Daily Strategy Drill) are counted by the shared `counter.js` at the repo root, using [GoatCounter](https://www.goatcounter.com): free for small sites, no cookies, no personal data. It's off until you set `GOATCOUNTER_CODE` in `counter.js`.
+Visits and clicks on every Worldcup site (Recall Radar, Magic 8 Ball and Daily Strategy Drill) are counted by the shared `counter.js` at the repo root, using [GoatCounter](https://www.goatcounter.com): free for small sites, no cookies, no personal data. It's off until you set `GOATCOUNTER_CODE` in `counter.js`.
 
-Recall Radar's tracked clicks: `tab-*`, `open-biology`, `open-swaps`, `official-notice-fda` / `-usda`, `fda-live-check`, `fda-recalls-page`, `usda-recalls-page`, `cdc-outbreak`, `freshplaza-article` and `state-guide-<state>`. The link page tracks `link-<site>`. To count another link or button, give it `data-track="some-name"`.
+Recall Radar's tracked clicks: `tab-*`, `open-biology`, `open-swaps`, `official-notice-fda` / `-usda`, `fda-live-check`, `fda-recalls-page`, `usda-recalls-page`, `cdc-outbreak`, `freshplaza-article` and `state-guide-<state>`. The link page (github.com/greenerhealthwny-crypto/Greenerhealthlinktree) tracks `link-<site>`. To count another link or button, give it `data-track="some-name"`.
