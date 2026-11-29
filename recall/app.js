@@ -1,4 +1,4 @@
-/* Food Watch: shared code for the Recalls, Crop News and In Season tabs. No build step. */
+/* Recall Radar: shared code for the Recalls, Crop News and In Season tabs. No build step. */
 (function () {
   'use strict';
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];

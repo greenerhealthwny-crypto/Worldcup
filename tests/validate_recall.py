@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Check food-watch data files: valid JSON, required fields, regexes that compile,
+"""Check Recall Radar data files: valid JSON, required fields, regexes that compile,
 and season months in range. Exit 1 on any problem."""
 import json
 import os
 import re
 import sys
 
-DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "food-watch", "data")
+DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "recall", "data")
 problems = []
 
 
@@ -88,5 +88,5 @@ if n:
 if problems:
     print("\n".join("FAIL " + p for p in problems))
     sys.exit(1)
-print(f"food-watch data OK: {len(k['hazards'])} hazards, {len(k['foods'])} food groups, "
+print(f"Recall Radar data OK: {len(k['hazards'])} hazards, {len(k['foods'])} food groups, "
       f"{len(s['crops'])} crops x {len(s['states'])} states, {len(r['recalls'])} recalls, {len(n['articles'])} articles")

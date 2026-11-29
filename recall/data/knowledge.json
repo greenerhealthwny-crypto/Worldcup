@@ -1,5 +1,5 @@
 {
- "_about": "Shared rules for food-watch. tools/fetch_feeds.py and app.js both read this file. 'match' values are case-insensitive regular expressions tested against a recall's product + reason text. Hazards are checked in order; the first match wins for 'primary', all matches are listed.",
+ "_about": "Shared rules for recall-radar. tools/fetch_feeds.py and app.js both read this file. 'match' values are case-insensitive regular expressions tested against a recall's product + reason text. Hazards are checked in order; the first match wins for 'primary', all matches are listed.",
  "hazards": [
   {
    "key": "listeria",

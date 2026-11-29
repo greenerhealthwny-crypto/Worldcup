@@ -1,4 +1,4 @@
-name: Food Watch refresh (every 12 hours)
+name: Recall Radar refresh (every 12 hours)
 
 on:
   schedule:
@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: food-watch-refresh
+  group: recall-radar-refresh
   cancel-in-progress: false
 
 jobs:
@@ -25,15 +25,15 @@ jobs:
         with:
           python-version: "3.12"
       - name: Pull FDA, USDA, CDC and FreshPlaza feeds
-        run: python3 food-watch/tools/fetch_feeds.py
+        run: python3 recall/tools/fetch_feeds.py
       - name: Validate data
-        run: python3 tests/validate_food_watch.py
+        run: python3 tests/validate_recall.py
       - name: Commit if anything changed
         run: |
-          git config user.name "food-watch-bot"
-          git config user.email "food-watch-bot@users.noreply.github.com"
-          git add food-watch/data/recalls.json food-watch/data/news.json
+          git config user.name "recall-radar-bot"
+          git config user.email "recall-radar-bot@users.noreply.github.com"
+          git add recall/data/recalls.json recall/data/news.json
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "Food Watch: recall and news refresh"
+          git commit -m "Recall Radar: recall and news refresh"
           # If someone pushed meanwhile, rebase once and retry; otherwise the job fails visibly.
           git push || (git pull --rebase && git push)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pull food recalls, outbreak notices and FreshPlaza news into food-watch/data/.
+"""Pull food recalls, outbreak notices and FreshPlaza news into recall/data/.
 
 Sources
   FDA      openFDA food enforcement reports (api.fda.gov) and the FDA food safety recalls RSS
@@ -13,7 +13,7 @@ Each recall is tagged with a hazard (biology explainer) and a food group
 (nutrient-matched substitute crops) using data/knowledge.json, the same rules
 the web page uses.
 
-Usage: python3 food-watch/tools/fetch_feeds.py [--days 120] [--offline]
+Usage: python3 recall/tools/fetch_feeds.py [--days 120] [--offline]
 Standard library only. Exit code 0 unless every recall source failed.
 """
 import argparse
@@ -30,7 +30,7 @@ import xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(os.path.dirname(HERE), "data")
-UA = "Mozilla/5.0 (compatible; food-watch/1.0; +https://github.com/greenerhealthwny-crypto/Worldcup)"
+UA = "Mozilla/5.0 (compatible; recall/1.0; +https://github.com/greenerhealthwny-crypto/Worldcup)"
 
 OPENFDA = "https://api.fda.gov/food/enforcement.json"
 FDA_RSS = "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/food-safety-recalls/rss.xml"

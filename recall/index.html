@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recall Radar: Recalls</title>
+<meta name="description" content="FDA and USDA food recalls explained: what the germ or contaminant does to the body, and crops with the same nutrients to eat instead.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="recalls">
+<main>
+<header><h1>Recall Radar</h1><p>Food recalls, crop news and what's in season, Florida to Maine.</p></header>
+<nav class="tabs"><a href="./" class="on">Recalls</a><a href="news.html">Crop News</a><a href="season.html">In Season</a></nav>
+<div class="status" id="status">Loading…</div>
+<div class="card stale" id="stale" hidden></div>
+<div class="card outbreak" id="outbreaks"></div>
+<div class="card" id="stats" aria-live="polite"></div>
+<div class="card">
+<div class="controls">
+<input class="wide" type="search" id="q" placeholder="Search product, brand or reason" aria-label="Search recalls">
+<select id="source" aria-label="Agency"><option value="all">FDA and USDA</option><option value="FDA">FDA only (most foods)</option><option value="USDA">USDA only (meat, poultry, eggs)</option></select>
+<select id="state" aria-label="Your state"></select>
+<label class="chk wide"><input type="checkbox" id="mine"> Only recalls sold in my state or nationwide</label>
+<div class="chips wide" id="groups" role="group" aria-label="Hazard type"></div>
+</div>
+<div class="row"><button class="btn ghost" id="live">Check FDA for newer recalls</button><a class="mute" href="https://www.fsis.usda.gov/recalls" target="_blank" rel="noopener">USDA recalls page</a><a class="mute" href="https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts" target="_blank" rel="noopener">FDA recalls page</a></div>
+</div>
+<div id="list"><div class="card">Loading recalls…</div></div>
+<footer>Data from FDA (openFDA and recall announcements), USDA FSIS, CDC and FreshPlaza, refreshed every 12 hours. The health information is general education drawn from food microbiology references, not medical advice. If you feel sick after eating a recalled food, call your doctor. For an emergency, call 911.</footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

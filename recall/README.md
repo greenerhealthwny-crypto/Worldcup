@@ -1,4 +1,4 @@
-# Food Watch
+# Recall Radar
 
 A static GitHub Pages site with three tabs:
 
@@ -9,7 +9,7 @@ A static GitHub Pages site with three tabs:
 - **Crop News** (`news.html`): FreshPlaza articles about food safety, food shortages and crop production problems. All other FreshPlaza news is left out.
 - **In Season** (`season.html`): crops being harvested in a chosen month in each of 16 states from Florida to Maine, with a 12-month harvest bar for each crop and a link to the state's farm guide.
 
-Site address once Pages is on: `https://greenerhealthwny-crypto.github.io/Worldcup/food-watch/`
+Site address once Pages is on: `https://greenerhealthwny-crypto.github.io/Worldcup/recall/`
 
 ## Data
 
@@ -22,15 +22,15 @@ Site address once Pages is on: `https://greenerhealthwny-crypto.github.io/Worldc
 
 **Sources:** openFDA food enforcement reports, the FDA food safety recalls RSS, the USDA FSIS recall API, CDC's US outbreak RSS, and FreshPlaza's global and North America RSS.
 
-**USDA note:** FSIS blocks some automated servers. If the daily run can't reach it, the page says so in the status line and keeps the USDA recalls it already has. The USDA recalls page is linked on the Recalls tab.
+**USDA note:** FSIS blocks some automated servers. If a scheduled run can't reach it, the page says so in the status line and keeps the USDA recalls it already has. The USDA recalls page is linked on the Recalls tab.
 
 ## Changing things
 
 - **Add or edit a hazard explainer** in `knowledge.json` → `hazards`. Order matters: the first matching rule becomes the main tag, so specific germs come before general ones, and `other` stays last.
 - **Add a food group or substitute** in `knowledge.json` → `foods`. Proteins come before produce so "chicken salad" counts as poultry.
 - **Fix a harvest window** in `seasons.json` → `crops[].months` (region → month numbers 1–12). Use `only` to limit a crop to certain states, as with cranberries (NJ, MA).
-- After editing, run `python3 food-watch/tools/fetch_feeds.py --offline` to re-tag saved recalls, then `python3 tests/validate_food_watch.py`.
-- To refresh the data by hand: `python3 food-watch/tools/fetch_feeds.py`, or run the "Food Watch refresh (every 12 hours)" workflow from the Actions tab.
+- After editing, run `python3 recall/tools/fetch_feeds.py --offline` to re-tag saved recalls, then `python3 tests/validate_recall.py`.
+- To refresh the data by hand: `python3 recall/tools/fetch_feeds.py`, or run the "Recall Radar refresh (every 12 hours)" workflow from the Actions tab.
 
 ## Caveats
 
