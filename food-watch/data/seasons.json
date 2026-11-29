@@ -1,0 +1,1416 @@
+{
+ "_about": "Typical harvest windows (months 1-12) by growing region from Florida to Maine. Windows shift with weather, elevation and variety, and season-extension (high tunnels, greenhouses, storage crops) stretches them. 'only' limits a crop to the listed states. Confirm with your state's farm guide (link per state).",
+ "regions": {
+  "FL": "Florida (winter-spring growing season)",
+  "SOUTH": "Lower South (GA, SC)",
+  "MIDSOUTH": "Upper South (NC, VA)",
+  "MIDATL": "Mid-Atlantic (MD, DE, NJ, PA)",
+  "NE": "Southern New England and New York (NY, CT, RI, MA)",
+  "NNE": "Northern New England (VT, NH, ME)"
+ },
+ "states": [
+  {
+   "code": "ME",
+   "name": "Maine",
+   "region": "NNE",
+   "guide": "https://www.maine.gov/dacf/"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "region": "NNE",
+   "guide": "https://www.agriculture.nh.gov/"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "region": "NNE",
+   "guide": "https://agriculture.vermont.gov/"
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "region": "NE",
+   "guide": "https://www.mass.gov/orgs/massachusetts-department-of-agricultural-resources"
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "region": "NE",
+   "guide": "https://dem.ri.gov/"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "region": "NE",
+   "guide": "https://portal.ct.gov/doag"
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "region": "NE",
+   "guide": "https://agriculture.ny.gov/"
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "region": "MIDATL",
+   "guide": "https://findjerseyfresh.com/"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "region": "MIDATL",
+   "guide": "https://www.agriculture.pa.gov/"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "region": "MIDATL",
+   "guide": "https://agriculture.delaware.gov/"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "region": "MIDATL",
+   "guide": "https://mda.maryland.gov/"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "region": "MIDSOUTH",
+   "guide": "https://www.vdacs.virginia.gov/"
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "region": "MIDSOUTH",
+   "guide": "https://www.ncagr.gov/"
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "region": "SOUTH",
+   "guide": "https://agriculture.sc.gov/"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "region": "SOUTH",
+   "guide": "https://agr.georgia.gov/georgia-grown"
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "region": "FL",
+   "guide": "https://www.followfreshfromflorida.com/"
+  }
+ ],
+ "crops": [
+  {
+   "crop": "Apples",
+   "type": "fruit",
+   "rich_in": "fiber, vitamin C",
+   "months": {
+    "SOUTH": [
+     8,
+     9,
+     10
+    ],
+    "MIDSOUTH": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "MIDATL": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "NE": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "NNE": [
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "crop": "Asparagus",
+   "type": "vegetable",
+   "rich_in": "folate, vitamin K",
+   "months": {
+    "SOUTH": [
+     3,
+     4
+    ],
+    "MIDSOUTH": [
+     4,
+     5
+    ],
+    "MIDATL": [
+     4,
+     5,
+     6
+    ],
+    "NE": [
+     5,
+     6
+    ],
+    "NNE": [
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "crop": "Avocados",
+   "type": "fruit",
+   "rich_in": "healthy fats, potassium, fiber",
+   "months": {
+    "FL": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     1
+    ]
+   }
+  },
+  {
+   "crop": "Beets",
+   "type": "vegetable",
+   "rich_in": "folate, nitrates, fiber",
+   "months": {
+    "FL": [
+     12,
+     1,
+     2,
+     3,
+     4
+    ],
+    "SOUTH": [
+     4,
+     5,
+     6,
+     10,
+     11
+    ],
+    "MIDSOUTH": [
+     5,
+     6,
+     7,
+     9,
+     10,
+     11
+    ],
+    "MIDATL": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "NE": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "NNE": [
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "crop": "Blueberries",
+   "type": "fruit",
+   "rich_in": "anthocyanins, vitamin C",
+   "months": {
+    "FL": [
+     3,
+     4,
+     5
+    ],
+    "SOUTH": [
+     5,
+     6,
+     7
+    ],
+    "MIDSOUTH": [
+     6,
+     7
+    ],
+    "MIDATL": [
+     6,
+     7,
+     8
+    ],
+    "NE": [
+     7,
+     8
+    ],
+    "NNE": [
+     7,
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "crop": "Broccoli",
+   "type": "vegetable",
+   "rich_in": "vitamin C, vitamin K, folate",
+   "months": {
+    "FL": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ],
+    "SOUTH": [
+     4,
+     5,
+     10,
+     11,
+     12
+    ],
+    "MIDSOUTH": [
+     5,
+     6,
+     10,
+     11
+    ],
+    "MIDATL": [
+     6,
+     9,
+     10,
+     11
+    ],
+    "NE": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "NNE": [
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "crop": "Brussels sprouts",
+   "type": "vegetable",
+   "rich_in": "vitamin C, vitamin K",
+   "months": {
+    "MIDSOUTH": [
+     10,
+     11,
+     12
+    ],
+    "MIDATL": [
+     9,
+     10,
+     11
+    ],
+    "NE": [
+     9,
+     10,
+     11
+    ],
+    "NNE": [
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "crop": "Cabbage",
+   "type": "vegetable",
+   "rich_in": "vitamin C, vitamin K, fiber",
+   "months": {
+    "FL": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "SOUTH": [
+     4,
+     5,
+     6,
+     10,
+     11,
+     12
+    ],
+    "MIDSOUTH": [
+     5,
+     6,
+     7,
+     10,
+     11
+    ],
+    "MIDATL": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "NE": [
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "NNE": [
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "crop": "Cantaloupe and melons",
+   "type": "fruit",
+   "rich_in": "beta-carotene, vitamin C, potassium",
+   "months": {
+    "FL": [
+     4,
+     5,
+     6
+    ],
+    "SOUTH": [
+     6,
+     7,
+     8
+    ],
+    "MIDSOUTH": [
+     7,
+     8
+    ],
+    "MIDATL": [
+     7,
+     8,
+     9
+    ],
+    "NE": [
+     8,
+     9
+    ],
+    "NNE": [
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "crop": "Carrots",
+   "type": "vegetable",
+   "rich_in": "beta-carotene, fiber",
+   "months": {
+    "FL": [
+     12,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "SOUTH": [
+     4,
+     5,
+     6,
+     10,
+     11
+    ],
+    "MIDSOUTH": [
+     5,
+     6,
+     10,
+     11
+    ],
+    "MIDATL": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "NE": [
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "NNE": [
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "crop": "Cauliflower",
+   "type": "vegetable",
+   "rich_in": "vitamin C, vitamin K, choline",
+   "months": {
+    "FL": [
+     12,
+     1,
+     2,
+     3
+    ],
+    "MIDSOUTH": [
+     5,
+     6,
+     10,
+     11
+    ],
+    "MIDATL": [
+     9,
+     10,
+     11
+    ],
+    "NE": [
+     9,
+     10
+    ],
+    "NNE": [
+     8,
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "crop": "Collards and kale",
+   "type": "vegetable",
+   "rich_in": "vitamin K, vitamin A, calcium",
+   "months": {
+    "FL": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ],
+    "SOUTH": [
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ],
+    "MIDSOUTH": [
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ],
+    "MIDATL": [
+     5,
+     6,
+     9,
+     10,
+     11,
+     12
+    ],
+    "NE": [
+     6,
+     9,
+     10,
+     11
+    ],
+    "NNE": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "crop": "Cranberries",
+   "type": "fruit",
+   "rich_in": "vitamin C, proanthocyanidins",
+   "months": {
+    "MIDATL": [
+     9,
+     10,
+     11
+    ],
+    "NE": [
+     9,
+     10,
+     11
+    ]
+   },
+   "only": [
+    "NJ",
+    "MA"
+   ]
+  },
+  {
+   "crop": "Cucumbers",
+   "type": "vegetable",
+   "rich_in": "water, vitamin K",
+   "months": {
+    "FL": [
+     10,
+     11,
+     12,
+     3,
+     4,
+     5,
+     6
+    ],
+    "SOUTH": [
+     5,
+     6,
+     7,
+     9,
+     10
+    ],
+    "MIDSOUTH": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "MIDATL": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "NE": [
+     7,
+     8,
+     9
+    ],
+    "NNE": [
+     7,
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "crop": "Garlic",
+   "type": "vegetable",
+   "rich_in": "allicin, manganese",
+   "months": {
+    "MIDSOUTH": [
+     5,
+     6
+    ],
+    "MIDATL": [
+     6,
+     7
+    ],
+    "NE": [
+     7,
+     8
+    ],
+    "NNE": [
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "crop": "Grapefruit",
+   "type": "fruit",
+   "rich_in": "vitamin C, lycopene (pink)",
+   "months": {
+    "FL": [
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "crop": "Grapes",
+   "type": "fruit",
+   "rich_in": "polyphenols, vitamin K",
+   "months": {
+    "FL": [
+     7,
+     8,
+     9
+    ],
+    "SOUTH": [
+     8,
+     9,
+     10
+    ],
+    "MIDSOUTH": [
+     8,
+     9,
+     10
+    ],
+    "MIDATL": [
+     8,
+     9,
+     10
+    ],
+    "NE": [
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "crop": "Green beans",
+   "type": "vegetable",
+   "rich_in": "vitamin K, vitamin C, fiber",
+   "months": {
+    "FL": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "SOUTH": [
+     5,
+     6,
+     7,
+     9,
+     10
+    ],
+    "MIDSOUTH": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "MIDATL": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "NE": [
+     7,
+     8,
+     9
+    ],
+    "NNE": [
+     7,
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "crop": "Lettuce and salad greens",
+   "type": "vegetable",
+   "rich_in": "vitamin K, vitamin A, folate",
+   "months": {
+    "FL": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ],
+    "SOUTH": [
+     3,
+     4,
+     5,
+     10,
+     11,
+     12
+    ],
+    "MIDSOUTH": [
+     4,
+     5,
+     6,
+     9,
+     10,
+     11
+    ],
+    "MIDATL": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "NE": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "NNE": [
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "crop": "Mangoes",
+   "type": "fruit",
+   "rich_in": "vitamin C, beta-carotene",
+   "months": {
+    "FL": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "crop": "Maple syrup",
+   "type": "other",
+   "rich_in": "manganese, riboflavin (still a sugar)",
+   "months": {
+    "NE": [
+     2,
+     3,
+     4
+    ],
+    "NNE": [
+     2,
+     3,
+     4
+    ]
+   },
+   "only": [
+    "NY",
+    "MA",
+    "VT",
+    "NH",
+    "ME"
+   ]
+  },
+  {
+   "crop": "Okra",
+   "type": "vegetable",
+   "rich_in": "fiber, vitamin K, folate",
+   "months": {
+    "FL": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "SOUTH": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "MIDSOUTH": [
+     7,
+     8,
+     9
+    ],
+    "MIDATL": [
+     7,
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "crop": "Onions",
+   "type": "vegetable",
+   "rich_in": "quercetin, prebiotic fiber",
+   "months": {
+    "FL": [
+     3,
+     4,
+     5
+    ],
+    "SOUTH": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "MIDSOUTH": [
+     6,
+     7
+    ],
+    "MIDATL": [
+     7,
+     8,
+     9
+    ],
+    "NE": [
+     8,
+     9,
+     10
+    ],
+    "NNE": [
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "crop": "Oranges and tangerines",
+   "type": "fruit",
+   "rich_in": "vitamin C, folate",
+   "months": {
+    "FL": [
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "SOUTH": [
+     10,
+     11,
+     12
+    ]
+   }
+  },
+  {
+   "crop": "Peaches",
+   "type": "fruit",
+   "rich_in": "vitamin C, beta-carotene",
+   "months": {
+    "FL": [
+     4,
+     5
+    ],
+    "SOUTH": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "MIDSOUTH": [
+     6,
+     7,
+     8
+    ],
+    "MIDATL": [
+     7,
+     8,
+     9
+    ],
+    "NE": [
+     7,
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "crop": "Peanuts",
+   "type": "legume",
+   "rich_in": "protein, niacin, vitamin E",
+   "months": {
+    "FL": [
+     8,
+     9,
+     10
+    ],
+    "SOUTH": [
+     9,
+     10
+    ],
+    "MIDSOUTH": [
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "crop": "Pears",
+   "type": "fruit",
+   "rich_in": "fiber, vitamin C",
+   "months": {
+    "MIDSOUTH": [
+     8,
+     9
+    ],
+    "MIDATL": [
+     8,
+     9,
+     10
+    ],
+    "NE": [
+     8,
+     9,
+     10
+    ],
+    "NNE": [
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "crop": "Peas",
+   "type": "vegetable",
+   "rich_in": "protein, vitamin C, vitamin K",
+   "months": {
+    "FL": [
+     12,
+     1,
+     2,
+     3
+    ],
+    "SOUTH": [
+     4,
+     5
+    ],
+    "MIDSOUTH": [
+     5,
+     6
+    ],
+    "MIDATL": [
+     5,
+     6
+    ],
+    "NE": [
+     6,
+     7
+    ],
+    "NNE": [
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "crop": "Peppers",
+   "type": "vegetable",
+   "rich_in": "vitamin C, vitamin A",
+   "months": {
+    "FL": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "SOUTH": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "MIDSOUTH": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "MIDATL": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "NE": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "NNE": [
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "crop": "Potatoes",
+   "type": "vegetable",
+   "rich_in": "potassium, vitamin C, vitamin B6",
+   "months": {
+    "FL": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "SOUTH": [
+     5,
+     6
+    ],
+    "MIDSOUTH": [
+     6,
+     7
+    ],
+    "MIDATL": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "NE": [
+     8,
+     9,
+     10
+    ],
+    "NNE": [
+     8,
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "crop": "Pumpkins and winter squash",
+   "type": "vegetable",
+   "rich_in": "beta-carotene, fiber, potassium",
+   "months": {
+    "SOUTH": [
+     9,
+     10
+    ],
+    "MIDSOUTH": [
+     9,
+     10,
+     11
+    ],
+    "MIDATL": [
+     9,
+     10,
+     11
+    ],
+    "NE": [
+     9,
+     10,
+     11
+    ],
+    "NNE": [
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "crop": "Spinach",
+   "type": "vegetable",
+   "rich_in": "vitamin K, folate, iron",
+   "months": {
+    "FL": [
+     12,
+     1,
+     2,
+     3
+    ],
+    "SOUTH": [
+     11,
+     12,
+     1,
+     3,
+     4
+    ],
+    "MIDSOUTH": [
+     3,
+     4,
+     5,
+     10,
+     11
+    ],
+    "MIDATL": [
+     4,
+     5,
+     6,
+     9,
+     10,
+     11
+    ],
+    "NE": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "NNE": [
+     5,
+     6,
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "crop": "Strawberries",
+   "type": "fruit",
+   "rich_in": "vitamin C, manganese, folate",
+   "months": {
+    "FL": [
+     12,
+     1,
+     2,
+     3
+    ],
+    "SOUTH": [
+     4,
+     5
+    ],
+    "MIDSOUTH": [
+     4,
+     5,
+     6
+    ],
+    "MIDATL": [
+     5,
+     6
+    ],
+    "NE": [
+     6,
+     7
+    ],
+    "NNE": [
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "crop": "Summer squash and zucchini",
+   "type": "vegetable",
+   "rich_in": "vitamin C, potassium",
+   "months": {
+    "FL": [
+     10,
+     11,
+     12,
+     3,
+     4,
+     5
+    ],
+    "SOUTH": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "MIDSOUTH": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "MIDATL": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "NE": [
+     7,
+     8,
+     9
+    ],
+    "NNE": [
+     7,
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "crop": "Sweet corn",
+   "type": "vegetable",
+   "rich_in": "fiber, lutein, B vitamins",
+   "months": {
+    "FL": [
+     4,
+     5,
+     6,
+     10,
+     11,
+     12
+    ],
+    "SOUTH": [
+     6,
+     7,
+     8
+    ],
+    "MIDSOUTH": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "MIDATL": [
+     7,
+     8,
+     9
+    ],
+    "NE": [
+     7,
+     8,
+     9
+    ],
+    "NNE": [
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "crop": "Sweet potatoes",
+   "type": "vegetable",
+   "rich_in": "beta-carotene, fiber, potassium",
+   "months": {
+    "SOUTH": [
+     8,
+     9,
+     10
+    ],
+    "MIDSOUTH": [
+     8,
+     9,
+     10
+    ],
+    "MIDATL": [
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "crop": "Tomatoes",
+   "type": "vegetable",
+   "rich_in": "vitamin C, lycopene, potassium",
+   "months": {
+    "FL": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "SOUTH": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "MIDSOUTH": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "MIDATL": [
+     7,
+     8,
+     9
+    ],
+    "NE": [
+     7,
+     8,
+     9
+    ],
+    "NNE": [
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "crop": "Watermelon",
+   "type": "fruit",
+   "rich_in": "lycopene, vitamin C, water",
+   "months": {
+    "FL": [
+     5,
+     6,
+     7
+    ],
+    "SOUTH": [
+     6,
+     7,
+     8
+    ],
+    "MIDSOUTH": [
+     7,
+     8
+    ],
+    "MIDATL": [
+     7,
+     8,
+     9
+    ],
+    "NE": [
+     8,
+     9
+    ],
+    "NNE": [
+     8
+    ]
+   }
+  }
+ ]
+}

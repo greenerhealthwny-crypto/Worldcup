@@ -1,0 +1,847 @@
+{
+ "_about": "Shared rules for food-watch. tools/fetch_feeds.py and app.js both read this file. 'match' values are case-insensitive regular expressions tested against a recall's product + reason text. Hazards are checked in order; the first match wins for 'primary', all matches are listed.",
+ "hazards": [
+  {
+   "key": "listeria",
+   "match": "listeria",
+   "name": "Listeria monocytogenes",
+   "type": "Bacterial infection",
+   "severity": "high",
+   "biology": "Listeria is a hardy soil and water bacterium. Unlike most food pathogens it keeps growing at refrigerator temperatures, and it survives salt and acid well. It forms biofilms on drains, slicers and equipment, which is how it reaches foods after they were cooked. Once swallowed it invades gut cells and can move from cell to cell, reach the blood, cross into the brain and cross the placenta.",
+   "symptoms": "Healthy adults: fever, muscle aches, sometimes diarrhea. Invasive illness: stiff neck, confusion, loss of balance, convulsions. In pregnancy: often a mild flu-like illness for the mother, but miscarriage, stillbirth or a very sick newborn.",
+   "onset": "Usually 1 to 4 weeks, and can be as long as about 70 days.",
+   "at_risk": "Pregnant people, newborns, adults 65+, and anyone with a weakened immune system.",
+   "action": "Don't eat it, even if it looks and smells fine. Throw it out or return it. Clean fridge shelves and drawers it touched with hot soapy water. Because Listeria grows in the cold, refrigeration doesn't make it safe."
+  },
+  {
+   "key": "salmonella",
+   "match": "salmonella",
+   "name": "Salmonella",
+   "type": "Bacterial infection",
+   "severity": "high",
+   "biology": "Salmonella lives in the intestines of poultry, cattle, reptiles and other animals. It reaches produce through contaminated irrigation water, manure or wildlife, and it can survive for months in dry foods like peanut butter, flour, spices and pet food, where low water activity makes it more heat-tolerant. It invades the lining of the small intestine and triggers inflammation that causes diarrhea.",
+   "symptoms": "Diarrhea, fever and stomach cramps. Most people recover in 4 to 7 days. Some infections spread to the blood.",
+   "onset": "About 6 hours to 3 days after eating.",
+   "at_risk": "Children under 5, adults 65+, and people with weakened immune systems.",
+   "action": "Don't eat it. Throw it out or return it. Wash hands and any surfaces, cutting boards and containers it touched."
+  },
+  {
+   "key": "ecoli",
+   "match": "e\\.? ?coli|o157|stec|shiga",
+   "name": "Shiga toxin-producing E. coli (STEC, including O157:H7)",
+   "type": "Bacterial infection (toxin made in the gut)",
+   "severity": "high",
+   "biology": "STEC strains live harmlessly in cattle guts but make Shiga toxins in people. Fewer than 100 cells can cause illness. The toxin damages blood vessels in the colon, which causes bloody diarrhea, and it can travel to the kidneys and cause hemolytic uremic syndrome (HUS). It reaches leafy greens, sprouts and flour through manure-contaminated water or soil, and ground beef through processing.",
+   "symptoms": "Severe stomach cramps and diarrhea that often turns bloody, and vomiting. About 5 to 10% of people, mostly young children, develop HUS (less urination, tiredness, pale skin).",
+   "onset": "Usually 3 to 4 days, range 1 to 10 days.",
+   "at_risk": "Children under 5 and adults 65+ are most likely to develop HUS.",
+   "action": "Don't eat it, and don't taste raw dough or batter. Throw it out. See a doctor for bloody diarrhea. Antibiotics are usually not advised for STEC, so let a clinician decide."
+  },
+  {
+   "key": "botulism",
+   "match": "botulin|c\\. ?botulinum|clostridium botulinum",
+   "name": "Clostridium botulinum (botulism)",
+   "type": "Toxin (neurotoxin)",
+   "severity": "critical",
+   "biology": "C. botulinum forms heat-resistant spores that are common in soil. In low-acid (pH above 4.6), low-oxygen foods such as underprocessed canned goods, garlic or herbs in oil, or vacuum-packed fish, the spores can germinate and make botulinum toxin, one of the most potent toxins known. The toxin blocks the nerve signal that tells muscles to contract, which causes paralysis that spreads downward.",
+   "symptoms": "Double or blurred vision, drooping eyelids, slurred speech, trouble swallowing, then muscle weakness that moves down the body. It can stop breathing.",
+   "onset": "Usually 12 to 36 hours, range a few hours to several days.",
+   "at_risk": "Everyone. Infants under 1 can get botulism from spores in honey.",
+   "action": "Don't open, taste or eat it. Bag it and throw it out, or follow the recall notice. Botulism is a medical emergency: call 911 or go to the ER for any symptoms."
+  },
+  {
+   "key": "cronobacter",
+   "match": "cronobacter",
+   "name": "Cronobacter sakazakii",
+   "type": "Bacterial infection",
+   "severity": "critical",
+   "biology": "Cronobacter survives in very dry environments such as powdered infant formula, powdered milk and starches. Infants' immune systems and gut barriers are immature, so the bacteria can reach the blood and brain.",
+   "symptoms": "In infants: fever, poor feeding, crying, low energy, and seizures. It can cause sepsis and meningitis.",
+   "onset": "A few days.",
+   "at_risk": "Infants under 2 months, premature babies and babies with weak immune systems.",
+   "action": "Stop using the product. Call your pediatrician about a replacement formula. Never make homemade formula. Prepare powdered formula with water at 158 °F (70 °C) or hotter when advised."
+  },
+  {
+   "key": "hepatitis_a",
+   "match": "hepatitis a|hav\\b",
+   "name": "Hepatitis A virus",
+   "type": "Virus",
+   "severity": "high",
+   "biology": "Hepatitis A is a virus, so it can't grow in food, but very small amounts can infect. It spreads through the fecal-oral route: an infected picker or worker, or contaminated irrigation water, puts it on berries, greens or shellfish. It survives freezing, so frozen berries are a common vehicle. It infects liver cells and the immune response causes the illness.",
+   "symptoms": "Tiredness, nausea, stomach pain, dark urine, pale stool and yellow skin or eyes (jaundice).",
+   "onset": "15 to 50 days, average about 28 days.",
+   "at_risk": "Unvaccinated people, older adults and people with liver disease.",
+   "action": "Throw it out. If you ate it within the last 2 weeks and aren't vaccinated, ask a doctor about a post-exposure vaccine, which works best within 14 days."
+  },
+  {
+   "key": "norovirus",
+   "match": "norovirus",
+   "name": "Norovirus",
+   "type": "Virus",
+   "severity": "medium",
+   "biology": "Norovirus is the most common cause of foodborne illness in the US. As few as 18 virus particles can make someone sick. It spreads from infected food handlers and from shellfish grown in sewage-polluted water, and it resists many hand sanitizers and freezing.",
+   "symptoms": "Sudden vomiting, diarrhea, nausea and cramps for 1 to 3 days.",
+   "onset": "12 to 48 hours.",
+   "at_risk": "Young children, older adults and people in group settings.",
+   "action": "Throw it out. Wash hands with soap and water (sanitizer works poorly). Clean with a bleach-based cleaner."
+  },
+  {
+   "key": "cyclospora",
+   "match": "cyclospora",
+   "name": "Cyclospora cayetanensis",
+   "type": "Parasite",
+   "severity": "medium",
+   "biology": "Cyclospora is a one-celled parasite. Its eggs (oocysts) need days to weeks outside the body to become infectious, so it isn't spread person to person. It reaches herbs, berries and greens through contaminated water. It's hard to wash off and survives normal sanitizer levels.",
+   "symptoms": "Watery diarrhea, loss of appetite, bloating, cramps and fatigue. Without treatment it can last weeks and come back.",
+   "onset": "About 1 week.",
+   "at_risk": "Everyone.",
+   "action": "Throw it out. Washing doesn't reliably remove it. See a doctor: a specific antibiotic (TMP-SMX) treats it."
+  },
+  {
+   "key": "vibrio",
+   "match": "vibrio",
+   "name": "Vibrio",
+   "type": "Bacterial infection",
+   "severity": "high",
+   "biology": "Vibrio bacteria live naturally in warm coastal and brackish water and concentrate in filter-feeding shellfish like oysters. Numbers rise in summer. V. vulnificus can enter the blood and is often deadly for people with liver disease.",
+   "symptoms": "Watery diarrhea, cramps, nausea, fever. V. vulnificus: chills, low blood pressure and skin blisters.",
+   "onset": "About 4 hours to several days.",
+   "at_risk": "People with liver disease, diabetes, iron overload or weak immune systems.",
+   "action": "Don't eat it raw. Throw it out. Seek care quickly for fever or skin lesions after eating raw shellfish."
+  },
+  {
+   "key": "staph",
+   "match": "staphylococc|s\\. ?aureus",
+   "name": "Staphylococcus aureus toxin",
+   "type": "Toxin (made in the food)",
+   "severity": "medium",
+   "biology": "S. aureus lives on human skin and in noses. When handled food sits warm, it grows and makes enterotoxins. Cooking kills the bacteria but doesn't destroy the toxin.",
+   "symptoms": "Sudden nausea, vomiting and cramps, usually over within a day.",
+   "onset": "30 minutes to 8 hours.",
+   "at_risk": "Everyone.",
+   "action": "Throw it out. Reheating won't make it safe."
+  },
+  {
+   "key": "bacillus",
+   "match": "bacillus cereus|b\\. ?cereus",
+   "name": "Bacillus cereus",
+   "type": "Toxin",
+   "severity": "medium",
+   "biology": "B. cereus spores survive cooking. If rice, pasta or other starchy foods cool slowly or sit warm, the spores germinate and make toxins. One toxin (cereulide) survives reheating.",
+   "symptoms": "Vomiting within hours, or diarrhea and cramps within half a day.",
+   "onset": "30 minutes to 15 hours.",
+   "at_risk": "Everyone.",
+   "action": "Throw it out. At home, cool cooked rice quickly and refrigerate within 1 to 2 hours."
+  },
+  {
+   "key": "campylobacter",
+   "match": "campylobacter",
+   "name": "Campylobacter",
+   "type": "Bacterial infection",
+   "severity": "medium",
+   "biology": "Campylobacter is common in poultry guts and raw milk. Fewer than 500 cells can infect. Rarely it triggers Guillain-Barré syndrome, where the immune system attacks nerves.",
+   "symptoms": "Diarrhea (sometimes bloody), fever and cramps.",
+   "onset": "2 to 5 days.",
+   "at_risk": "Young children, older adults and people with weak immune systems.",
+   "action": "Throw it out. Cook poultry to 165 °F and keep raw poultry juices away from other foods."
+  },
+  {
+   "key": "unapproved",
+   "match": "yohimbine|sildenafil|tadalafil|unapproved|not approved|elevated levels of alcohol|undeclared drug|ponceau|kratom|tianeptine|adulterated with",
+   "name": "Unapproved or hidden ingredient",
+   "type": "Chemical / drug ingredient",
+   "severity": "high",
+   "biology": "The product contains a drug or additive that isn't allowed in food, or isn't on the label. Hidden drug ingredients in supplements (for example yohimbine or sildenafil) act on the heart, blood vessels and nervous system, and can interact with prescription medicines such as nitrates for heart disease. Unapproved dyes and essential oils haven't been shown safe to eat at the levels used.",
+   "symptoms": "Depends on the ingredient. Hidden stimulants or drugs: fast heartbeat, high or low blood pressure, anxiety, dizziness.",
+   "onset": "Minutes to hours for drug ingredients.",
+   "at_risk": "People with heart disease or high blood pressure, people taking prescription drugs, children, pregnant people.",
+   "action": "Stop using it. Tell your doctor or pharmacist if you've been taking it, especially with heart or blood-pressure medicines."
+  },
+  {
+   "key": "allergen",
+   "match": "\\bmilk|\\beggs?\\b|peanut|tree ?nut|almond|cashew|walnut|pecan|hazelnut|pistachio|pine nut|macadamia|brazil nut|coconut|\\bwheat|gluten|\\bsoy|sesame|shellfish|shrimp|crab|lobster|\\bfish\\b|anchov|sulfite",
+   "name": "Undeclared allergen",
+   "type": "Allergen (immune reaction)",
+   "severity": "high",
+   "biology": "The food contains a protein (or sulfites) that isn't on the label. In an allergic person, IgE antibodies on mast cells recognize the protein and release histamine and other chemicals within minutes. This can affect skin, gut, airways and blood pressure. The food is perfectly safe for people without that allergy. The 9 major US allergens are milk, egg, fish, shellfish, tree nuts, peanuts, wheat, soy and sesame.",
+   "symptoms": "Hives, itching, swelling of lips or throat, vomiting, wheezing, dizziness. Anaphylaxis can be fatal.",
+   "onset": "Minutes to about 2 hours.",
+   "at_risk": "Only people allergic or sensitive to the undeclared ingredient.",
+   "action": "If you or someone you feed has that allergy, don't eat it and return it for a refund. If you don't, the recall is about labeling and the food isn't a health risk to you. Use epinephrine and call 911 for a severe reaction."
+  },
+  {
+   "key": "heavy_metal",
+   "match": "\\blead\\b|arsenic|cadmium|mercury|chromium|thallium",
+   "name": "Heavy metals (lead, arsenic, cadmium, thallium)",
+   "type": "Chemical contaminant",
+   "severity": "high",
+   "biology": "Metals come from contaminated soil, water, processing equipment, or deliberate adulteration (for example lead chromate added to spices to boost color and weight). The body can't break them down. Lead replaces calcium and zinc in enzymes and nerve signaling, and it builds up in bones. Children absorb much more lead than adults, and there's no known safe level for kids.",
+   "symptoms": "Often none at first. Lead: headache, stomach pain, anemia, and in children learning and behavior problems.",
+   "onset": "Usually builds up over weeks to years. Short-term high exposure can cause symptoms sooner.",
+   "at_risk": "Children, pregnant people.",
+   "action": "Stop eating it and throw it out. If a child ate it, ask the pediatrician about a blood lead test."
+  },
+  {
+   "key": "mycotoxin",
+   "match": "aflatoxin|mycotoxin|patulin|ochratoxin|vomitoxin|deoxynivalenol",
+   "name": "Mycotoxins (mold toxins)",
+   "type": "Natural toxin",
+   "severity": "medium",
+   "biology": "Some molds (Aspergillus, Penicillium, Fusarium) make toxins on crops like corn, peanuts, tree nuts, grains and apples, especially after drought stress or damp storage. Aflatoxin B1 is broken down in the liver into a form that damages DNA and is a known liver carcinogen. Cooking doesn't destroy most mycotoxins.",
+   "symptoms": "Usually none from a single exposure. Long-term exposure raises liver cancer risk. Very high doses cause acute liver damage.",
+   "onset": "Long-term.",
+   "at_risk": "Everyone, especially people with hepatitis B.",
+   "action": "Throw it out. Don't cut mold off nuts or grains and eat the rest."
+  },
+  {
+   "key": "foreign_material",
+   "match": "foreign (material|object|matter)|plastic|metal|glass|rubber|wood|stone|rock|bone fragment|wire|chok(e|ing)",
+   "name": "Foreign material",
+   "type": "Physical hazard",
+   "severity": "medium",
+   "biology": "Pieces of plastic, metal, glass or other material got into the food, usually from broken equipment or packaging, or the food's size and texture make it a choking risk. It isn't a germ, but sharp, hard or poorly sized pieces can cut the mouth or throat, break teeth or block the airway.",
+   "symptoms": "Cuts, broken teeth, choking.",
+   "onset": "Immediate.",
+   "at_risk": "Everyone, especially young children.",
+   "action": "Don't eat it. Return it or throw it out."
+  },
+  {
+   "key": "insanitary",
+   "match": "insanitary|unsanitary|without (the benefit of )?(federal )?inspection|temperature abuse|under ?process|not processed|pathogen reduction|log reduction|improperly (processed|pasteurized)|unpasteurized|steril|defective (packaging|seal|container)|swell|leak|spoil|mold|pest|rodent",
+   "name": "Processing or sanitation failure",
+   "type": "Possible contamination",
+   "severity": "medium",
+   "biology": "The food was made, stored or inspected in a way that can't guarantee safety: for example underprocessing (not enough heat to kill spores or germs), skipped inspection, temperature abuse, or pests in the facility. No specific germ may have been found yet, but the safety barriers failed.",
+   "symptoms": "Depends on the germ, if any. Watch for vomiting, diarrhea or fever.",
+   "onset": "Varies.",
+   "at_risk": "Higher risk for young children, older adults, pregnant people and people with weak immune systems.",
+   "action": "Don't eat it. Return it or throw it out."
+  },
+  {
+   "key": "color_additive",
+   "match": "red ?(no\\.?|#)? ?(3|40)|yellow ?(no\\.?|#)? ?[56]|blue ?(no\\.?|#)? ?[12]|green ?(no\\.?|#)? ?3|fd&c|color additive|tartrazine|carmine|cochineal|annatto",
+   "name": "Undeclared color additive",
+   "type": "Sensitivity / labeling",
+   "severity": "low",
+   "biology": "A synthetic or natural color isn't on the label. FDA requires certified colors to be declared because a small number of people react to them. Yellow 5 (tartrazine) can trigger hives or asthma-like symptoms in sensitive people, and carmine (from insects) can cause true allergic reactions. For most people it's a labeling problem, not a health risk.",
+   "symptoms": "In sensitive people: hives, itching, wheezing.",
+   "onset": "Minutes to hours.",
+   "at_risk": "People with a known dye sensitivity, some people with aspirin-sensitive asthma, people allergic to carmine.",
+   "action": "If you're sensitive to that color, return it. Otherwise it's a labeling issue and you can decide whether to keep it."
+  },
+  {
+   "key": "labeling",
+   "match": "undeclared|allergen|mislabel|misbrand|nutrition facts|incorrect (label|product|ingredient)|mix-?up|wrong (label|product)",
+   "name": "Labeling error",
+   "type": "Labeling",
+   "severity": "low",
+   "biology": "The label doesn't match what's in the package, such as a product mix-up or wrong Nutrition Facts. The food itself may be fine, but anyone relying on the label (allergies, diabetes, sodium limits) could be misled.",
+   "symptoms": "Usually none. Depends on what's mislabeled.",
+   "onset": "Varies.",
+   "at_risk": "People who choose foods by label for allergies or medical diets.",
+   "action": "Read the official notice to see exactly what's wrong, and return it if it affects your diet."
+  },
+  {
+   "key": "other",
+   "match": ".",
+   "name": "Other or unspecified issue",
+   "type": "Quality or labeling issue",
+   "severity": "low",
+   "biology": "The recall notice doesn't name a germ, allergen or contaminant. Many of these involve labeling, unapproved ingredients or quality problems. Read the official notice for details.",
+   "symptoms": "See the official notice.",
+   "onset": "See the official notice.",
+   "at_risk": "See the official notice.",
+   "action": "Follow the instructions in the official notice."
+  }
+ ],
+ "foods": [
+  {
+   "key": "infant",
+   "label": "Infant formula and baby food",
+   "match": "infant|formula|baby",
+   "nutrients": [
+    "complete infant nutrition"
+   ],
+   "substitutes": [
+    {
+     "crop": "No crop substitute",
+     "why": "Ask your pediatrician for a safe replacement brand. Don't make homemade formula or dilute formula."
+    }
+   ]
+  },
+  {
+   "key": "beef",
+   "label": "Beef and pork",
+   "match": "beef|pork|\\bham\\b|sausage|bacon|hot dog|frank|veal|lamb|meat|jerky|salami|pepperoni|bologna|deli",
+   "nutrients": [
+    "protein",
+    "heme iron",
+    "zinc",
+    "vitamin B12"
+   ],
+   "substitutes": [
+    {
+     "crop": "Lentils + a vitamin C crop (peppers, tomatoes)",
+     "why": "Protein and iron; vitamin C helps absorb plant iron."
+    },
+    {
+     "crop": "Black beans",
+     "why": "Protein, iron, fiber."
+    },
+    {
+     "crop": "Pumpkin seeds",
+     "why": "Zinc and iron."
+    },
+    {
+     "crop": "Note on B12",
+     "why": "No crop provides reliable B12. Use fortified foods or another safe meat source."
+    }
+   ]
+  },
+  {
+   "key": "poultry",
+   "label": "Poultry",
+   "match": "chicken|turkey|poultry|duck",
+   "nutrients": [
+    "lean protein",
+    "niacin",
+    "vitamin B6"
+   ],
+   "substitutes": [
+    {
+     "crop": "Chickpeas",
+     "why": "Protein and vitamin B6."
+    },
+    {
+     "crop": "Edamame or tempeh (soybeans)",
+     "why": "Complete protein."
+    },
+    {
+     "crop": "Peanuts",
+     "why": "Niacin and protein."
+    }
+   ]
+  },
+  {
+   "key": "seafood",
+   "label": "Fish and seafood",
+   "match": "fish|salmon|tuna|cod|tilapia|seafood|shrimp|oyster|clam|mussel|scallop|crab|lobster|sardine|anchov",
+   "nutrients": [
+    "omega-3 (EPA/DHA)",
+    "protein",
+    "iodine",
+    "selenium",
+    "vitamin B12"
+   ],
+   "substitutes": [
+    {
+     "crop": "Walnuts, flax or chia",
+     "why": "Plant omega-3 (ALA). The body converts only a small share to EPA/DHA."
+    },
+    {
+     "crop": "Seaweed (nori, kelp)",
+     "why": "Iodine; some algae also provide DHA."
+    },
+    {
+     "crop": "Brazil nuts",
+     "why": "Selenium."
+    },
+    {
+     "crop": "Lentils or beans",
+     "why": "Protein."
+    }
+   ]
+  },
+  {
+   "key": "peanuts",
+   "label": "Peanuts and peanut butter",
+   "match": "peanut",
+   "nutrients": [
+    "protein",
+    "monounsaturated fat",
+    "niacin",
+    "vitamin E",
+    "magnesium"
+   ],
+   "substitutes": [
+    {
+     "crop": "Sunflower seeds or sunflower butter",
+     "why": "Similar protein, more vitamin E, nut-free."
+    },
+    {
+     "crop": "Pumpkin seeds",
+     "why": "Protein, magnesium, zinc."
+    },
+    {
+     "crop": "Almonds (if no tree-nut allergy)",
+     "why": "Vitamin E and magnesium."
+    }
+   ]
+  },
+  {
+   "key": "eggs",
+   "label": "Eggs",
+   "match": "\\beggs?\\b|egg product",
+   "nutrients": [
+    "complete protein",
+    "choline",
+    "vitamin B12",
+    "vitamin D"
+   ],
+   "substitutes": [
+    {
+     "crop": "Tofu (soybeans)",
+     "why": "Complete protein; good for scrambles."
+    },
+    {
+     "crop": "Chickpeas",
+     "why": "Protein and folate; the cooking liquid works as an egg white in baking."
+    },
+    {
+     "crop": "Quinoa or soybeans",
+     "why": "Plant sources of choline."
+    }
+   ]
+  },
+  {
+   "key": "dairy",
+   "label": "Milk and dairy",
+   "match": "milk|cheese|yogurt|cream|butter|dairy|ice cream|queso|ricotta|cheddar",
+   "nutrients": [
+    "calcium",
+    "protein",
+    "vitamin D",
+    "vitamin B12",
+    "riboflavin"
+   ],
+   "substitutes": [
+    {
+     "crop": "Fortified soy milk",
+     "why": "Closest plant match for protein, with added calcium, D and B12."
+    },
+    {
+     "crop": "Calcium-set tofu",
+     "why": "High calcium and protein."
+    },
+    {
+     "crop": "Collard greens or bok choy, cooked",
+     "why": "Calcium that the body absorbs well."
+    },
+    {
+     "crop": "Almonds",
+     "why": "Calcium, riboflavin."
+    }
+   ]
+  },
+  {
+   "key": "leafy_greens",
+   "label": "Leafy greens",
+   "match": "lettuce|romaine|spinach|kale|salad mix|salad kit|bagged salad|spring mix|arugula|leafy green|collard|chard",
+   "nutrients": [
+    "vitamin K",
+    "folate",
+    "vitamin A (beta-carotene)",
+    "fiber"
+   ],
+   "substitutes": [
+    {
+     "crop": "Broccoli",
+     "why": "Similar vitamin K, folate and fiber, plus vitamin C. Eat it cooked."
+    },
+    {
+     "crop": "Cabbage (green or red)",
+     "why": "Vitamin K and C and fiber; a firm head that's less exposed than loose leaves."
+    },
+    {
+     "crop": "Bok choy, cooked",
+     "why": "Vitamin A, K and calcium, close to spinach."
+    },
+    {
+     "crop": "Sweet potato or carrots",
+     "why": "Covers the beta-carotene (vitamin A) gap."
+    }
+   ]
+  },
+  {
+   "key": "herbs",
+   "label": "Fresh herbs",
+   "match": "cilantro|parsley|basil|dill|mint|herb",
+   "nutrients": [
+    "vitamin K",
+    "vitamin C",
+    "flavor compounds"
+   ],
+   "substitutes": [
+    {
+     "crop": "Dried herbs",
+     "why": "Same flavor family; drying lowers the water available for germs."
+    },
+    {
+     "crop": "Scallions or chives, cooked",
+     "why": "Fresh green flavor and vitamin K."
+    },
+    {
+     "crop": "Lime or lemon zest",
+     "why": "Bright flavor and vitamin C."
+    }
+   ]
+  },
+  {
+   "key": "sprouts",
+   "label": "Sprouts",
+   "match": "sprout|microgreen",
+   "nutrients": [
+    "vitamin C",
+    "vitamin K",
+    "folate"
+   ],
+   "substitutes": [
+    {
+     "crop": "Shredded cabbage",
+     "why": "Same crunch, with vitamin C and K."
+    },
+    {
+     "crop": "Snow peas or sugar snap peas",
+     "why": "Crunch, vitamin C, folate."
+    },
+    {
+     "crop": "Broccoli florets",
+     "why": "Similar nutrients to broccoli sprouts, including sulforaphane precursors."
+    }
+   ]
+  },
+  {
+   "key": "cucumbers",
+   "label": "Cucumbers",
+   "match": "cucumber",
+   "nutrients": [
+    "water",
+    "vitamin K",
+    "potassium"
+   ],
+   "substitutes": [
+    {
+     "crop": "Zucchini",
+     "why": "Same family; similar water, potassium and vitamin K. Good raw or cooked."
+    },
+    {
+     "crop": "Celery",
+     "why": "Crunchy, hydrating, vitamin K."
+    },
+    {
+     "crop": "Jicama",
+     "why": "Crisp and hydrating, with vitamin C and fiber."
+    }
+   ]
+  },
+  {
+   "key": "tomatoes",
+   "label": "Tomatoes",
+   "match": "tomato|salsa",
+   "nutrients": [
+    "vitamin C",
+    "lycopene",
+    "potassium"
+   ],
+   "substitutes": [
+    {
+     "crop": "Red bell pepper",
+     "why": "More vitamin C than tomato, plus carotenoids."
+    },
+    {
+     "crop": "Watermelon",
+     "why": "One of the richest lycopene sources."
+    },
+    {
+     "crop": "Pink grapefruit",
+     "why": "Lycopene and vitamin C."
+    }
+   ]
+  },
+  {
+   "key": "peppers",
+   "label": "Peppers",
+   "match": "pepper|jalape|serrano|poblano|chile|chili",
+   "nutrients": [
+    "vitamin C",
+    "vitamin A",
+    "capsaicin (hot types)"
+   ],
+   "substitutes": [
+    {
+     "crop": "Tomatoes",
+     "why": "Vitamin C and color."
+    },
+    {
+     "crop": "Broccoli",
+     "why": "High vitamin C."
+    },
+    {
+     "crop": "Dried chile flakes or powder",
+     "why": "Heat (capsaicin) without fresh produce."
+    }
+   ]
+  },
+  {
+   "key": "onions",
+   "label": "Onions and garlic",
+   "match": "onion|garlic|shallot|scallion|leek",
+   "nutrients": [
+    "quercetin",
+    "prebiotic fiber (inulin)",
+    "sulfur compounds"
+   ],
+   "substitutes": [
+    {
+     "crop": "Leeks",
+     "why": "Same allium family, prebiotic fiber, milder taste. Check it isn't from the same grower."
+    },
+    {
+     "crop": "Chives",
+     "why": "Allium flavor and vitamin K."
+    },
+    {
+     "crop": "Fennel bulb",
+     "why": "Sweet, aromatic base for cooking, with fiber."
+    }
+   ]
+  },
+  {
+   "key": "melons",
+   "label": "Melons",
+   "match": "cantaloupe|melon|honeydew",
+   "nutrients": [
+    "vitamin A (beta-carotene)",
+    "vitamin C",
+    "potassium"
+   ],
+   "substitutes": [
+    {
+     "crop": "Mango",
+     "why": "Close match for beta-carotene and vitamin C."
+    },
+    {
+     "crop": "Papaya",
+     "why": "Vitamin C, beta-carotene, potassium."
+    },
+    {
+     "crop": "Apricots",
+     "why": "Beta-carotene and potassium."
+    }
+   ]
+  },
+  {
+   "key": "berries",
+   "label": "Berries",
+   "match": "berr|strawberr|blueberr|raspberr|blackberr",
+   "nutrients": [
+    "anthocyanins",
+    "vitamin C",
+    "fiber"
+   ],
+   "substitutes": [
+    {
+     "crop": "Cherries",
+     "why": "Anthocyanins and fiber."
+    },
+    {
+     "crop": "Red grapes",
+     "why": "Anthocyanins and resveratrol."
+    },
+    {
+     "crop": "Kiwi or oranges",
+     "why": "Cover the vitamin C."
+    },
+    {
+     "crop": "Red cabbage",
+     "why": "A vegetable source of anthocyanins."
+    }
+   ]
+  },
+  {
+   "key": "tree_fruit",
+   "label": "Apples, pears and stone fruit",
+   "match": "apple|pear|peach|nectarine|plum|cherr",
+   "nutrients": [
+    "fiber (pectin)",
+    "vitamin C",
+    "polyphenols"
+   ],
+   "substitutes": [
+    {
+     "crop": "Pears or apples (other source)",
+     "why": "Same pectin fiber."
+    },
+    {
+     "crop": "Oranges",
+     "why": "Vitamin C and fiber."
+    },
+    {
+     "crop": "Persimmons",
+     "why": "Fiber, vitamin A, in season in fall."
+    }
+   ]
+  },
+  {
+   "key": "carrots",
+   "label": "Carrots and root vegetables",
+   "match": "carrot|beet|radish|turnip|parsnip",
+   "nutrients": [
+    "beta-carotene",
+    "fiber",
+    "potassium"
+   ],
+   "substitutes": [
+    {
+     "crop": "Sweet potato",
+     "why": "Even more beta-carotene; eaten cooked."
+    },
+    {
+     "crop": "Butternut squash or pumpkin",
+     "why": "Beta-carotene and fiber."
+    },
+    {
+     "crop": "Red bell pepper",
+     "why": "Carotenoids and crunch for raw uses."
+    }
+   ]
+  },
+  {
+   "key": "mushrooms",
+   "label": "Mushrooms",
+   "match": "mushroom|enoki|shiitake",
+   "nutrients": [
+    "B vitamins",
+    "selenium",
+    "vitamin D (UV-exposed)"
+   ],
+   "substitutes": [
+    {
+     "crop": "Eggplant",
+     "why": "Similar meaty texture in cooking."
+    },
+    {
+     "crop": "Brazil nuts (1 to 2)",
+     "why": "Cover the selenium."
+    },
+    {
+     "crop": "Lentils",
+     "why": "B vitamins and an earthy flavor."
+    }
+   ]
+  },
+  {
+   "key": "juice",
+   "label": "Juice and drinks",
+   "match": "juice|cider|smoothie|beverage|drink|tea|kombucha",
+   "nutrients": [
+    "vitamin C",
+    "potassium"
+   ],
+   "substitutes": [
+    {
+     "crop": "Whole oranges",
+     "why": "Vitamin C plus the fiber juice lacks."
+    },
+    {
+     "crop": "Kiwi or strawberries",
+     "why": "High vitamin C."
+    },
+    {
+     "crop": "Bananas or potatoes",
+     "why": "Potassium."
+    }
+   ]
+  },
+  {
+   "key": "grains",
+   "label": "Flour and grains",
+   "match": "flour|wheat|bread|pasta|cereal|granola|oat|rice|corn ?meal|tortilla|cracker|baked|cake|cookie|muffin|bagel|grain",
+   "nutrients": [
+    "complex carbohydrates",
+    "B vitamins",
+    "fiber",
+    "iron (enriched)"
+   ],
+   "substitutes": [
+    {
+     "crop": "Oats",
+     "why": "Fiber (beta-glucan), B vitamins, iron."
+    },
+    {
+     "crop": "Buckwheat",
+     "why": "Gluten-free, with magnesium and fiber."
+    },
+    {
+     "crop": "Quinoa",
+     "why": "Complete protein plus magnesium and iron."
+    },
+    {
+     "crop": "Brown rice or millet",
+     "why": "Gluten-free carbs and manganese."
+    }
+   ]
+  },
+  {
+   "key": "tree_nuts",
+   "label": "Tree nuts and seeds",
+   "match": "almond|cashew|walnut|pecan|pistachio|hazelnut|macadamia|nut\\b|nuts|seed|sesame|tahini",
+   "nutrients": [
+    "vitamin E",
+    "magnesium",
+    "healthy fats",
+    "protein"
+   ],
+   "substitutes": [
+    {
+     "crop": "Sunflower seeds",
+     "why": "Vitamin E and protein."
+    },
+    {
+     "crop": "Pumpkin seeds",
+     "why": "Magnesium, zinc and protein."
+    },
+    {
+     "crop": "Flax or chia seeds",
+     "why": "Healthy fats (omega-3 ALA) and fiber."
+    }
+   ]
+  },
+  {
+   "key": "spices",
+   "label": "Spices and seasonings",
+   "match": "cinnamon|spice|seasoning|paprika|turmeric|cumin|oregano|powder",
+   "nutrients": [
+    "flavor and polyphenols (small amounts)"
+   ],
+   "substitutes": [
+    {
+     "crop": "Fresh ginger or garlic",
+     "why": "Strong flavor from a whole crop."
+    },
+    {
+     "crop": "Nutmeg, allspice or cardamom (other brand)",
+     "why": "Warm flavor like cinnamon."
+    },
+    {
+     "crop": "Fresh turmeric root",
+     "why": "Color and curcumin from the whole root."
+    }
+   ]
+  },
+  {
+   "key": "supplements",
+   "label": "Snacks, candy and other",
+   "match": "chocolate|candy|snack|chip|bar|supplement|sauce|dressing|soup|meal|frozen|dip|hummus|spread",
+   "nutrients": [
+    "varies"
+   ],
+   "substitutes": [
+    {
+     "crop": "A whole-food swap",
+     "why": "Look at the main ingredient and pick a fresh, in-season crop from the In Season tab."
+    }
+   ]
+  }
+ ]
+}
