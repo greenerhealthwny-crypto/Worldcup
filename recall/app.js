@@ -12,16 +12,21 @@
      visits from localhost, so testing on your own computer doesn't add to the numbers. */
   var GOATCOUNTER_CODE = '';
   function track(name, title) {
-    if (window.goatcounter && typeof window.goatcounter.count === 'function') {
-      window.goatcounter.count({ path: name, title: title || name, event: true });
-    }
+    // Counting is best-effort: a failure here must never affect the page.
+    try {
+      if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+        window.goatcounter.count({ path: name, title: title || name, event: true });
+      }
+    } catch (e) { /* ignore */ }
   }
   if (/^[a-z0-9-]{2,50}$/.test(GOATCOUNTER_CODE)) {
     var gc = document.createElement('script');
     gc.async = true;
     gc.src = 'https://gc.zgo.at/count.js';
     gc.setAttribute('data-goatcounter', 'https://' + GOATCOUNTER_CODE + '.goatcounter.com/count');
-    document.head.appendChild(gc);
+    // Ad blockers often block GoatCounter; if the script can't load, just skip counting.
+    gc.onerror = function () { if (gc.parentNode) gc.parentNode.removeChild(gc); };
+    try { document.head.appendChild(gc); } catch (e) { /* counting is optional */ }
     // One listener for the whole page, so cards drawn after load are counted too.
     document.addEventListener('click', function (e) {
       var el = e.target.closest && e.target.closest('[data-track]');
