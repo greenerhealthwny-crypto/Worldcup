@@ -30,13 +30,14 @@ a{color:var(--blue)}
 button,select,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .wrap{max-width:1100px;margin:0 auto;padding:0 16px 48px}
-header{padding:22px 0 8px}
-h1{margin:0;font-size:1.6rem;letter-spacing:-.01em}
-.sub{margin:4px 0 0;color:var(--muted)}
-.menu{position:relative;margin:16px 0;display:inline-block;max-width:100%}
+.top{position:sticky;top:0;z-index:30;background:var(--bg);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:nowrap;padding:8px 0;border-bottom:1px solid var(--line)}
+header{padding:0;min-width:0}
+h1{margin:0;font-size:1.25rem;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sub{margin:10px 0 0;color:var(--muted)}
+.menu{position:relative;margin:0;flex:none}
 .menubtn{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer;font-weight:700;color:var(--ink)}
 .menubtn[aria-expanded="true"]{border-color:var(--green)}
-.menulist{position:absolute;z-index:20;left:0;top:calc(100% + 6px);min-width:min(320px,calc(100vw - 32px));background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:6px}
+.menulist{position:absolute;z-index:40;right:0;top:calc(100% + 6px);min-width:min(320px,calc(100vw - 32px));background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:6px}
 .menulist[hidden]{display:none}
 .tab{display:block;width:100%;text-align:left;background:none;border:0;border-radius:8px;padding:10px 12px;min-height:44px;cursor:pointer;font-weight:600;color:var(--ink)}
 .tab small{display:block;font-weight:400;color:var(--muted)}
@@ -127,9 +128,9 @@ th{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mu
 </head>
 <body>
 <div class="wrap">
+<div class="top">
 <header>
   <h1>Florida Crop Finder</h1>
-  <p class="sub">What is in season, who to call for bulk, and what weather and recalls could move prices.</p>
 </header>
 
 <nav class="menu" aria-label="Pages">
@@ -145,6 +146,8 @@ th{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mu
     <a class="mlink" href="https://greenerhealthwny-crypto.github.io/Worldcup/recall/">Recall Radar</a>
   </div>
 </nav>
+</div>
+<p class="sub">What is in season, who to call for bulk, and what weather and recalls could move prices.</p>
 
 <!-- ================= TAB 1 ================= -->
 <section class="panel" id="p-find" role="tabpanel" aria-labelledby="tab-find">
@@ -169,7 +172,7 @@ th{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mu
     <label class="toggle"><input type="checkbox" id="onlyAll"> Only crops in season the whole window</label>
   </div>
 
-  <div class="grid">
+  <div class="grid" style="grid-template-columns:1fr">
     <div>
       <h2>In season <span class="small" id="winlabel"></span></h2>
       <div id="crops"></div>
@@ -308,10 +311,13 @@ function renderCrops(){
   let list=CROPS.map(c=>({c,s:cropStatus(c,win)})).filter(x=>x.s&&(!type||x.c.type===type)&&(!onlyAll||x.s.n===win.length));
   list.sort((a,b)=>b.s.n-a.s.n||a.c.name.localeCompare(b.c.name));
   if(st.crop&&!list.some(x=>x.c.name===st.crop))st.crop=null;
-  $("#crops").innerHTML=list.length?list.map(({c,s})=>{
+  const sel=list.find(x=>x.c.name===st.crop);
+  const opts='<option value="">Choose a crop ('+list.length+' in season)</option>'+list.map(({c})=>`<option value="${esc(c.name)}"${c.name===st.crop?" selected":""}>${c.emoji} ${esc(c.name)}</option>`).join("");
+  const pick=`<div class="field" style="margin-bottom:10px"><label for="cropsel">Crop</label><select id="cropsel">${opts}</select></div>`;
+  $("#crops").innerHTML=pick+(!list.length?'<div class="empty">Nothing matches. Try a longer window.</div>':!sel?'<div class="empty">Pick a crop to see the farms that sell it.</div>':[sel].map(({c,s})=>{
     const strip=MN.map((m,i)=>`<i class="${c.months.includes(i+1)?"on":""} ${win.includes(i+1)&&st.h<12?"win":""}" title="${MFULL[i]}">${m[0]}</i>`).join("");
     return `<div class="croprow"><button class="crop" data-c="${esc(c.name)}" aria-pressed="${st.crop===c.name}"><span class="em" aria-hidden="true">${c.emoji}</span><span><span class="nm">${esc(c.name)}</span><span class="badge ${s.cls}">${esc(s.txt)}</span></span><span class="strip" aria-hidden="true">${strip}</span></button><button class="btn ghost cheap" data-cheap="${esc(c.name)}">Find cheapest price per lb</button></div>`;
-  }).join(""):'<div class="empty">Nothing matches. Try a longer window.</div>';
+  }).join(""));
   renderFarms();
 }
 function farmMatches(f,win){
@@ -369,6 +375,10 @@ function fillCounties(){
 }
 function renderFarms(){
   const win=windowMonths();
+  if(!st.crop){
+    $("#farmhead").textContent="Farms and wholesale hubs";
+    $("#verifyWarn").innerHTML="";$("#farms").innerHTML="";buildMsg();return;
+  }
   const list=FARMS.filter(f=>farmMatches(f,win));
   const order={"Contact verified":0}, D=f=>dist(f)??9999;
   const base=(a,b)=>(order[a.confidence]??1)-(order[b.confidence]??1)||(a.kind==="State market")-(b.kind==="State market")||a.name.localeCompare(b.name);
@@ -570,6 +580,7 @@ document.querySelectorAll("#horizon button").forEach(b=>{
 $("#region").onchange=()=>{fillCounties();renderFarms()};
 ["county","sort","fkind"].forEach(id=>$("#"+id).onchange=renderFarms);
 $("#q").oninput=renderFarms;
+$("#crops").addEventListener("change",e=>{if(e.target.id==="cropsel"){st.crop=e.target.value||null;renderCrops()}});
 $("#crops").onclick=e=>{const cb=e.target.closest("[data-cheap]");if(cb){st.crop=cb.dataset.cheap;QCROP=cb.dataset.cheap;renderCrops();openQuote();return}
   const b=e.target.closest(".crop");if(!b)return;st.crop=st.crop===b.dataset.c?null:b.dataset.c;renderCrops()};
 $("#copy").onclick=async()=>{try{await navigator.clipboard.writeText($("#msg").value);$("#copied").textContent="Copied"}catch(e){$("#msg").select();$("#copied").textContent="Press copy on your keyboard"}setTimeout(()=>$("#copied").textContent="",2500)};
