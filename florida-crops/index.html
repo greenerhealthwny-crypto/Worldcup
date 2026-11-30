@@ -33,9 +33,19 @@ button,select,input{font:inherit;color:inherit}
 header{padding:22px 0 8px}
 h1{margin:0;font-size:1.6rem;letter-spacing:-.01em}
 .sub{margin:4px 0 0;color:var(--muted)}
-.tabs{display:flex;gap:6px;margin:16px 0;border-bottom:1px solid var(--line)}
-.tab{background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px;cursor:pointer;font-weight:600;color:var(--muted)}
-.tab[aria-selected="true"]{color:var(--green);border-bottom-color:var(--green)}
+.menu{position:relative;margin:16px 0;display:inline-block;max-width:100%}
+.menubtn{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer;font-weight:700;color:var(--ink)}
+.menubtn[aria-expanded="true"]{border-color:var(--green)}
+.menulist{position:absolute;z-index:20;left:0;top:calc(100% + 6px);min-width:min(320px,calc(100vw - 32px));background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:6px}
+.menulist[hidden]{display:none}
+.tab{display:block;width:100%;text-align:left;background:none;border:0;border-radius:8px;padding:10px 12px;min-height:44px;cursor:pointer;font-weight:600;color:var(--ink)}
+.tab small{display:block;font-weight:400;color:var(--muted)}
+.tab:hover{background:var(--green-soft)}
+.tab[aria-selected="true"]{color:var(--green)}
+.tab[aria-selected="true"]::before{content:"\2713  "}
+.msep{margin:6px 12px 2px;padding-top:8px;border-top:1px solid var(--line);font-size:.8rem;color:var(--muted)}
+.mlink{display:block;padding:10px 12px;border-radius:8px;min-height:24px}
+.mlink:hover{background:var(--green-soft)}
 .panel[hidden]{display:none}
 .controls{display:flex;flex-wrap:wrap;gap:12px;align-items:end;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
 .field{display:flex;flex-direction:column;gap:4px;min-width:140px}
@@ -122,11 +132,19 @@ th{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mu
   <p class="sub">What is in season, who to call for bulk, and what weather and recalls could move prices.</p>
 </header>
 
-<div class="tabs" role="tablist" aria-label="Sections">
-  <button class="tab" role="tab" id="tab-find" aria-selected="true" aria-controls="p-find">Find crops and farms</button>
-  <button class="tab" role="tab" id="tab-sig" aria-selected="false" aria-controls="p-sig">Price signals</button>
-  <button class="tab" role="tab" id="tab-deals" aria-selected="false" aria-controls="p-deals">Deals and log</button>
-</div>
+<nav class="menu" aria-label="Pages">
+  <button class="menubtn" id="menubtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="menulist"><span id="mlabel">Find crops and farms</span> <span aria-hidden="true">&#9662;</span></button>
+  <div class="menulist" id="menulist" hidden>
+    <div role="tablist" aria-label="Sections">
+      <button class="tab" role="tab" id="tab-find" aria-selected="true" aria-controls="p-find">Find crops and farms<small>What is in season, who to call</small></button>
+      <button class="tab" role="tab" id="tab-sig" aria-selected="false" aria-controls="p-sig">Price signals<small>Weather and recalls that can move prices</small></button>
+      <button class="tab" role="tab" id="tab-deals" aria-selected="false" aria-controls="p-deals">Deals and log<small>Deal log and what to do with a bulk buy</small></button>
+    </div>
+    <div class="msep">More from Steven</div>
+    <a class="mlink" href="https://greenerhealthwny-crypto.github.io/Greenerhealthlinktree/">Link tree</a>
+    <a class="mlink" href="https://greenerhealthwny-crypto.github.io/Worldcup/recall/">Recall Radar</a>
+  </div>
+</nav>
 
 <!-- ================= TAB 1 ================= -->
 <section class="panel" id="p-find" role="tabpanel" aria-labelledby="tab-find">
@@ -198,7 +216,7 @@ th{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mu
   </div>
 
   <h2 style="margin-top:20px">Weather by region <span class="small">(last 14 days vs. the same two weeks in 2021 to 2025)</span></h2>
-  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))" id="wx"></div>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))" id="wx"><p class="small">Loading weather…</p></div>
   <p class="note">One point per region: Homestead (South), Plant City (Central), Gainesville (North). Farms in Immokalee or Belle Glade can see different rain. Data: Open-Meteo.</p>
 
   <h2 style="margin-top:20px">Recent FDA food recalls that touch Florida crops</h2>
@@ -385,18 +403,39 @@ function buildMsg(){
 // ---------- tab 2 ----------
 const REGIONS=[{n:"South",place:"Homestead",lat:25.47,lon:-80.48},{n:"Central",place:"Plant City",lat:28.02,lon:-82.12},{n:"North",place:"Gainesville",lat:29.65,lon:-82.32}];
 const WX={};
-async function jget(u,tries=3){for(let i=0;i<tries;i++){try{const r=await fetch(u);if(r.ok)return await r.json()}catch(e){}await new Promise(r=>setTimeout(r,800))}throw new Error("fetch failed")}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function jget(u,tries=3){
+  let last="fetch failed";
+  for(let i=0;i<tries;i++){
+    try{
+      const r=await fetch(u);
+      if(r.ok)return await r.json();
+      last="HTTP "+r.status;
+      await sleep(r.status===429?3000*(i+1):800);
+    }catch(e){last="blocked or offline";await sleep(800)}
+  }
+  throw new Error(last);
+}
+function cacheGet(k,ttl){try{const s=JSON.parse(localStorage.getItem("fcf_c_"+k)||"null");if(s&&s.v!==undefined)return{v:s.v,fresh:Date.now()-s.t<ttl}}catch(e){}return null}
+function cachePut(k,v){try{localStorage.setItem("fcf_c_"+k,JSON.stringify({t:Date.now(),v}))}catch(e){}}
+async function cached(k,ttl,fn){
+  const c=cacheGet(k,ttl);
+  if(c&&c.fresh)return c.v;
+  try{const v=await fn();cachePut(k,v);return v}
+  catch(e){if(c)return c.v;throw e}
+}
+const WXERR={};
 const isoDate=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 
 async function loadWeather(r){
-  const f=await jget(`https://api.open-meteo.com/v1/forecast?latitude=${r.lat}&longitude=${r.lon}&daily=precipitation_sum,temperature_2m_min,temperature_2m_max&past_days=14&forecast_days=7&precipitation_unit=inch&temperature_unit=fahrenheit&timezone=America%2FNew_York`);
+  const f=await cached("fc_"+r.n,3*3600e3,()=>jget(`https://api.open-meteo.com/v1/forecast?latitude=${r.lat}&longitude=${r.lon}&daily=precipitation_sum,temperature_2m_min,temperature_2m_max&past_days=14&forecast_days=7&precipitation_unit=inch&temperature_unit=fahrenheit&timezone=America%2FNew_York`));
   const d=f.daily, today=isoDate(new Date());
   const rows=d.time.map((t,i)=>({t,p:d.precipitation_sum[i]||0,lo:d.temperature_2m_min[i],hi:d.temperature_2m_max[i]}));
   const past=rows.filter(x=>x.t<today), fut=rows.filter(x=>x.t>=today);
   const out={rows,p14:past.slice(-14).reduce((a,x)=>a+x.p,0),next7:fut.reduce((a,x)=>a+x.p,0),lo:Math.min(...fut.map(x=>x.lo)),hi:Math.max(...fut.map(x=>x.hi)),norm:null,min:null,max:null};
   try{
     const now=new Date(), y1=now.getFullYear()-5, y2=now.getFullYear()-1;
-    const h=await jget(`https://archive-api.open-meteo.com/v1/archive?latitude=${r.lat}&longitude=${r.lon}&start_date=${y1}-01-01&end_date=${y2}-12-31&daily=precipitation_sum&precipitation_unit=inch&timezone=America%2FNew_York`);
+    const h=await cached("ar_"+r.n+"_"+y1,30*864e5,()=>jget(`https://archive-api.open-meteo.com/v1/archive?latitude=${r.lat}&longitude=${r.lon}&start_date=${y1}-01-01&end_date=${y2}-12-31&daily=precipitation_sum&precipitation_unit=inch&timezone=America%2FNew_York`));
     const map={};h.daily.time.forEach((t,i)=>map[t]=h.daily.precipitation_sum[i]||0);
     const tots=[];
     for(let y=y1;y<=y2;y++){let s=0;for(let k=14;k>=1;k--){const d0=new Date(now.getFullYear(),now.getMonth(),now.getDate()-k);s+=map[isoDate(new Date(y,d0.getMonth(),d0.getDate()))]||0}tots.push(s)}
@@ -419,10 +458,16 @@ function spark(rows){
   const bars=rows.map((r,i)=>{const h=Math.max(1,(r.p/mx)*44);return `<rect x="${(i*bw+1).toFixed(1)}" y="${(48-h).toFixed(1)}" width="${(bw-2).toFixed(1)}" height="${h.toFixed(1)}" rx="1.5" fill="${r.t>=today?"var(--blue)":"var(--green)"}" opacity="${r.t>=today?.55:1}"><title>${r.t}: ${r.p.toFixed(2)} in</title></rect>`}).join("");
   return `<svg class="spark" viewBox="0 0 ${W} 52" role="img" aria-label="Daily rainfall, past 14 days in green and next 7 days in blue">${bars}</svg>`;
 }
+function wxWhy(e){
+  if(!e)return "Weather is not loaded yet.";
+  if(/429/.test(e))return "The free weather service is limiting requests right now. Wait a minute and try again.";
+  if(/blocked/.test(e))return "This page cannot reach the weather service from here. If you are in the preview, open the live site instead.";
+  return "The weather service did not answer ("+e+"). Try again in a minute.";
+}
 function renderWeather(){
   $("#wx").innerHTML=REGIONS.map(r=>{
     const w=WX[r.n];
-    if(!w)return `<div class="card"><h2>${r.n} Florida</h2><p class="small">Weather unavailable right now.</p></div>`;
+    if(!w)return `<div class="card"><h2>${r.n} Florida</h2><p class="small">${esc(wxWhy(WXERR[r.n]))}</p><button class="btn ghost" type="button" data-retry="1">Try again</button></div>`;
     const ratio=w.norm?w.p14/w.norm:null, fl=wxFlags(w);
     return `<div class="card"><h2>${r.n} Florida <span class="small">(${r.place})</span> ${fl.map(x=>`<span class="badge ${x.cls}">${x.t}</span>`).join("")}</h2>
       <div class="stat"><div><b>${w.p14.toFixed(1)} in</b><span>rain, last 14 days</span></div>
@@ -491,11 +536,23 @@ function renderIdeas(){
   if(!ul.length)ul.push('<li>No unusual weather flags right now. Check back after the next rain or cold forecast.</li>');
   $("#ideas").innerHTML=ul.join("");
 }
+async function loadAllWeather(){
+  for(const r of REGIONS){
+    if(WX[r.n])continue;
+    try{WX[r.n]=await loadWeather(r);delete WXERR[r.n]}catch(e){WXERR[r.n]=String(e&&e.message||e)}
+    await sleep(300);
+  }
+}
+async function retryWeather(){
+  $("#wx").innerHTML='<p class="small">Loading weather…</p>';
+  await loadAllWeather();
+  renderWeather();renderIdeas();
+}
 let sigLoaded=false;
 async function loadSignals(){
   if(sigLoaded)return;sigLoaded=true;
   await Promise.all([
-    ...REGIONS.map(async r=>{try{WX[r.n]=await loadWeather(r)}catch(e){}}),
+    loadAllWeather(),
     (async()=>{try{await loadRecalls()}catch(e){$("#recalls").innerHTML='<p class="small">Recalls could not be loaded. Check your connection and refresh.</p>'}})()
   ]);
   renderWeather(); if(RECALLS.length||$("#recalls").textContent.includes("Loading"))renderRecalls(); renderIdeas();
@@ -518,11 +575,25 @@ $("#crops").onclick=e=>{const cb=e.target.closest("[data-cheap]");if(cb){st.crop
 $("#copy").onclick=async()=>{try{await navigator.clipboard.writeText($("#msg").value);$("#copied").textContent="Copied"}catch(e){$("#msg").select();$("#copied").textContent="Press copy on your keyboard"}setTimeout(()=>$("#copied").textContent="",2500)};
 $("#hideProc").onchange=renderRecalls;
 $("#dirs").innerHTML=DIRECTORIES.map(d=>`<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.name)}</a> <span class="small">· ${esc(d.note)}</span></li>`).join("");
+const TABNAME={find:"Find crops and farms",sig:"Price signals",deals:"Deals and log"};
+function setMenu(open){
+  $("#menulist").hidden=!open;$("#menubtn").setAttribute("aria-expanded",String(open));
+}
 function showTab(which){
   for(const k of ["find","sig","deals"]){$("#p-"+k).hidden=k!==which;$("#tab-"+k).setAttribute("aria-selected",String(k===which))}
+  $("#mlabel").textContent=TABNAME[which];setMenu(false);
   if(which==="sig")loadSignals();
   if(which==="deals")renderDeals();
 }
+$("#menubtn").onclick=()=>{const o=$("#menulist").hidden;setMenu(o);if(o){const a=$("#menulist [aria-selected=true]")||$("#tab-find");a.focus()}};
+document.addEventListener("click",e=>{if(!e.target.closest(".menu"))setMenu(false)});
+$("#menulist").addEventListener("keydown",e=>{
+  const items=[...document.querySelectorAll("#menulist .tab, #menulist .mlink")], i=items.indexOf(document.activeElement);
+  if(e.key==="ArrowDown"){e.preventDefault();items[(i+1)%items.length].focus()}
+  else if(e.key==="ArrowUp"){e.preventDefault();items[(i-1+items.length)%items.length].focus()}
+  else if(e.key==="Escape"){setMenu(false);$("#menubtn").focus()}
+});
+$("#wx").addEventListener("click",e=>{if(e.target.closest("[data-retry]"))retryWeather()});
 $("#tab-find").onclick=()=>showTab("find");$("#tab-sig").onclick=()=>showTab("sig");$("#tab-deals").onclick=()=>showTab("deals");
 fillCounties();
 renderCrops();
