@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Florida Crop Finder</title>
+<meta name="description" content="What is in season in Florida by month, farms and wholesale hubs to call, and live weather and recall signals that can move prices.">
+<style>
+:root{
+  --bg:#f6f4ee; --card:#ffffff; --ink:#1d2a22; --muted:#5b6b61; --line:#dcd8cc;
+  --green:#2f7d4f; --green-soft:#dff0e5; --amber:#b7791f; --amber-soft:#fbefd5;
+  --red:#b3382c; --red-soft:#fbe3df; --blue:#2b6cb0; --blue-soft:#e1ecf8; --focus:#1a5fb4;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#141a16; --card:#1c241f; --ink:#e8efe9; --muted:#9db0a3; --line:#2f3b33;
+    --green:#5fbf88; --green-soft:#1f3a2a; --amber:#e6b34f; --amber-soft:#3b2f14;
+    --red:#ef7b6e; --red-soft:#43211d; --blue:#7fb2ea; --blue-soft:#1b2d42; --focus:#7fb2ea;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141a16; --card:#1c241f; --ink:#e8efe9; --muted:#9db0a3; --line:#2f3b33;
+  --green:#5fbf88; --green-soft:#1f3a2a; --amber:#e6b34f; --amber-soft:#3b2f14;
+  --red:#ef7b6e; --red-soft:#43211d; --blue:#7fb2ea; --blue-soft:#1b2d42; --focus:#7fb2ea;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--blue)}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px 48px}
+header{padding:22px 0 8px}
+h1{margin:0;font-size:1.6rem;letter-spacing:-.01em}
+.sub{margin:4px 0 0;color:var(--muted)}
+.tabs{display:flex;gap:6px;margin:16px 0;border-bottom:1px solid var(--line)}
+.tab{background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px;cursor:pointer;font-weight:600;color:var(--muted)}
+.tab[aria-selected="true"]{color:var(--green);border-bottom-color:var(--green)}
+.panel[hidden]{display:none}
+.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:end;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.field{display:flex;flex-direction:column;gap:4px;min-width:140px}
+.field label{font-size:.8rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+select,input[type=search]{padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);min-height:42px}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--bg);padding:9px 12px;cursor:pointer;min-height:42px;border-right:1px solid var(--line)}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--green);color:#fff;font-weight:600}
+.grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:16px}
+@media(min-width:900px){.grid{grid-template-columns:1.1fr 1fr}}
+h2{font-size:1.1rem;margin:0 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.crop{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:center;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:8px;cursor:pointer}
+.crop[aria-pressed="true"]{border-color:var(--green);box-shadow:0 0 0 2px var(--green-soft)}
+.crop .em{font-size:1.5rem;grid-row:span 2}
+.crop .nm{font-weight:650}
+.badge{display:inline-block;font-size:.75rem;padding:2px 8px;border-radius:999px;background:var(--green-soft);color:var(--green);font-weight:600;margin-left:6px;white-space:nowrap}
+.badge.amber{background:var(--amber-soft);color:var(--amber)}
+.badge.red{background:var(--red-soft);color:var(--red)}
+.badge.blue{background:var(--blue-soft);color:var(--blue)}
+.badge.gray{background:var(--bg);color:var(--muted);border:1px solid var(--line)}
+.strip{display:grid;grid-template-columns:repeat(12,1fr);gap:2px;grid-column:2}
+.strip i{height:14px;border-radius:3px;background:var(--bg);border:1px solid var(--line);font-style:normal;font-size:9px;line-height:12px;text-align:center;color:var(--muted)}
+.strip i.on{background:var(--green-soft);border-color:var(--green);color:var(--green)}
+.strip i.win{box-shadow:0 0 0 2px var(--amber)}
+.farm{border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:10px;background:var(--card)}
+.farm h3{margin:0 0 2px;font-size:1rem}
+.meta{color:var(--muted);font-size:.88rem}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+.chip{font-size:.78rem;border:1px solid var(--line);border-radius:6px;padding:1px 7px;background:var(--bg)}
+.chip.hit{background:var(--green-soft);border-color:var(--green);color:var(--green);font-weight:600}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--green);background:var(--green);color:#fff;text-decoration:none;font-weight:600;cursor:pointer}
+.btn.ghost{background:none;color:var(--green)}
+.note{font-size:.88rem;color:var(--muted);margin:6px 0 0}
+.warn{background:var(--amber-soft);border:1px solid var(--amber);border-radius:10px;padding:10px 12px;font-size:.9rem;margin:0 0 12px}
+.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0}
+.stat div{background:var(--bg);border-radius:8px;padding:8px}
+.stat b{display:block;font-size:1.15rem}
+.stat span{font-size:.75rem;color:var(--muted)}
+.spark{width:100%;height:56px;display:block;margin-top:6px}
+.sig li{margin:6px 0}
+.recall{border-top:1px solid var(--line);padding:10px 0}
+.recall:first-child{border-top:0}
+.small{font-size:.85rem;color:var(--muted)}
+textarea{width:100%;min-height:120px;border:1px solid var(--line);border-radius:8px;padding:10px;background:var(--bg)}
+.empty{padding:18px;text-align:center;color:var(--muted)}
+footer{margin-top:28px;font-size:.85rem;color:var(--muted)}
+details summary{cursor:pointer;font-weight:600}
+.toggle{display:flex;align-items:center;gap:8px;min-height:42px}
+.toggle input{width:20px;height:20px}
+.grp{margin:18px 0 8px;font-size:.95rem;display:flex;flex-wrap:wrap;gap:6px;align-items:baseline;border-bottom:2px solid var(--green);padding-bottom:4px}
+.grp.reg{font-size:1.05rem;margin-top:22px;color:var(--green)}
+.grp .small{font-weight:400}
+.dist{font-weight:600}
+.addr{margin:4px 0 0;font-size:.92rem}
+input[type=text],input[type=number],input[type=date]{padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);min-height:42px;width:100%}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
+th{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.tblwrap{overflow-x:auto}
+.pos{color:var(--green);font-weight:600}.neg{color:var(--red);font-weight:600}
+.play{border:1px solid var(--line);border-radius:10px;margin:8px 0;background:var(--bg)}
+.play>summary{padding:10px 12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.play .body{padding:0 12px 12px}
+.play ul{margin:4px 0 8px;padding-left:18px}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:8px 0}
+.calc .field label{text-transform:none;letter-spacing:0}
+.out{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-top:6px}
+.croprow{display:grid;grid-template-columns:1fr auto;gap:6px;margin-bottom:8px}
+.croprow .crop{margin-bottom:0}
+.cheap{white-space:normal;max-width:112px;font-size:.78rem;text-align:center;padding:4px 8px;line-height:1.2}
+.qrow{border:1px solid var(--line);border-radius:10px;padding:10px;margin:8px 0;background:var(--bg)}
+.qrow .calc{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}
+.best{outline:2px solid var(--green)}
+.dealform{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;align-items:end}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Florida Crop Finder</h1>
+  <p class="sub">What is in season, who to call for bulk, and what weather and recalls could move prices.</p>
+</header>
+
+<div class="tabs" role="tablist" aria-label="Sections">
+  <button class="tab" role="tab" id="tab-find" aria-selected="true" aria-controls="p-find">Find crops and farms</button>
+  <button class="tab" role="tab" id="tab-sig" aria-selected="false" aria-controls="p-sig">Price signals</button>
+  <button class="tab" role="tab" id="tab-deals" aria-selected="false" aria-controls="p-deals">Deals and log</button>
+</div>
+
+<!-- ================= TAB 1 ================= -->
+<section class="panel" id="p-find" role="tabpanel" aria-labelledby="tab-find">
+  <div class="controls">
+    <div class="field">
+      <label for="start">Starting month</label>
+      <select id="start"></select>
+    </div>
+    <div class="field">
+      <label id="hl">Look ahead</label>
+      <div class="seg" role="group" aria-labelledby="hl" id="horizon">
+        <button data-h="1" aria-pressed="false">This month</button>
+        <button data-h="3" aria-pressed="true">3 months</button>
+        <button data-h="6" aria-pressed="false">6 months</button>
+        <button data-h="12" aria-pressed="false">Full year</button>
+      </div>
+    </div>
+    <div class="field">
+      <label for="ctype">Crop type</label>
+      <select id="ctype"><option value="">All crops</option><option>Fruit</option><option>Vegetable</option></select>
+    </div>
+    <label class="toggle"><input type="checkbox" id="onlyAll"> Only crops in season the whole window</label>
+  </div>
+
+  <div class="grid">
+    <div>
+      <h2>In season <span class="small" id="winlabel"></span></h2>
+      <div id="crops"></div>
+      <p class="note">Source: Fresh From Florida seasonal availability chart (FDACS). It is statewide, so South Florida usually starts earlier than North Florida. Amber outline = months in your window.</p>
+    </div>
+    <div>
+      <h2 id="farmhead">Farms and wholesale hubs</h2>
+      <div class="controls" style="margin-bottom:12px">
+        <div class="field"><label for="region">Region</label>
+          <select id="region"><option value="">All Florida</option><option>North</option><option>Central</option><option>South</option></select></div>
+        <div class="field"><label for="fkind">Type</label>
+          <select id="fkind"><option value="">All types</option><option>Wholesaler</option><option>Farm</option><option>Grove</option><option>U-pick</option></select></div>
+        <div class="field"><label for="county">County</label>
+          <select id="county"><option value="">All counties</option></select></div>
+        <div class="field"><label for="sort">Order</label>
+          <select id="sort"><option value="grp">Group by region and county</option><option value="near">Nearest to Newberry first</option></select></div>
+        <div class="field" style="flex:1"><label for="q">Search</label><input type="search" id="q" placeholder="Name or town"></div>
+      </div>
+      <div class="card" id="quote" hidden style="margin-bottom:12px"></div>
+      <div class="warn" id="verifyWarn"></div>
+      <div id="farms"></div>
+
+      <div class="card" style="margin-top:16px">
+        <h2>Message to send a farm</h2>
+        <textarea id="msg" aria-label="Outreach message"></textarea>
+        <div class="actions"><button class="btn" id="copy">Copy message</button><span class="small" id="copied" role="status"></span></div>
+      </div>
+
+      <div class="card" style="margin-top:16px">
+        <h2>Find more sellers</h2>
+        <ul id="dirs" style="margin:0;padding-left:18px"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TAB 2 ================= -->
+<section class="panel" id="p-sig" role="tabpanel" aria-labelledby="tab-sig" hidden>
+  <div class="warn">These are early-warning flags, not price forecasts. A wet region can mean fewer or later crops, but only a call to a grower or a price report confirms it. Prices are not connected yet (see the last card).</div>
+
+  <div class="card">
+    <h2>What to watch right now</h2>
+    <ul class="sig" id="ideas"><li class="small">Loading weather and recalls…</li></ul>
+  </div>
+
+  <h2 style="margin-top:20px">Weather by region <span class="small">(last 14 days vs. the same two weeks in 2021 to 2025)</span></h2>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))" id="wx"></div>
+  <p class="note">One point per region: Homestead (South), Plant City (Central), Gainesville (North). Farms in Immokalee or Belle Glade can see different rain. Data: Open-Meteo.</p>
+
+  <h2 style="margin-top:20px">Recent FDA food recalls that touch Florida crops</h2>
+  <div class="card">
+    <label class="toggle"><input type="checkbox" id="hideProc" checked> Hide processed foods (sauces, spices, snacks, salads kits)</label>
+    <div id="recalls"><p class="small">Loading recalls…</p></div>
+    <p class="note">Source: openFDA food enforcement reports, last 120 days. Matches are by keyword in the product description, so read the product before acting. A recall on one brand or lot does not always move the crop's price.</p>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h2>Wholesale prices <span class="badge gray">not connected</span></h2>
+    <p style="margin:0 0 8px">USDA Market News publishes daily terminal-market prices for watermelon, tomato and most other crops. Its data service needs a free key, and the site could not reach it without one. Once a key is added, this card can show each crop's price against its 4-week average, which is the clearest buy signal.</p>
+    <p class="small" style="margin:0">Until then, compare prices by hand at <a href="https://www.ams.usda.gov/market-news/fruits-vegetables" target="_blank" rel="noopener">USDA Market News for fruits and vegetables</a>.</p>
+  </div>
+</section>
+
+<!-- ================= TAB 3 ================= -->
+<section class="panel" id="p-deals" role="tabpanel" aria-labelledby="tab-deals" hidden>
+  <div class="warn">This page does not scan Facebook Marketplace for you. Marketplace needs your login, and a website cannot sign in as you. What it does: one-tap Marketplace searches for each crop in season, and a log that works out your cost per piece and profit. Turn on notifications for a Marketplace search inside Facebook so new listings reach your phone.</div>
+
+  <div class="card">
+    <h2>Marketplace searches for crops in season <span class="small" id="dwin"></span></h2>
+    <p class="small" style="margin-top:0">The window follows the month and look-ahead you picked on the first tab. Each link opens Marketplace in your browser or the Facebook app, using your own location.</p>
+    <div id="mlinks" class="chips"></div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h2>What to do with it <span class="small">(ideas, food rules and cost-benefit)</span></h2>
+    <div class="warn">Food rules vary by product and change. These notes come from the pages linked on each idea and are not legal advice. Anything marked "Ask FDACS first" should be confirmed with the Florida Department of Agriculture and Consumer Services before you spend money.</div>
+    <p class="small" style="margin-top:0">Ideas appear for crops in season in your window. Open one, fill in your own numbers, and the calculator shows cost per unit and profit per batch. Nothing is pre-filled except your last logged cost for that crop.</p>
+    <div id="plays"></div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h2>Your focus crops</h2>
+    <div id="focus"></div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h2>Deal log</h2>
+    <form id="dealform" class="dealform" autocomplete="off">
+      <div class="field"><label for="d-date">Date</label><input type="date" id="d-date" required></div>
+      <div class="field"><label for="d-crop">Crop</label><select id="d-crop"></select></div>
+      <div class="field"><label for="d-where">Seller or source</label><input type="text" id="d-where" placeholder="Facebook Marketplace" maxlength="80"></div>
+      <div class="field"><label for="d-qty">How many</label><input type="number" id="d-qty" min="0" step="any" required></div>
+      <div class="field"><label for="d-unit">Unit</label><input type="text" id="d-unit" value="whole" maxlength="20"></div>
+      <div class="field"><label for="d-paid">Total paid ($)</label><input type="number" id="d-paid" min="0" step="0.01" required></div>
+      <div class="field"><label for="d-sell">Resale each ($)</label><input type="number" id="d-sell" min="0" step="0.01" placeholder="optional"></div>
+      <div class="field"><button class="btn" type="submit">Add deal</button></div>
+    </form>
+    <div class="tblwrap" style="margin-top:12px"><table id="dealtbl"></table></div>
+    <div class="actions"><button class="btn ghost" id="dexport" type="button">Download CSV</button><button class="btn ghost" id="dclear" type="button">Clear log</button></div>
+    <p class="note">The log is saved in this browser on this device only. It is not uploaded anywhere, so it will not appear on the GitHub site for other visitors, and clearing site data erases it. Download the CSV to keep a copy. The first row is the watermelon purchase you described, so edit or delete it if the numbers differ.</p>
+  </div>
+</section>
+
+<footer>
+  <p>Contact details are copied only from the pages named on each card. Phone numbers and hours change, so confirm before driving out. "Name-based" crop tags are guesses from a business name, so ask what they actually have.</p>
+</footer>
+</div>
+
+<script src="crops.js"></script>
+<script src="farms.js"></script>
+<script src="geo.js"></script>
+<script src="ideas.js"></script>
+<script>
+const MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const MFULL=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const st={start:new Date().getMonth()+1,h:3,crop:null};
+try{const s=JSON.parse(localStorage.getItem("fcf")||"{}"); if(s.h)st.h=s.h;}catch(e){}
+const save=()=>{try{localStorage.setItem("fcf",JSON.stringify({h:st.h}))}catch(e){}};
+
+function windowMonths(){const a=[];for(let i=0;i<st.h;i++)a.push(((st.start-1+i)%12)+1);return a}
+function cropStatus(c,win){
+  const inW=win.filter(m=>c.months.includes(m));
+  if(!inW.length)return null;
+  if(inW.length===win.length)return {txt:win.length===1?"In season":"All window",cls:"",n:inW.length};
+  if(c.months.includes(win[0])){const last=inW[inW.length-1];return {txt:"Ends after "+MN[last-1],cls:"amber",n:inW.length}}
+  return {txt:"Starts "+MN[inW[0]-1],cls:"blue",n:inW.length};
+}
+
+// ---------- tab 1 ----------
+function renderCrops(){
+  const win=windowMonths();
+  $("#winlabel").textContent=st.h===12?"(all year)":"("+MN[win[0]-1]+(win.length>1?" to "+MN[win[win.length-1]-1]:"")+")";
+  const type=$("#ctype").value, onlyAll=$("#onlyAll").checked;
+  let list=CROPS.map(c=>({c,s:cropStatus(c,win)})).filter(x=>x.s&&(!type||x.c.type===type)&&(!onlyAll||x.s.n===win.length));
+  list.sort((a,b)=>b.s.n-a.s.n||a.c.name.localeCompare(b.c.name));
+  if(st.crop&&!list.some(x=>x.c.name===st.crop))st.crop=null;
+  $("#crops").innerHTML=list.length?list.map(({c,s})=>{
+    const strip=MN.map((m,i)=>`<i class="${c.months.includes(i+1)?"on":""} ${win.includes(i+1)&&st.h<12?"win":""}" title="${MFULL[i]}">${m[0]}</i>`).join("");
+    return `<div class="croprow"><button class="crop" data-c="${esc(c.name)}" aria-pressed="${st.crop===c.name}"><span class="em" aria-hidden="true">${c.emoji}</span><span><span class="nm">${esc(c.name)}</span><span class="badge ${s.cls}">${esc(s.txt)}</span></span><span class="strip" aria-hidden="true">${strip}</span></button><button class="btn ghost cheap" data-cheap="${esc(c.name)}">Find cheapest price per lb</button></div>`;
+  }).join(""):'<div class="empty">Nothing matches. Try a longer window.</div>';
+  renderFarms();
+}
+function farmMatches(f,win){
+  const q=$("#q").value.trim().toLowerCase(), reg=$("#region").value, k=$("#fkind").value;
+  if(reg&&f.region!==reg)return false;
+  if($("#county").value&&f.county!==$("#county").value)return false;
+  if(k&&!f.kind.toLowerCase().includes(k.toLowerCase()))return false;
+  if(q&&!(f.name+" "+f.city+" "+f.county).toLowerCase().includes(q))return false;
+  if(st.crop)return f.crops.includes(st.crop)||f.basis==="market";
+  const inWin=CROPS.filter(c=>cropStatus(c,win)).map(c=>c.name);
+  return f.crops.some(c=>inWin.includes(c))||f.basis==="market";
+}
+function socialBtns(f){
+  try{
+  if(!f||!f.name)return "";
+  const q=f=>encodeURIComponent(f.name+" "+(f.city||"")+" FL");
+  const okFb=typeof f.facebook==="string"&&/^https:\/\/(www\.|m\.)?facebook\.com\//i.test(f.facebook);
+  let h="";
+  if(okFb)h+=`<a class="btn" target="_blank" rel="noopener" href="${esc(f.facebook)}">Facebook page</a>`;
+  else h+=`<a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/search?q=${q(f)}+site%3Afacebook.com">Find on Facebook</a>`;
+  h+=`<a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/search?q=${q(f)}+site%3Ainstagram.com">Instagram</a>`;
+  return h;
+}catch(e){console.warn("socialBtns failed",e);return ""}
+}
+function farmCard(f,win){
+  const inWin=CROPS.filter(c=>cropStatus(c,win)).map(c=>c.name);
+  const chips=f.crops.length?f.crops.map(c=>`<span class="chip ${(st.crop?c===st.crop:inWin.includes(c))?"hit":""}">${esc(c)}</span>`).join(""):'<span class="chip">Mixed produce, ask the office</span>';
+  const basisTxt={listed:"Crops listed by source",category:"Broad categories listed, confirm which",name:"Crops guessed from name, confirm",market:"Tenants vary"}[f.basis];
+  const acts=[];
+  if(f.phone)acts.push(`<a class="btn" href="tel:${esc(f.phone.replace(/[^\d+]/g,""))}">Call ${esc(f.phone)}</a>`);
+  if(f.email)acts.push(`<a class="btn ghost" href="mailto:${esc(f.email)}?subject=${encodeURIComponent("Bulk produce purchase")}">Email</a>`);
+  if(f.website)acts.push(`<a class="btn ghost" href="${esc(f.website)}" target="_blank" rel="noopener">Website</a>`);
+  if(!acts.length)acts.push(`<a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/search?q=${encodeURIComponent(f.name+" "+f.city+" FL phone")}">Look up phone</a>`);
+  if(!f.phone&&!f.email)acts.push(socialBtns(f));
+  const cc=f.confidence==="Contact verified"?"":"amber";
+  const d=dist(f), place=(f.address?f.address+", ":"")+f.city+", FL";
+  acts.push(`<a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent("Newberry, FL")}&destination=${encodeURIComponent(place)}">Directions</a>`);
+  const addrLine=f.address?`<p class="addr">📍 ${esc(f.address)}, ${esc(f.city)}, FL${f.addrNote?` <span class="small">(${esc(f.addrNote)})</span>`:""}</p>`:`<p class="addr small">📍 No street address on file. Directions go to ${esc(f.city)}.</p>`;
+  return `<article class="farm"><h3>${esc(f.name)}</h3>
+  <div class="meta">${esc(f.kind)} · ${esc(f.city)}, ${esc(f.county)} Co. · ${esc(f.region)} FL${d!=null?` · <span class="dist">${Math.round(d)} mi</span> from Newberry (straight line)`:""} <span class="badge ${cc||""}">${esc(f.confidence)}</span></div>
+  ${addrLine}
+  <div class="chips">${chips}</div>
+  <div class="small">${esc(basisTxt)}</div>
+  <p class="note">${esc(f.notes)}</p>
+  <div class="actions">${acts.join("")}</div>
+  <p class="note">Source: ${esc(f.source)}</p></article>`;
+}
+function hav(a,b){const R=3958.8,r=x=>x*Math.PI/180,dl=r(b[0]-a[0]),dn=r(b[1]-a[1]);const h=Math.sin(dl/2)**2+Math.cos(r(a[0]))*Math.cos(r(b[0]))*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
+function dist(f){const g=GEO[f.city+"|"+f.county];return g?hav([ORIGIN.lat,ORIGIN.lon],g):null}
+function fillCounties(){
+  const reg=$("#region").value, cur=$("#county").value;
+  const cs=[...new Set(FARMS.filter(f=>!reg||f.region===reg).map(f=>f.county))].sort();
+  $("#county").innerHTML='<option value="">All counties</option>'+cs.map(c=>`<option>${esc(c)}</option>`).join("");
+  $("#county").value=cs.includes(cur)?cur:"";
+}
+function renderFarms(){
+  const win=windowMonths();
+  const list=FARMS.filter(f=>farmMatches(f,win));
+  const order={"Contact verified":0}, D=f=>dist(f)??9999;
+  const base=(a,b)=>(order[a.confidence]??1)-(order[b.confidence]??1)||(a.kind==="State market")-(b.kind==="State market")||a.name.localeCompare(b.name);
+  if($("#sort").value==="near")list.sort((a,b)=>D(a)-D(b)||base(a,b)); else list.sort(base);
+  $("#farmhead").textContent=(st.crop?st.crop+": ":"")+"Farms and wholesale hubs ("+list.length+")";
+  const verified=list.filter(f=>f.confidence==="Contact verified").length;
+  $("#verifyWarn").innerHTML=`<b>${verified}</b> of these have a phone or email confirmed from a source page. The rest are leads: a name and town, or a market office. Start with the verified ones, then use the "Look up phone" and "Find on Facebook" buttons for the rest.`;
+  let html="";
+  if(!list.length)html='<div class="empty">No sellers listed for this crop and region yet. Try "All Florida" or the directories below.</div>';
+  else if($("#sort").value==="near")html=list.map(f=>farmCard(f,win)).join("");
+  else{
+    const regs=["North","Central","South"];
+    for(const r of regs){
+      const inR=list.filter(f=>f.region===r); if(!inR.length)continue;
+      html+=`<h3 class="grp reg">${r} Florida <span class="small">${inR.length} seller${inR.length>1?"s":""}</span></h3>`;
+      const byC={}; inR.forEach(f=>(byC[f.county]=byC[f.county]||[]).push(f));
+      const cs=Object.keys(byC).sort((a,b)=>Math.min(...byC[a].map(D))-Math.min(...byC[b].map(D)));
+      for(const c of cs){
+        const md=Math.min(...byC[c].map(D));
+        html+=`<h3 class="grp">${esc(c)} County <span class="small">${byC[c].length} · ${md<9999?"about "+Math.round(md)+" mi from Newberry":""}</span></h3>`+byC[c].map(f=>farmCard(f,win)).join("");
+      }
+    }
+  }
+  $("#farms").innerHTML=html;
+  buildMsg();
+}
+function buildMsg(){
+  const crop=st.crop||"[crop]";
+  $("#msg").value=`Hi, my name is Steven. I'm a small business owner in Newberry and I'm looking to buy ${crop} in bulk. Do you sell by the case, bin or truckload to small buyers? What's your price per unit or pound, and do you sell seconds or culls at a lower price? I can pick up. When is your next harvest? Thanks, Steven`;
+}
+
+// ---------- tab 2 ----------
+const REGIONS=[{n:"South",place:"Homestead",lat:25.47,lon:-80.48},{n:"Central",place:"Plant City",lat:28.02,lon:-82.12},{n:"North",place:"Gainesville",lat:29.65,lon:-82.32}];
+const WX={};
+async function jget(u,tries=3){for(let i=0;i<tries;i++){try{const r=await fetch(u);if(r.ok)return await r.json()}catch(e){}await new Promise(r=>setTimeout(r,800))}throw new Error("fetch failed")}
+const isoDate=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+
+async function loadWeather(r){
+  const f=await jget(`https://api.open-meteo.com/v1/forecast?latitude=${r.lat}&longitude=${r.lon}&daily=precipitation_sum,temperature_2m_min,temperature_2m_max&past_days=14&forecast_days=7&precipitation_unit=inch&temperature_unit=fahrenheit&timezone=America%2FNew_York`);
+  const d=f.daily, today=isoDate(new Date());
+  const rows=d.time.map((t,i)=>({t,p:d.precipitation_sum[i]||0,lo:d.temperature_2m_min[i],hi:d.temperature_2m_max[i]}));
+  const past=rows.filter(x=>x.t<today), fut=rows.filter(x=>x.t>=today);
+  const out={rows,p14:past.slice(-14).reduce((a,x)=>a+x.p,0),next7:fut.reduce((a,x)=>a+x.p,0),lo:Math.min(...fut.map(x=>x.lo)),hi:Math.max(...fut.map(x=>x.hi)),norm:null,min:null,max:null};
+  try{
+    const now=new Date(), y1=now.getFullYear()-5, y2=now.getFullYear()-1;
+    const h=await jget(`https://archive-api.open-meteo.com/v1/archive?latitude=${r.lat}&longitude=${r.lon}&start_date=${y1}-01-01&end_date=${y2}-12-31&daily=precipitation_sum&precipitation_unit=inch&timezone=America%2FNew_York`);
+    const map={};h.daily.time.forEach((t,i)=>map[t]=h.daily.precipitation_sum[i]||0);
+    const tots=[];
+    for(let y=y1;y<=y2;y++){let s=0;for(let k=14;k>=1;k--){const d0=new Date(now.getFullYear(),now.getMonth(),now.getDate()-k);s+=map[isoDate(new Date(y,d0.getMonth(),d0.getDate()))]||0}tots.push(s)}
+    out.norm=tots.reduce((a,b)=>a+b,0)/tots.length;out.min=Math.min(...tots);out.max=Math.max(...tots);
+  }catch(e){}
+  return out;
+}
+function wxFlags(w){
+  const f=[];
+  if(w.norm!=null){
+    if(w.p14>=3&&w.p14>=2*w.norm)f.push({k:"wet",t:"Very wet",cls:"blue"});
+    else if(w.norm>=1&&w.p14<=0.25*w.norm)f.push({k:"dry",t:"Very dry",cls:"amber"});
+  }
+  if(w.lo<=36)f.push({k:"frost",t:"Frost risk",cls:"red"});
+  if(w.hi>=95)f.push({k:"heat",t:"Heat",cls:"amber"});
+  return f;
+}
+function spark(rows){
+  const mx=Math.max(0.5,...rows.map(r=>r.p)), W=210, bw=W/rows.length, today=isoDate(new Date());
+  const bars=rows.map((r,i)=>{const h=Math.max(1,(r.p/mx)*44);return `<rect x="${(i*bw+1).toFixed(1)}" y="${(48-h).toFixed(1)}" width="${(bw-2).toFixed(1)}" height="${h.toFixed(1)}" rx="1.5" fill="${r.t>=today?"var(--blue)":"var(--green)"}" opacity="${r.t>=today?.55:1}"><title>${r.t}: ${r.p.toFixed(2)} in</title></rect>`}).join("");
+  return `<svg class="spark" viewBox="0 0 ${W} 52" role="img" aria-label="Daily rainfall, past 14 days in green and next 7 days in blue">${bars}</svg>`;
+}
+function renderWeather(){
+  $("#wx").innerHTML=REGIONS.map(r=>{
+    const w=WX[r.n];
+    if(!w)return `<div class="card"><h2>${r.n} Florida</h2><p class="small">Weather unavailable right now.</p></div>`;
+    const ratio=w.norm?w.p14/w.norm:null, fl=wxFlags(w);
+    return `<div class="card"><h2>${r.n} Florida <span class="small">(${r.place})</span> ${fl.map(x=>`<span class="badge ${x.cls}">${x.t}</span>`).join("")}</h2>
+      <div class="stat"><div><b>${w.p14.toFixed(1)} in</b><span>rain, last 14 days</span></div>
+      <div><b>${w.norm!=null?w.norm.toFixed(1)+" in":"n/a"}</b><span>usual (5-yr avg)</span></div>
+      <div><b>${ratio?ratio.toFixed(1)+"×":"n/a"}</b><span>vs usual</span></div></div>
+      <div class="small">Next 7 days: ${w.next7.toFixed(1)} in rain · lows near ${w.lo.toFixed(0)}°F · highs up to ${w.hi.toFixed(0)}°F${w.max!=null?` · wettest of last 5 years: ${w.max.toFixed(1)} in`:""}</div>
+      ${spark(w.rows)}<div class="small">Green: past 14 days · Blue: forecast</div></div>`;
+  }).join("");
+}
+
+const PROCESSED=/\b(sauce|salsa|dressing|powder|seasoning|spice|chip|chips|soup|sandwich|wrap|bowl|dip|hummus|jam|jelly|juice|smoothie|frozen|meal|kit|pizza|burrito|noodle|snack|bar|cookie|gummy|candy|paste|puree|ketchup|marinade|rub|blend|salad|chili|stew)\b/i;
+const CONTAM=/salmonella|listeria|e\. ?coli|hepatitis|cyclospora|norovirus|botulism|pathogen|foreign|undeclared/i;
+let RECALLS=[];
+async function loadRecalls(){
+  const to=new Date(), from=new Date(Date.now()-120*864e5), fmt=d=>d.getFullYear()+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0");
+  const q=encodeURIComponent(`report_date:[${fmt(from)} TO ${fmt(to)}]`);
+  const j=await jget(`https://api.fda.gov/food/enforcement.json?search=${q}&sort=report_date:desc&limit=1000`);
+  const names=CROPS.map(c=>({n:c.name,re:new RegExp("\\b"+({"Blackberry":"blackberr(y|ies)","Blueberry":"blueberr(y|ies)","Strawberry":"strawberr(y|ies)","Snap Beans":"(snap|green) beans?","Sweet Corn":"(sweet )?corn","Bell Pepper":"(bell )?peppers?","Collard Greens":"collards?( greens)?","Tomato":"tomato(es)?","Potato":"potato(es)?","Mushroom":"mushrooms?","Cucumber":"cucumbers?","Peach":"peach(es)?","Mango":"mango(es)?","Orange":"oranges?","Tangerine":"tangerines?","Carrot":"carrots?","Radish":"radish(es)?","Squash":"squash","Lettuce":"lettuce|romaine","Cilantro":"cilantro","Watermelon":"watermelon","Cantaloupe":"cantaloupe","Avocado":"avocados?","Spinach":"spinach","Celery":"celery","Cabbage":"cabbage","Broccoli":"broccoli","Cauliflower":"cauliflower","Eggplant":"eggplants?","Endive":"endive","Escarole":"escarole","Grapefruit":"grapefruit","Peanut":"peanuts?","Pineberry":"pineberr(y|ies)"}[c.name]||c.name.toLowerCase())+"\\b","i")}));
+  RECALLS=(j.results||[]).map(r=>{
+    const desc=r.product_description||"";
+    const hit=names.filter(x=>x.re.test(desc)).map(x=>x.n);
+    return hit.length?{crops:hit,firm:r.recalling_firm,desc,reason:r.reason_for_recall||"",cls:r.classification,date:r.report_date,status:r.status,dist:r.distribution_pattern||"",state:r.state,processed:PROCESSED.test(desc)}:null;
+  }).filter(Boolean);
+}
+function renderRecalls(){
+  const hide=$("#hideProc").checked;
+  const list=RECALLS.filter(r=>!(hide&&r.processed));
+  const el=$("#recalls");
+  if(!list.length){el.innerHTML='<p class="small">No matching recalls in the last 120 days with these filters.</p>';return}
+  el.innerHTML=list.slice(0,40).map(r=>{
+    const d=r.date?`${r.date.slice(0,4)}-${r.date.slice(4,6)}-${r.date.slice(6)}`:"";
+    const fl=/florida|\bfl\b|nationwide|all states|southeast/i.test(r.dist);
+    return `<div class="recall"><div>${r.crops.map(c=>`<span class="badge">${esc(c)}</span>`).join("")}<span class="badge ${r.cls==="Class I"?"red":"amber"}">${esc(r.cls||"")}</span>${CONTAM.test(r.reason)?'<span class="badge red">Contamination</span>':""}${fl?'<span class="badge blue">May reach FL</span>':""}</div>
+    <div style="margin-top:4px"><b>${esc(r.firm)}</b> · ${esc(d)} · ${esc(r.status)}</div>
+    <div class="small">${esc(r.desc.slice(0,220))}${r.desc.length>220?"…":""}</div>
+    <div class="small"><i>Reason:</i> ${esc(r.reason.slice(0,200))}${r.reason.length>200?"…":""}</div></div>`;
+  }).join("")+(list.length>40?`<p class="small">Showing 40 of ${list.length}.</p>`:"");
+}
+function renderIdeas(){
+  // crops whose season OPENS in the next 4 months (young plants are going in the ground now)
+  const nowM=new Date().getMonth()+1, nxt=[1,2,3,4].map(i=>((nowM-1+i)%12)+1);
+  const upcoming=CROPS.filter(c=>nxt.some(m=>c.months.includes(m)&&!c.months.includes(((m+10)%12)+1)))
+    .map(c=>({name:c.name,open:nxt.find(m=>c.months.includes(m)&&!c.months.includes(((m+10)%12)+1))}))
+    .sort((a,b)=>nxt.indexOf(a.open)-nxt.indexOf(b.open)||a.name.localeCompare(b.name));
+  const upTxt=upcoming.map(c=>`${c.name} (${MN[c.open-1]})`).join(", ");
+  const ul=[];
+  REGIONS.forEach(r=>{
+    const w=WX[r.n]; if(!w)return;
+    const fl=wxFlags(w);
+    const ratio=w.norm?(w.p14/w.norm).toFixed(1):null;
+    fl.forEach(f=>{
+      if(f.k==="wet")ul.push(`<li><b>${r.n} Florida is very wet:</b> ${w.p14.toFixed(1)} in in 14 days${ratio?`, ${ratio}× the usual`:""}. Heavy rain can delay planting and hurt young plants, which can mean a thinner start to the next season from this region. Seasons opening in the next 4 months: ${upTxt}. Ask growers here how their fields look, and price the same crop from a region without a wet flag.</li>`);
+      if(f.k==="dry")ul.push(`<li><b>${r.n} Florida is very dry:</b> only ${w.p14.toFixed(1)} in in 14 days against ${w.norm.toFixed(1)} in usual. Irrigation cost and smaller yields are the thing to ask growers about.</li>`);
+      if(f.k==="frost")ul.push(`<li><b>${r.n} Florida frost risk:</b> forecast low near ${w.lo.toFixed(0)}°F. Cold snaps are the fastest way to cut supply of tender crops like tomato, pepper, cucumber, squash and snap beans, and prices can jump within days. Check again before buying forward.</li>`);
+      if(f.k==="heat")ul.push(`<li><b>${r.n} Florida heat:</b> highs up to ${w.hi.toFixed(0)}°F in the forecast.</li>`);
+    });
+  });
+  const clear=REGIONS.filter(r=>WX[r.n]&&!wxFlags(WX[r.n]).some(f=>f.k==="wet"));
+  if(clear.length&&REGIONS.some(r=>WX[r.n]&&wxFlags(WX[r.n]).some(f=>f.k==="wet")))ul.push(`<li><b>Regions not flagged wet:</b> ${clear.map(r=>r.n).join(", ")} Florida. These are the places to price first if a wet region's crop looks short. Out-of-state sellers (Georgia and Alabama for watermelon, for example) are another option.</li>`);
+  const rc=RECALLS.filter(r=>!r.processed&&CONTAM.test(r.reason));
+  if(rc.length){
+    const counts={};rc.forEach(r=>r.crops.forEach(c=>counts[c]=(counts[c]||0)+1));
+    const top=Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,5).map(([c,n])=>`${c} (${n})`).join(", ");
+    ul.push(`<li><b>Recent contamination recalls on fresh-looking products:</b> ${top}. After a recall, demand for that crop can drop for a while and buyers get pickier about sourcing, which can be a chance to buy cheap if you can show a clean source.</li>`);
+  }
+  if(!ul.length)ul.push('<li>No unusual weather flags right now. Check back after the next rain or cold forecast.</li>');
+  $("#ideas").innerHTML=ul.join("");
+}
+let sigLoaded=false;
+async function loadSignals(){
+  if(sigLoaded)return;sigLoaded=true;
+  await Promise.all([
+    ...REGIONS.map(async r=>{try{WX[r.n]=await loadWeather(r)}catch(e){}}),
+    (async()=>{try{await loadRecalls()}catch(e){$("#recalls").innerHTML='<p class="small">Recalls could not be loaded. Check your connection and refresh.</p>'}})()
+  ]);
+  renderWeather(); if(RECALLS.length||$("#recalls").textContent.includes("Loading"))renderRecalls(); renderIdeas();
+}
+
+// ---------- wiring ----------
+$("#start").innerHTML=MFULL.map((m,i)=>`<option value="${i+1}">${m}</option>`).join("");
+$("#start").value=st.start;
+$("#start").onchange=e=>{st.start=+e.target.value;renderCrops()};
+document.querySelectorAll("#horizon button").forEach(b=>{
+  b.setAttribute("aria-pressed",String(+b.dataset.h===st.h));
+  b.onclick=()=>{st.h=+b.dataset.h;save();document.querySelectorAll("#horizon button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));renderCrops()};
+});
+["ctype","onlyAll"].forEach(id=>$("#"+id).onchange=renderCrops);
+$("#region").onchange=()=>{fillCounties();renderFarms()};
+["county","sort","fkind"].forEach(id=>$("#"+id).onchange=renderFarms);
+$("#q").oninput=renderFarms;
+$("#crops").onclick=e=>{const cb=e.target.closest("[data-cheap]");if(cb){st.crop=cb.dataset.cheap;QCROP=cb.dataset.cheap;renderCrops();openQuote();return}
+  const b=e.target.closest(".crop");if(!b)return;st.crop=st.crop===b.dataset.c?null:b.dataset.c;renderCrops()};
+$("#copy").onclick=async()=>{try{await navigator.clipboard.writeText($("#msg").value);$("#copied").textContent="Copied"}catch(e){$("#msg").select();$("#copied").textContent="Press copy on your keyboard"}setTimeout(()=>$("#copied").textContent="",2500)};
+$("#hideProc").onchange=renderRecalls;
+$("#dirs").innerHTML=DIRECTORIES.map(d=>`<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.name)}</a> <span class="small">· ${esc(d.note)}</span></li>`).join("");
+function showTab(which){
+  for(const k of ["find","sig","deals"]){$("#p-"+k).hidden=k!==which;$("#tab-"+k).setAttribute("aria-selected",String(k===which))}
+  if(which==="sig")loadSignals();
+  if(which==="deals")renderDeals();
+}
+$("#tab-find").onclick=()=>showTab("find");$("#tab-sig").onclick=()=>showTab("sig");$("#tab-deals").onclick=()=>showTab("deals");
+fillCounties();
+renderCrops();
+
+// ---------- tab 3: deals ----------
+const FOCUS=["Watermelon","Strawberry","Blueberry"];
+function ranges(ms){const out=[];let s=null,p=null;const set=new Set(ms);
+  const start=ms.filter(m=>!set.has(((m+10)%12)+1));
+  if(!start.length)return "all year";
+  for(const a of start){let b=a;while(set.has((b%12)+1)&&(b%12)+1!==a)b=(b%12)+1;out.push(a===b?MN[a-1]:MN[a-1]+" to "+MN[b-1])}
+  return out.join(", ")}
+function lastCost(crop){const d=DEALS.find(x=>x.crop===crop&&x.qty>0&&x.paid>0);return d?(d.paid/d.qty):null}
+function playsFor(c){return PLAYS[c.name]||(c.type==="Fruit"?GENERIC_FRUIT:GENERIC_VEG)}
+function renderPlays(inW){
+  const open=new Set([...document.querySelectorAll("#plays details[open]")].map(d=>d.dataset.k));
+  const vals={};document.querySelectorAll("#plays details").forEach(d=>vals[d.dataset.k]=[...d.querySelectorAll("input")].map(i=>i.value));
+  $("#plays").innerHTML=[...inW].sort((a,b)=>(FOCUS.includes(b.name)-FOCUS.includes(a.name))||a.name.localeCompare(b.name)).map(c=>{
+    const h=`<h3 style="margin:14px 0 4px">${c.emoji} ${esc(c.name)}</h3>`;
+    return h+playsFor(c).map(p=>{
+      const k=c.name+"|"+p.id, tier=TIERS[p.tier], lc=lastCost(c.name);
+      const li=a=>"<ul>"+a.map(x=>`<li>${esc(x)}</li>`).join("")+"</ul>";
+      const src=p.src.map(s=>`<a href="${esc(SRC[s].u)}" target="_blank" rel="noopener">${esc(SRC[s].t)}</a>`).join(" · ");
+      const fld=(i,l,v)=>`<div class="field"><label>${l}</label><input type="number" min="0" step="any" data-i="${i}" value="${v==null?"":esc(v)}"></div>`;
+      return `<details class="play" data-k="${esc(k)}"${open.has(k)?" open":""}><summary><b>${esc(p.name)}</b><span class="badge ${tier.cls}">${esc(tier.t)}</span></summary><div class="body">
+      <p style="margin:0 0 6px">${esc(p.idea)}</p><p class="small" style="margin:0 0 6px">${esc(tier.d)}</p>
+      <b>Rules</b>${li(p.rules)}<b>Food safety</b>${li(p.safety)}<b>Costs to count</b>${li(p.costs)}
+      <b>Cost-benefit calculator</b>
+      <div class="calc">${fld(0,"Your cost per "+(c.type==="Fruit"?"piece or lb":"unit")+" of produce ($)",lc!=null?lc.toFixed(2):"")}${fld(1,"Produce used per batch",null)}${fld(2,"Product made per batch (units)",null)}${fld(3,"Packaging per product unit ($)",null)}${fld(4,"Other costs per batch ($): labor, permit share, shipping",null)}${fld(5,"Sell price per product unit ($)",null)}</div>
+      <div class="out" aria-live="polite">Fill in the boxes to see the result.</div>
+      <p class="note">Sources: ${src}</p></div></details>`}).join("")}).join("")||'<p class="small">Nothing in season in this window.</p>';
+  document.querySelectorAll("#plays details").forEach(d=>{const v=vals[d.dataset.k];if(v)[...d.querySelectorAll("input")].forEach((i,n)=>{if(v[n]!==undefined&&v[n]!=="")i.value=v[n]});calcPlay(d)});
+}
+function calcPlay(d){
+  const v=[...d.querySelectorAll("input")].map(i=>i.value===""?null:+i.value), out=d.querySelector(".out");
+  if(v.slice(0,6).some(x=>x==null)){out.textContent="Fill in all six boxes to see the result.";return}
+  const [a,b,c,pk,oth,sell]=v; if(!(c>0)){out.textContent="Product made per batch must be above zero.";return}
+  const cost=a*b+pk*c+oth, cu=cost/c, rev=sell*c, pr=rev-cost, mg=rev>0?pr/rev*100:0;
+  out.innerHTML=`Batch cost <b>${usd(cost)}</b> · cost per unit <b>${usd(cu)}</b> (your break-even price) · revenue <b>${usd(rev)}</b> · profit <b class="${pr>=0?"pos":"neg"}">${usd(pr)}</b> · margin <b class="${pr>=0?"pos":"neg"}">${mg.toFixed(0)}%</b>. This does not count unsold product, so knock the units down to what you can really sell.`}
+$("#plays").addEventListener("input",e=>{const d=e.target.closest("details");if(d)calcPlay(d)});
+const DKEY="fcf_deals";
+function loadDeals(){try{const s=localStorage.getItem(DKEY);if(s)return JSON.parse(s)}catch(e){}
+  return [{date:"Last season",crop:"Watermelon",where:"Facebook Marketplace seller (your example)",qty:60,unit:"whole",paid:50,sell:null}]}
+let DEALS=loadDeals();
+const saveDeals=()=>{try{localStorage.setItem(DKEY,JSON.stringify(DEALS))}catch(e){}};
+const usd=n=>"$"+n.toFixed(2);
+function renderDeals(){
+  const win=windowMonths();
+  $("#dwin").textContent="("+MN[win[0]-1]+(win.length>1?" to "+MN[win[win.length-1]-1]:"")+")";
+  const inW=CROPS.filter(c=>cropStatus(c,win));
+  $("#mlinks").innerHTML=inW.map(c=>`<a class="btn ghost" target="_blank" rel="noopener" href="https://www.facebook.com/marketplace/search/?query=${encodeURIComponent(c.name)}">${c.emoji} ${esc(c.name)}</a>`).join("")||'<span class="small">Nothing in season in this window.</span>';
+  $("#focus").innerHTML=FOCUS.map(n=>CROPS.find(c=>c.name===n)).filter(Boolean).map(c=>`<p style="margin:6px 0"><b>${c.emoji} ${esc(c.name)}</b>: statewide season ${esc(ranges(c.months))}</p>`).join("")+'<p class="note">Statewide window from the state chart. North Florida usually peaks later than South Florida, so the same crop can be bought in two regions across more weeks.</p>';
+  renderPlays(inW);
+  if(!$("#d-crop").options.length)$("#d-crop").innerHTML=CROPS.map(c=>`<option>${esc(c.name)}</option>`).join("");
+  if(!$("#d-date").value)$("#d-date").value=isoDate(new Date());
+  const rows=DEALS.map((d,i)=>{const cu=d.qty>0?d.paid/d.qty:null;const pr=d.sell!=null&&cu!=null?(d.sell-cu)*d.qty:null;
+    return `<tr><td>${esc(d.date)}</td><td>${esc(d.crop)}</td><td>${esc(d.where||"")}</td><td>${esc(d.qty)} ${esc(d.unit||"")}</td><td>${usd(+d.paid)}</td><td><b>${cu!=null?usd(cu):""}</b></td><td>${d.sell!=null?usd(+d.sell):""}</td><td class="${pr==null?"":pr>=0?"pos":"neg"}">${pr!=null?usd(pr):""}</td><td><button class="btn ghost" data-del="${i}" aria-label="Delete this deal">Delete</button></td></tr>`}).join("");
+  const spent=DEALS.reduce((a,d)=>a+(+d.paid||0),0), prof=DEALS.reduce((a,d)=>{const cu=d.qty>0?d.paid/d.qty:null;return d.sell!=null&&cu!=null?a+(d.sell-cu)*d.qty:a},0);
+  $("#dealtbl").innerHTML=`<thead><tr><th>Date</th><th>Crop</th><th>Source</th><th>Qty</th><th>Paid</th><th>Cost each</th><th>Resale each</th><th>Profit</th><th></th></tr></thead><tbody>${rows||'<tr><td colspan="9" class="small">No deals yet.</td></tr>'}</tbody><tfoot><tr><th colspan="4">Total</th><th>${usd(spent)}</th><th colspan="2"></th><th>${usd(prof)}</th><th></th></tr></tfoot>`;
+}
+$("#dealform").onsubmit=e=>{e.preventDefault();
+  const sell=$("#d-sell").value;
+  DEALS.unshift({date:$("#d-date").value,crop:$("#d-crop").value,where:$("#d-where").value.trim(),qty:+$("#d-qty").value,unit:$("#d-unit").value.trim(),paid:+$("#d-paid").value,sell:sell===""?null:+sell});
+  saveDeals();e.target.reset();$("#d-unit").value="whole";renderDeals()};
+$("#dealtbl").onclick=e=>{const b=e.target.closest("[data-del]");if(!b)return;DEALS.splice(+b.dataset.del,1);saveDeals();renderDeals()};
+$("#dclear").onclick=()=>{if(confirm("Delete every deal in this log?")){DEALS=[];saveDeals();renderDeals()}};
+$("#dexport").onclick=()=>{try{const q=v=>'"'+String(v==null?"":v).replace(/"/g,'""')+'"';
+  const csv=["Date,Crop,Source,Qty,Unit,Paid,Cost each,Resale each,Profit"].concat(DEALS.map(d=>{const cu=d.qty>0?d.paid/d.qty:"";return [d.date,d.crop,d.where,d.qty,d.unit,d.paid,cu===""?"":cu.toFixed(2),d.sell==null?"":d.sell,d.sell!=null&&cu!==""?((d.sell-cu)*d.qty).toFixed(2):""].map(q).join(",")})).join("\n");
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download="deal-log.csv";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}catch(e){alert("Could not create the file here. Copy the rows from the table instead.")}};
+
+// ---------- cheapest price per pound ----------
+var QCROP=null;
+const QKEY="fcf_quotes";
+let QUOTES={};try{QUOTES=JSON.parse(localStorage.getItem(QKEY)||"{}")}catch(e){}
+const saveQ=()=>{try{localStorage.setItem(QKEY,JSON.stringify(QUOTES))}catch(e){}};
+function perLb(q){if(!q||!(q.price>0))return null;if(!q.unit||q.unit==="lb")return q.price;return q.lbs>0?q.price/q.lbs:null}
+function quoteMsg(crop){
+  const d=new Date(),wd=d.toLocaleDateString("en-US",{weekday:"long"}),md=d.toLocaleDateString("en-US",{month:"long",day:"numeric"});
+  return `Hi there, happy ${wd}, ${md},\n\nHope you and your family are doing well.\n\nI'm Steven, a small buyer in Newberry, and I'd like to buy ${crop} straight from the grower:\n\n- What is your price per pound, or per piece and the average weight?\n- What is the case, bin or pallet size, and the smallest amount you will sell?\n- Do you have seconds, culls or overstock at a lower price?\n- Are you running any sales right now?\n- When can I pick up, and where?\n\nThanks,\nSteven`;
+}
+function quoteVendors(){return FARMS.filter(f=>f.crops.includes(QCROP)).sort((a,b)=>(dist(a)??9999)-(dist(b)??9999))}
+function openQuote(){
+  const box=$("#quote"); if(!QCROP){box.hidden=true;return}
+  const vs=quoteVendors(), emails=vs.filter(f=>f.email).map(f=>f.email), nophone=vs.filter(f=>!f.phone&&!f.email).length;
+  const rows=vs.map(f=>{
+    const q=QUOTES[QCROP+"|"+f.id]||{}, d=dist(f);
+    const acts=[];
+    if(f.phone)acts.push(`<a class="btn" href="tel:${esc(f.phone.replace(/[^\d+]/g,""))}">Call ${esc(f.phone)}</a>`);
+    if(f.email)acts.push(`<span class="small">${esc(f.email)}</span>`);
+    if(f.website)acts.push(`<a class="btn ghost" href="${esc(f.website)}" target="_blank" rel="noopener">Check site for sales</a>`);
+    if(!f.phone&&!f.email)acts.push(`<a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/search?q=${encodeURIComponent(f.name+" "+f.city+" FL phone")}">Look up phone</a>`);
+    if(!f.phone&&!f.email)acts.push(socialBtns(f));
+    return `<div class="qrow" data-id="${esc(f.id)}"><b>${esc(f.name)}</b> <span class="small">${esc(f.city)}, ${esc(f.county)} Co.${d!=null?" · "+Math.round(d)+" mi":""}</span>
+    <div class="actions">${acts.join("")}</div>
+    <div class="calc">
+      <div class="field"><label>Quoted price ($)</label><input type="number" min="0" step="any" data-q="price" value="${q.price??""}"></div>
+      <div class="field"><label>Priced per</label><select data-q="unit">${[["lb","pound"],["each","piece"],["case","case or bin"]].map(([v,l])=>`<option value="${v}"${q.unit===v?" selected":""}>${l}</option>`).join("")}</select></div>
+      <div class="field"><label>Pounds in that piece, case or bin</label><input type="number" min="0" step="any" data-q="lbs" value="${q.lbs??""}"></div>
+      <div class="field"><label>Note (sale, minimum)</label><input type="text" data-q="note" maxlength="80" value="${esc(q.note||"")}"></div>
+    </div><div class="small perlb"></div></div>`}).join("");
+  box.hidden=false;
+  box.innerHTML=`<h2>Cheapest price per pound: ${esc(QCROP)} <button class="btn ghost" id="qclose" type="button" style="min-height:32px">Close</button></h2>
+  <div class="warn">The site cannot send messages by itself. It writes one message, opens it in your email app for every vendor with a published email, and gives you a call list for the rest. Type in each quote below and the cheapest price per pound sorts to the top.</div>
+  <label class="small" for="qmsg">Message (edit it first)</label>
+  <textarea id="qmsg">${esc(quoteMsg(QCROP))}</textarea>
+  <div class="actions"><a class="btn" id="qmail" href="#">${emails.length?"Open email to "+emails.length+" vendor"+(emails.length>1?"s":"")+" (BCC)":"No vendor emails on file"}</a><button class="btn ghost" id="qcopy" type="button">Copy message</button><span class="small" id="qcopied" role="status"></span></div>
+  ${emails.length?`<p class="note">Addresses, in case your email app does not open: ${esc(emails.join(", "))}</p>`:""}
+  <p class="note">${vs.length} vendor${vs.length===1?"":"s"} list ${esc(QCROP)}. ${vs.length-emails.length} ha${vs.length-emails.length===1?"s":"ve"} no published email, so call them${nophone?" (the "+nophone+" with no phone or email need a Facebook or phone lookup first)":""}. Pick a seller's own website to look for posted specials, because the page cannot read other websites for you.</p>
+  <h3 style="margin:14px 0 4px">Quotes</h3>${rows||'<div class="empty">No vendors are listed for this crop yet.</div>'}
+  <h3 style="margin:14px 0 4px">Cheapest first</h3><div id="qcmp" class="tblwrap"></div>
+  <p class="note">Price per pound for pieces and cases comes from the pounds you enter, so ask each vendor for the average weight. Quotes are saved in this browser only.</p>`;
+  const msg=$("#qmsg"), mail=$("#qmail");
+  const sync=()=>{mail.href=emails.length?"mailto:?bcc="+encodeURIComponent(emails.join(","))+"&subject="+encodeURIComponent("Bulk "+QCROP+" prices")+"&body="+encodeURIComponent(msg.value):"#"};
+  msg.oninput=sync;sync();
+  mail.onclick=e=>{if(!emails.length){e.preventDefault();return}
+    $("#qcopied").textContent="";let left=false;const mark=()=>{left=true};
+    window.addEventListener("blur",mark,{once:true});document.addEventListener("visibilitychange",mark,{once:true});
+    setTimeout(()=>{window.removeEventListener("blur",mark);document.removeEventListener("visibilitychange",mark);
+      if(!left)$("#qcopied").textContent="No email app opened? Use Copy message and paste it into any email or text."},1800)};
+  $("#qcopy").onclick=async()=>{try{await navigator.clipboard.writeText(msg.value);$("#qcopied").textContent="Copied"}catch(e){msg.select();$("#qcopied").textContent="Press copy on your keyboard"}setTimeout(()=>$("#qcopied").textContent="",2500)};
+  $("#qclose").onclick=()=>{QCROP=null;box.hidden=true};
+  box.oninput=e=>{const f=e.target.closest("[data-q]"),row=e.target.closest(".qrow");if(!f||!row)return;
+    const k=QCROP+"|"+row.dataset.id,q=QUOTES[k]=QUOTES[k]||{};const key=f.dataset.q;
+    q[key]=(key==="unit"||key==="note")?f.value:(f.value===""?null:+f.value);saveQ();updateQuotes()};
+  box.onchange=box.oninput;
+  updateQuotes();
+  box.scrollIntoView({block:"nearest"});
+}
+function updateQuotes(){
+  const vs=quoteVendors(), list=[];
+  document.querySelectorAll("#quote .qrow").forEach(r=>{
+    const f=vs.find(x=>x.id===r.dataset.id),q=QUOTES[QCROP+"|"+r.dataset.id],p=perLb(q);
+    r.querySelector(".perlb").textContent=p!=null?"= "+usd(p)+" per pound":(q&&q.price>0&&q.unit&&q.unit!=="lb"?"Enter the pounds to get a price per pound.":"");
+    r.classList.remove("best");if(p!=null)list.push({f,p,q})});
+  list.sort((a,b)=>a.p-b.p);
+  if(list.length){const best=list[0].f.id;document.querySelectorAll("#quote .qrow").forEach(r=>r.classList.toggle("best",r.dataset.id===best))}
+  $("#qcmp").innerHTML=list.length?`<table><thead><tr><th>Vendor</th><th>$ per lb</th><th>Quoted</th><th>Note</th></tr></thead><tbody>${list.map((x,i)=>`<tr><td>${i===0?"<b>Cheapest:</b> ":""}${esc(x.f.name)}</td><td class="${i===0?"pos":""}"><b>${usd(x.p)}</b></td><td>${usd(+x.q.price)} per ${!x.q.unit||x.q.unit==="lb"?"lb":x.q.unit==="each"?"piece":"case"}</td><td>${esc(x.q.note||"")}</td></tr>`).join("")}</tbody></table>`:'<p class="small">No quotes yet. Enter a price above and it shows up here.</p>'}
+if(location.hash==="#signals")showTab("sig");
+if(location.hash==="#deals")showTab("deals");
+</script>
+</body>
+</html>
