@@ -1,13 +1,73 @@
 {
- "updated": "2026-11-30T08:39:10+00:00",
+ "updated": "2026-12-01T02:30:56+00:00",
  "sources": [
   {
    "name": "FreshPlaza",
    "ok": true,
-   "count": 9
+   "count": 6
   }
  ],
  "articles": [
+  {
+   "title": "Avocado output in Australia rises 24% as farmgate value falls 11%",
+   "link": "https://www.freshplaza.com/north-america/article/9897445/avocado-output-in-australia-rises-24-as-farmgate-value-falls-11/",
+   "date": "2026-11-30",
+   "summary": "Australian avocado growers harvested a record 162,384 tons in the 2025/26 season, up 24 per cent from the previous year, according to an industry report released by Avocados Australia on 26 November 2026. Despite the increase in harvest volumes, the gross crop value declined by 7 per cent to AU$740…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Adverse weather cuts South Africa's grape and stone fruit export forecasts",
+   "link": "https://www.freshplaza.com/north-america/article/9897451/adverse-weather-cuts-south-africa-s-grape-and-stone-fruit-export-forecasts/",
+   "date": "2026-11-30",
+   "summary": "South African fruit export forecasts have been revised downward following winter floods and heat waves linked to El Niño, affecting table grape, stone fruit, and citrus volumes. The South African Table Grape Industry has reduced its export forecast for the season through March 2027, with the crop…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Washington apple growers face rising costs as exports decline 25%",
+   "link": "https://www.freshplaza.com/north-america/article/9897489/washington-apple-growers-face-rising-costs-as-exports-decline-25/",
+   "date": "2026-11-30",
+   "summary": "Rising cultivation costs and declining export opportunities are affecting apple growers in Washington, U.S. Fifth-generation grower Sean Gilbert of Gilbert Orchards has removed approximately 20.23 hectares of apple orchards, leaving the land unplanted to limit financial losses. Higher labor and operating…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Hail damage reduces cranberry yields in Wisconsin as growing costs rise",
+   "link": "https://www.freshplaza.com/north-america/article/9897492/hail-damage-reduces-cranberry-yields-in-wisconsin-as-growing-costs-rise/",
+   "date": "2026-11-30",
+   "summary": "Cranberry growers in the U.S. Midwest expect below-average yields this season following two consecutive years of adverse weather conditions, while cultivation costs continue to rise. Wisconsin, which accounts for around 60 per cent of the U.S. cranberry crop, experienced an extended hail season.…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "South Africa's fruit exports face port constraints as El Niño threatens 2027 yields",
+   "link": "https://www.freshplaza.com/article/9897456/south-africa-s-fruit-exports-face-port-constraints-as-el-nino-threatens-2027-yields/",
+   "date": "2026-11-30",
+   "summary": "South Africa's fruit sector recorded favorable harvests in 2026, although flooding and port constraints affected exports. According to Wandile Sihlobo, chief economist at the Agricultural Business Chamber of South Africa (Agbiz), El Niño could affect fruit and vegetable yields in 2027. The Citrus…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Drought reduces Brussels sprout sizes in the UK ahead of Christmas",
+   "link": "https://www.freshplaza.com/article/9897514/drought-reduces-brussels-sprout-sizes-in-the-uk-ahead-of-christmas/",
+   "date": "2026-11-30",
+   "summary": "Brussels sprout growers in the UK are reporting higher volumes of smaller sprouts following summer heatwaves and drought conditions across Wales and much of England. Limited water reserves restricted irrigation, slowing crop development in brassicas, including Brussels sprouts, cabbages, broccoli, and…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
   {
    "title": "Idaho's 2026 potato crop falls 13% as yields decline",
    "link": "https://www.freshplaza.com/north-america/article/9896612/idaho-s-2026-potato-crop-falls-13-as-yields-decline/",

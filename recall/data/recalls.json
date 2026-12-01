@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T08:39:10+00:00",
+ "updated": "2026-12-01T02:30:56+00:00",
  "sources": [
   {
    "name": "FDA enforcement reports (openFDA)",
    "ok": true,
-   "count": 358
+   "count": 376
   },
   {
    "name": "FDA recall announcements (RSS)",
@@ -25,6 +25,27 @@
  ],
  "recalls": [
   {
+   "id": "fdarss-kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allerge",
+   "source": "FDA",
+   "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
+   "product": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions",
+   "reason": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [],
+   "date": "2026-11-30",
+   "reported": "2026-11-30",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "peanuts"
+  },
+  {
    "id": "fdarss-abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-al",
    "source": "FDA",
    "title": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to undeclared allergen",
@@ -44,6 +65,435 @@
    ],
    "hazard": "allergen",
    "food": "tree_nuts"
+  },
+  {
+   "id": "fda-H-0218-2027",
+   "source": "FDA",
+   "title": "Smith Teamaker Wellness Tea Assortment",
+   "product": "Smith Teamaker Wellness Tea Assortment. Each carton consists of 30 sachets - NET WT 2.57 OZ (73 G) (10 sachets are Lullaby Blend No. 40 Lullaby; 10 sachets are No. 54 Golden Lights; 10 sachets are No. 15 Sooth Sayer). Case: 6 (30-ct cartons), Net wt. per case: 0.97lb. Item #68028. Carton UPC 850008925955. Case UPC 10850008925952 No. 40 Lullaby is caffeine free tea. Ingredients: Organic Chamomile, Organic Lemongrass, Organic Ashwagandha, Organic Lemon Balm, Organic Lavender, Organic Licorice. Smith Teamaker P.O. Box 29136 Portland, Oregon 97296.",
+   "reason": "Tea products containing Ashwagandha (an unsafe food additive).",
+   "firm": "Smith Teamaker, LLC",
+   "classification": "Class II",
+   "status": "Ongoing",
+   "distribution": "Nationwide and in Canada.",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-10-07",
+   "reported": "2026-11-25",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "other"
+   ],
+   "hazard": "other",
+   "food": "juice"
+  },
+  {
+   "id": "fda-H-0223-2027",
+   "source": "FDA",
+   "title": "Great Value Organic Blueberries",
+   "product": "Great Value Organic Blueberries, Net Wt 10 OZ (283 g), Keep Frozen. UPC 78742-11213. Resealable Bag. Distributed by: Walmart Inc, Bentonville, AR 72716. 5 bags per shipping case.",
+   "reason": "Potential E. coli O145:H28 Contamination",
+   "firm": "Frutas y Hortalizas del Sur S.A.",
+   "classification": "Class I",
+   "status": "Ongoing",
+   "distribution": "Nationwide",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-10-01",
+   "reported": "2026-11-25",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "ecoli"
+   ],
+   "hazard": "ecoli",
+   "food": "berries"
+  },
+  {
+   "id": "fda-H-0222-2027",
+   "source": "FDA",
+   "title": "Candy Power for Man, organic honey, 60 pieces",
+   "product": "Candy Power for Man, organic honey, 60 pieces. Packaged in factory-sealed cardboard retail box containing 60 pieces. The 60-piece box contains 10 smaller boxes of 6 candies each. Net weight: 300 g. UPC/Barcode: 5285002251390",
+   "reason": "Undeclared tadalafil",
+   "firm": "Eros Apothecary",
+   "classification": "Class I",
+   "status": "Ongoing",
+   "distribution": "Distributed via eBay within the United States.",
+   "states": [
+    "CA"
+   ],
+   "date": "2026-11-03",
+   "reported": "2026-11-25",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "unapproved",
+    "labeling"
+   ],
+   "hazard": "unapproved",
+   "food": "seafood"
+  },
+  {
+   "id": "fda-H-0210-2027",
+   "source": "FDA",
+   "title": "ORGANIC MUNG BEANS",
+   "product": "ORGANIC MUNG BEANS. 2lb (907g) - packed in a plastic bag. UPC - 000080112600 Shelf stable. Packaged by Vitamin Cottage Natural Food Markets, Inc. Lakewood, CO 80228",
+   "reason": "Product may contain glass fragments approximately 5 mm in diameter.",
+   "firm": "Vitamin Cottage Natural Foods Market, Inc",
+   "classification": "Class II",
+   "status": "Ongoing",
+   "distribution": "Recalled product was distributed in the following states: AR, AZ, CO, IA, ID, KS, LA, MN, MO, MS, MT, ND, NE, NM, NV, OK, OR, SD, TX, UT, WA, WI, and WY.",
+   "states": [
+    "AR",
+    "AZ",
+    "CO",
+    "IA",
+    "ID",
+    "KS",
+    "LA",
+    "MN",
+    "MO",
+    "MS",
+    "MT",
+    "ND",
+    "NE",
+    "NM",
+    "NV",
+    "OK",
+    "OR",
+    "SD",
+    "TX",
+    "UT",
+    "WA",
+    "WI",
+    "WY"
+   ],
+   "date": "2026-10-19",
+   "reported": "2026-11-25",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "foreign_material"
+   ],
+   "hazard": "foreign_material",
+   "food": null
+  },
+  {
+   "id": "fda-H-0224-2027",
+   "source": "FDA",
+   "title": "Great Value Organic Triple Berry Blend",
+   "product": "Great Value Organic Triple Berry Blend. Strawberries, Blackberries, Blueberries. Net Wt 10 OZ (283 g), Keep Frozen. UPC 78742-11226. Resealable Bag. Distributed by: Walmart Inc, Bentonville, AR 72716. 5 bags per shipping case.",
+   "reason": "Potential E. coli O145:H28 Contamination",
+   "firm": "Frutas y Hortalizas del Sur S.A.",
+   "classification": "Class I",
+   "status": "Ongoing",
+   "distribution": "Nationwide",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-10-01",
+   "reported": "2026-11-25",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "ecoli"
+   ],
+   "hazard": "ecoli",
+   "food": "berries"
+  },
+  {
+   "id": "fda-H-0211-2027",
+   "source": "FDA",
+   "title": "Ever Fresh Fruit Co",
+   "product": "Ever Fresh Fruit Co. Salted Caramel Popcorn Base, Item FCPB1861. Product is refrigerated, packaged in 5-gallon plastic pail, NET WT 50 LBS. No UPC. Ingredients: Water, Sugar, Brown Sugar, Natural and Artificial Flavor, Modified Food Starch, Salt, Citric Acid, Potassium Sorbate (preservative), Sodium Benzoate (preservative). Allergens: Milk. 35855 SE Kelso Road, Boring, Oregon 97009",
+   "reason": "undeclared sesame.",
+   "firm": "Ever Fresh Fruit Company LLC",
+   "classification": "Class I",
+   "status": "Terminated",
+   "distribution": "Distributed in OR.",
+   "states": [
+    "OR"
+   ],
+   "date": "2025-01-30",
+   "reported": "2026-11-25",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "dairy"
+  },
+  {
+   "id": "fda-",
+   "source": "FDA",
+   "title": "Sanniu Salt and Pepper Soda Biscuits",
+   "product": "Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926664705713",
+   "reason": "Biscuit cracker contain undeclared allergen ingredients (milk and shellfish)",
+   "firm": "Shanghai Sanniu Food Co., Ltd",
+   "classification": "Not Yet Classified",
+   "status": "Ongoing",
+   "distribution": "Product was distributed to 14 US importers located in California, Illinois, Massachusetts, and New York.",
+   "states": [
+    "CA",
+    "IL",
+    "MA",
+    "NY"
+   ],
+   "date": "2026-11-07",
+   "reported": "2026-11-25",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "peppers"
+  },
+  {
+   "id": "fda-H-0230-2027",
+   "source": "FDA",
+   "title": "OsteoDenx dietary supplement capsules",
+   "product": "OsteoDenx dietary supplement capsules; \"Bio-replenishment for healthy bone formation & improved joint mobility. Sold in 30 capsule and 60 capsule blister packs. 30 count UPC: 8 57294 00722 8 60 count UPC: 8 57294 00734 1 30 count UPC (Amazon): 8 57294 00725 9 60 count UPC (Amazon): 8 57294 00724 2",
+   "reason": "Dietary supplement contains undeclared Milk",
+   "firm": "BioQuad LLC",
+   "classification": "Class I",
+   "status": "Ongoing",
+   "distribution": "Product was distributed to 415 domestic customer nationwide. This includes direct to consumers, distributors, and one dental clinic. 1 foreign consignee.",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-11-13",
+   "reported": "2026-11-25",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "supplements"
+  },
+  {
+   "id": "fda-H-0213-2027",
+   "source": "FDA",
+   "title": "Healthy Land",
+   "product": "Healthy Land; Salmon Milt; Prostar; Human Energy; Controls Prostate Enlargement, Help Easy Urinate, Improve Bladder & Urine Health, Improve Stamina, No Fatigue; 120 capsules/ 750mg UPC: 210591508049",
+   "reason": "Undeclared allergen ingredient (Milk)",
+   "firm": "TCM Product, Inc.",
+   "classification": "Class I",
+   "status": "Ongoing",
+   "distribution": "Product was manufactured for a single healthcare customer Healthy Land, located in Southern California.",
+   "states": [
+    "CA"
+   ],
+   "date": "2026-11-02",
+   "reported": "2026-11-25",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "seafood"
+  },
+  {
+   "id": "fda-H-0221-2027",
+   "source": "FDA",
+   "title": "Pineapple Caffeine / 2606161",
+   "product": "Pineapple Caffeine / 2606161",
+   "reason": "Undeclared milk allergen",
+   "firm": "Rocky Mountain Nutrition, LLC",
+   "classification": "Class I",
+   "status": "Ongoing",
+   "distribution": "Nationwide via Amazon",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-10-30",
+   "reported": "2026-11-25",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "tree_fruit"
+  },
+  {
+   "id": "fda-H-0225-2027",
+   "source": "FDA",
+   "title": "Tader Joe's Organic Mixed Berry Blend",
+   "product": "Tader Joe's Organic Mixed Berry Blend. Strawberries, Blackberries, Blueberries & Raspberries. Net Wt 12 OZ (340 g), Keep Frozen. SKU # 97765-19547 UPC 00977654. Resealable Bag. Dist. & Sold Exclusively by: Trader Joe's, Monrovia, CA 91016. 24 bags per shipping case.",
+   "reason": "Potential E. coli O145:H28 Contamination",
+   "firm": "Frutas y Hortalizas del Sur S.A.",
+   "classification": "Class I",
+   "status": "Ongoing",
+   "distribution": "Nationwide",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-10-01",
+   "reported": "2026-11-25",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "ecoli"
+   ],
+   "hazard": "ecoli",
+   "food": "berries"
+  },
+  {
+   "id": "fda-H-0219-2027",
+   "source": "FDA",
+   "title": "Duritos Ruedas (Wheels)",
+   "product": "Duritos Ruedas (Wheels); NET WT 8 oz (226.8g); UPC: 032327008902",
+   "reason": "Undeclared FD&C Yellow 6",
+   "firm": "La Fiesta Food Products, LLC",
+   "classification": "Class II",
+   "status": "Ongoing",
+   "distribution": "Product was distributed nationwide to 56 unique customers.",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-11-09",
+   "reported": "2026-11-25",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "color_additive",
+    "labeling"
+   ],
+   "hazard": "color_additive",
+   "food": null
+  },
+  {
+   "id": "fda-H-0220-2027",
+   "source": "FDA",
+   "title": "Island Punch Caffeine / 2512293 Island Punch Caffeine / 2607291 and 2607302",
+   "product": "Island Punch Caffeine / 2512293 Island Punch Caffeine / 2607291 and 2607302",
+   "reason": "Undeclared milk allergen",
+   "firm": "Rocky Mountain Nutrition, LLC",
+   "classification": "Class I",
+   "status": "Ongoing",
+   "distribution": "Nationwide via Amazon",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-10-30",
+   "reported": "2026-11-25",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": null
+  },
+  {
+   "id": "fda-H-0212-2027",
+   "source": "FDA",
+   "title": "Broccoli Seeds Green Sprouting Calabrese, packed in plastic film bags",
+   "product": "Broccoli Seeds Green Sprouting Calabrese, packed in plastic film bags. Item GS070, Net 1.0 LB. UPC 023077-007017. Sold as 24 (1-lb bags) per case.",
+   "reason": "Potential Salmonella contamination.",
+   "firm": "BWI Companies, Inc",
+   "classification": "Class I",
+   "status": "Ongoing",
+   "distribution": "TX only.",
+   "states": [
+    "TX"
+   ],
+   "date": "2026-10-13",
+   "reported": "2026-11-25",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "salmonella"
+   ],
+   "hazard": "salmonella",
+   "food": "sprouts"
+  },
+  {
+   "id": "fda-H-0214-2027",
+   "source": "FDA",
+   "title": "a",
+   "product": "a.) niwali Tejocote Capsules 90 Count, Herbal Supplement; White plastic bottle with white screw cap, blue and green label bearing the \"niwali\" logo, marked \"Tejocote Capsules\", \"90 CAPSULES\", \"HERBAL SUPPLEMENT\" b.) niwali Tejocote Pieces - 90 Day Supply, Herbal Supplement; Bottle with a blue and white wrap-around label bearing the \"niwali\" logo, marked Tejocote Pieces\", \"90 DAY SUPPLY\", \"HERBAL SUPPLEMENT\". The Supplement Facts panel states serving size 1 piece, 90 servings per container, TejoMax Fromula (Tejocote root) 78 mg. The label carries the statement \"Distributed by Niwali, 20533 Bisc",
+   "reason": "Products appear to contain toxic yellow oleander",
+   "firm": "GLOBAL MIX INC.",
+   "classification": "Class I",
+   "status": "Ongoing",
+   "distribution": "Unknown at this time.",
+   "states": [
+    "NY"
+   ],
+   "date": "2026-09-21",
+   "reported": "2026-11-25",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "other"
+   ],
+   "hazard": "other",
+   "food": "herbs"
+  },
+  {
+   "id": "fda-H-0216-2027",
+   "source": "FDA",
+   "title": "Smith Teamaker Blend No",
+   "product": "Smith Teamaker Blend No. 40 Lullaby Organic Wellness Tea, Net Wt. 1lb. Product is loose tea packaged in a 1-lb resealable bag. UPC 850008925559. Item #55613. It is caffeine free tea. Ingredients: Organic Chamomile, Organic Lemongrass, Organic Ashwagandha, Organic Lemon Balm, Organic Lavender, Organic Licorice. Smith Teamaker P.O. Box 29136 Portland, Oregon 97296.",
+   "reason": "Tea products containing Ashwagandha (an unsafe food additive).",
+   "firm": "Smith Teamaker, LLC",
+   "classification": "Class II",
+   "status": "Ongoing",
+   "distribution": "Nationwide and in Canada.",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-10-07",
+   "reported": "2026-11-25",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "other"
+   ],
+   "hazard": "other",
+   "food": "juice"
+  },
+  {
+   "id": "fda-H-0215-2027",
+   "source": "FDA",
+   "title": "Smith Teamaker Lullaby Blend No",
+   "product": "Smith Teamaker Lullaby Blend No. 40. Net wt. 0.36lb. Single case consists of 6 cartons/case (15 sachets per carton). UPC 10850008925365. It is caffeine free tea. Ingredients: Organic Chamomile, Organic Lemongrass, Organic Ashwagandha, Organic Lemon Balm, Organic Lavender, Organic Licorice. Smith Teamaker P.O. Box 29136 Portland, Oregon 97296.",
+   "reason": "Tea products containing Ashwagandha (unsafe food additive).",
+   "firm": "Smith Teamaker, LLC",
+   "classification": "Class II",
+   "status": "Ongoing",
+   "distribution": "Nationwide and in Canada.",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-10-07",
+   "reported": "2026-11-25",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "other"
+   ],
+   "hazard": "other",
+   "food": "juice"
+  },
+  {
+   "id": "fda-H-0217-2027",
+   "source": "FDA",
+   "title": "Smith Teamaker Lullaby Blend No",
+   "product": "Smith Teamaker Lullaby Blend No. 40 Organic Wellness Tea. Net wt. 0.4lb. Product is packed into 2 black resealable bags with 50 sachets/bag; total of 100 ct sachets per case). Item #34207. UPC 850008925580. Smith Teamaker Lullaby Blend No. 40 Organic Wellness Tea. Item #32018. Product is packed as 100 ct of individually wrapped Sachets per case. Net wt. 0.4lb. UPC 850008925504. It is caffeine free tea. Ingredients: Organic Chamomile, Organic Lemongrass, Organic Ashwagandha, Organic Lemon Balm, Organic Lavender, Organic Licorice. Smith Teamaker P.O. Box 29136 Portland, Oregon 97296.",
+   "reason": "Tea products containing Ashwagandha (an unsafe food additive).",
+   "firm": "Smith Teamaker, LLC",
+   "classification": "Class II",
+   "status": "Ongoing",
+   "distribution": "Nationwide and in Canada.",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-10-07",
+   "reported": "2026-11-25",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "other"
+   ],
+   "hazard": "other",
+   "food": "juice"
   },
   {
    "id": "fdarss-advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black",
@@ -228,34 +678,6 @@
    "food": "leafy_greens"
   },
   {
-   "id": "fda-",
-   "source": "FDA",
-   "title": "Branch Manager, Dietary Supplement for Men 18+, packaged in single capsule blister card, 24 individual blister…",
-   "product": "Branch Manager, Dietary Supplement for Men 18+, packaged in single capsule blister card, 24 individual blister cards per retail box; UPC 672713228585. Labeled serving size: one capsule; proprietary blend 1600 mg; directions state one capsule 20 minutes before sexual activity",
-   "reason": "FDA laboratory analysis confirmed that the product contains yohimbine that is not declared on the product labels.",
-   "firm": "SUPPLX.com",
-   "classification": "Not Yet Classified",
-   "status": "Ongoing",
-   "distribution": "The products were sold to 9 consignees by internet sales through SUPPLX.com to Florida, Georgia, New York, Tennessee, Texas, Virginia, and Wisconsin. No wholesale, distributor, or retail-store distribution occurred during the recall period.",
-   "states": [
-    "FL",
-    "GA",
-    "NY",
-    "TN",
-    "TX",
-    "VA",
-    "WI"
-   ],
-   "date": "2026-09-03",
-   "reported": "2026-11-18",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-   "hazards": [
-    "unapproved"
-   ],
-   "hazard": "unapproved",
-   "food": "supplements"
-  },
-  {
    "id": "fda-H-0200-2027",
    "source": "FDA",
    "title": "Country Creek Acres Alfalfa Sprout Seeds packed in a clear and silver poly bag, 16 oz, with a white adhesive l…",
@@ -406,7 +828,7 @@
    "reason": "Potential E. coli and Salmonella contamination",
    "firm": "Francisco Family Foods",
    "classification": "Class I",
-   "status": "Completed",
+   "status": "Terminated",
    "distribution": "Distributed in MT only.",
    "states": [
     "MT"
@@ -685,6 +1107,30 @@
    ],
    "hazard": "listeria",
    "food": "grains"
+  },
+  {
+   "id": "fda-H-0234-2027",
+   "source": "FDA",
+   "title": "Slate Cookies & Cream High Protein Nutrition Shake, 12-pack case of 15 fl oz (443 mL) cans",
+   "product": "Slate Cookies & Cream High Protein Nutrition Shake, 12-pack case of 15 fl oz (443 mL) cans",
+   "reason": "Inaccurate Nutrition Facts label declaration on the outer shrink wrap of the case.",
+   "firm": "Slate Craft Goods, Inc.",
+   "classification": "Class II",
+   "status": "Ongoing",
+   "distribution": "MA, NJ, FL with further downstream distribution to other states",
+   "states": [
+    "FL",
+    "MA",
+    "NJ"
+   ],
+   "date": "2026-10-21",
+   "reported": "2026-11-11",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "labeling"
+   ],
+   "hazard": "labeling",
+   "food": "dairy"
   },
   {
    "id": "fda-H-0202-2027",
@@ -2685,7 +3131,7 @@
    "reason": "Salmonella",
    "firm": "Gardeners Basics",
    "classification": "Class I",
-   "status": "Ongoing",
+   "status": "Terminated",
    "distribution": "Distributed nationwide via online sales.",
    "states": [
     "ALL"
@@ -3591,29 +4037,6 @@
    ],
    "hazard": "foreign_material",
    "food": null
-  },
-  {
-   "id": "fdarss-winco-foods-llc-issues-allergy-alert-undeclared-sesame-hoagie-rolls",
-   "source": "FDA",
-   "title": "WinCo Foods LLC Issues Allergy Alert on Undeclared Sesame in Hoagie Rolls",
-   "product": "WinCo Foods LLC Issues Allergy Alert on Undeclared Sesame in Hoagie Rolls October 22, 2026 - WinCo Foods of Boise, ID is recalling the following WinCo Foods Brand Hoagie Rolls due to undeclared sesame.",
-   "reason": "WinCo Foods LLC Issues Allergy Alert on Undeclared Sesame in Hoagie Rolls October 22, 2026 - WinCo Foods of Boise, ID is recalling the following WinCo Foods Brand Hoagie Rolls due to undeclared sesame.",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "ID"
-   ],
-   "date": "2026-10-22",
-   "reported": "2026-10-22",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/winco-foods-llc-issues-allergy-alert-undeclared-sesame-hoagie-rolls",
-   "hazards": [
-    "allergen",
-    "labeling"
-   ],
-   "hazard": "allergen",
-   "food": "tree_nuts"
   },
   {
    "id": "fda-H-0094-2027",
@@ -8479,7 +8902,7 @@
    "reason": "Product may be contaminated with Salmonella.",
    "firm": "Botticelli Foods, LLC",
    "classification": "Class I",
-   "status": "Ongoing",
+   "status": "Terminated",
    "distribution": "Alabama, Alaska, Arizona, Colorado, Florida, Georgia, Idaho, Kansas, Mississippi, Missouri, Montana, Nebraska, Nevada, New Mexico, Oregon, South Dakota, Tennessee, Washington, and Wyoming",
    "states": [
     "AK",
