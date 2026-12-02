@@ -1,8 +1,16 @@
+<!-- diagram-design-profile
+name: Greenerhealth
+slug: greenerhealth
+source-url: https://greenerhealthwny-crypto.github.io/Greenerhealthlinktree/
+created: 2026-12-02
+updated: 2026-12-02
+notes: Colors from the linktree :root CSS variables; system-ui fonts
+-->
 # Style Guide
 
 **The single source of truth for colors, typography, and tokens.** Every diagram draws from this — not from hex values inlined in other reference files. If you want to change the visual skin of Diagram Design, change this file.
 
-Default skin is a cool editorial palette — white-smoke paper, jet-black ink, burnt-tangerine accent, blue-slate muted. It's designed to look good out of the box; swap these values (or run [`onboarding.md`](onboarding.md)) and every new diagram inherits the new skin without touching any type-specific logic.
+Current skin: **Greenerhealth** — sage paper, forest ink, forest-green accent, moss-grey muted, taken from greenerhealthwny-crypto.github.io/Greenerhealthlinktree (its `:root` CSS variables). The pristine shipped skin is saved as the `default` profile. It's designed to look good out of the box; swap these values (or run [`onboarding.md`](onboarding.md)) and every new diagram inherits the new skin without touching any type-specific logic.
 
 To generate your own from a website URL, see [`onboarding.md`](onboarding.md).
 
@@ -16,17 +24,17 @@ Every token is referred to by **semantic role**, not by its hex value. Type refe
 
 | Role | Purpose | Default (light) | Default (dark) |
 |---|---|---|---|
-| `paper` | Page background, default node fill | `#f5f5f5` (white-smoke) | `#2d3142` (jet-black) |
-| `paper-2` | Diagram container bg, secondary fill | `#ececec` | `#393e53` |
-| `ink` | Primary text, primary stroke | `#2d3142` (jet-black) | `#f5f5f5` (white-smoke) |
+| `paper` | Page background, default node fill | `#f4f5ef` (sage paper) | `#1b1f1a` (forest ink) |
+| `paper-2` | Diagram container bg, secondary fill | `#e7eedf` (chip) | `#262b25` |
+| `ink` | Primary text, primary stroke | `#1b1f1a` (forest ink) | `#f4f5ef` (sage paper) |
 | `ink-strong` | High-contrast text on warm accent fills | `#111111` | `#111111` |
-| `muted` | Secondary text, default arrow stroke | `#4f5d75` (blue-slate) | `#bfc0c0` (silver) |
-| `soft` | Sublabels, boundary labels | `#5a6580` | `#949eb2` |
-| `rule` | Hairline borders | `rgba(45,49,66,0.12)` | `rgba(245,245,245,0.12)` |
-| `rule-solid` | Stronger borders, baselines | `#bfc0c0` (silver) | `rgba(191,192,192,0.25)` |
-| `accent` | Focal / 1–2 max per diagram | `#bf4520` (burnt-tangerine) | `#f08a59` |
-| `accent-tint` | Fill for accent-bordered boxes | `rgba(191,69,32,0.08)` | `rgba(240,138,89,0.10)` |
-| `link` | HTTP/API calls, external arrows | `#2e5aa8` | `#739fdf` |
+| `muted` | Secondary text, default arrow stroke | `#5f675c` (moss grey) | `#b7bfb2` |
+| `soft` | Sublabels, boundary labels | `#4f574c` | `#9aa395` |
+| `rule` | Hairline borders | `rgba(27,31,26,0.12)` | `rgba(244,245,239,0.12)` |
+| `rule-solid` | Stronger borders, baselines | `#dfe3d6` (line) | `rgba(223,227,214,0.25)` |
+| `accent` | Focal / 1–2 max per diagram | `#2f6b3a` (forest green) | `#7fbf86` |
+| `accent-tint` | Fill for accent-bordered boxes | `rgba(47,107,58,0.08)` | `rgba(127,191,134,0.10)` |
+| `link` | HTTP/API calls, external arrows | `#2e5aa8` | `#8fb0e6` |
 
 > **Brand palette source:** this skin maps to a five-color brand palette: `jet-black #2d3142`, `silver #bfc0c0`, `white-smoke #f5f5f5`, `atomic-tangerine`, `blue-slate #4f5d75`. The light `accent` is not the raw brand tangerine. Raw atomic-tangerine reads 2.86:1 on `paper`, too faint for an arrow or a label, so the skin uses `#bf4520`, the same hue darkened until it clears 4.5:1 as text. The `soft`, `rule`, and `link` tokens are derived (a darker slate, ink at opacity, and a saturated variant in the blue-slate hue family) to cover roles the brand palette doesn't name directly. Every derived value is held to the contrast contract below.
 
@@ -88,8 +96,8 @@ A self-contained palette for the terminal-window primitive (see [primitive-termi
 
 | Role | Family | Size | Weight | Usage |
 |---|---|---|---|---|
-| `title` | Instrument Serif | 1.75rem | 400 | Page H1 |
-| `node-name` | Geist (sans) | 12px | 600 | Human-readable labels |
+| `title` | system-ui stack (`system-ui, -apple-system, "Segoe UI", Roboto, sans-serif`) | 1.75rem | 700 | Page H1 |
+| `node-name` | system-ui stack (`system-ui, -apple-system, "Segoe UI", Roboto, sans-serif`) | 12px | 600 | Human-readable labels |
 | `sublabel` | Geist Mono | 9px | 400 | Port, protocol, URL, field type |
 | `eyebrow` | Geist Mono | 7–8px | 500, tracked 0.18em, uppercase | Type tags, axis labels |
 | `arrow-label` | Geist Mono | 8px | 400, tracked 0.06em | Arrow annotations |
