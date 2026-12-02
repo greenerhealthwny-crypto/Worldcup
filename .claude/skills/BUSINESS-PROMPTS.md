@@ -155,3 +155,9 @@ Invoke one by name (for example `/cold-email-replies`) or just describe the task
 | 98 | Competitive Moat Analysis | [`competitive-moat-analysis`](competitive-moat-analysis/SKILL.md) |
 | 99 | Product-Market Fit Diagnostic | [`product-market-fit-diagnostic`](product-market-fit-diagnostic/SKILL.md) |
 | 100 | Five-Year Vision From a One-Liner | [`five-year-vision`](five-year-vision/SKILL.md) |
+
+## Added From GitHub
+
+| # | Skill | Name |
+|---|---|---|
+| 101 | Diagram Design: branded HTML/SVG diagrams in 54 types, from architecture to Gantt to Sankey, plus import from draw.io, Mermaid, Excalidraw and PlantUML ([source](https://github.com/cathrynlavery/diagram-design)) | [`diagram-design`](diagram-design/SKILL.md) |
