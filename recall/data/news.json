@@ -1,13 +1,93 @@
 {
- "updated": "2026-12-01T02:30:56+00:00",
+ "updated": "2026-12-02T10:59:00+00:00",
  "sources": [
   {
    "name": "FreshPlaza",
    "ok": true,
-   "count": 6
+   "count": 8
   }
  ],
  "articles": [
+  {
+   "title": "Blueberry exports from Chile forecast at 94.071 tons despite El Niño concerns",
+   "link": "https://www.freshplaza.com/north-america/article/9898038/blueberry-exports-from-chile-forecast-at-94-071-tons-despite-el-nino-concerns/",
+   "date": "2026-12-01",
+   "summary": "Chile's National Agricultural Society forecasts a 4 per cent contraction in agricultural GDP in 2026, following growth of 9 per cent in 2024 and 6 per cent in 2025, as weather conditions affect agricultural activities. However, the impact of El Niño on Chilean blueberry cultivation remains limited so…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Laos-China Railway expands Thailand's fruit export opportunities",
+   "link": "https://www.freshplaza.com/article/9897689/laos-china-railway-expands-thailand-s-fruit-export-opportunities/",
+   "date": "2026-12-01",
+   "summary": "The Laos-China Railway transported more than 200,000 tons of tropical fruit in 2026, providing Thailand with opportunities to expand agricultural exports to China. In 2025, the railway carried more than 160,000 tons of durian, an increase of 51.5 per cent. The 1,035-kilometer railway, connecting Kunming…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Thrips parvispinus threatens Almería's cucumber crops",
+   "link": "https://www.freshplaza.com/article/9897951/thrips-parvispinus-threatens-almeria-s-cucumber-crops/",
+   "date": "2026-12-01",
+   "summary": "Thrips parvispinus is impacting cucumber crops in Almería province. In the 2026–27 growing season, isolated outbreaks have been detected in greenhouses operated by growers who switched from peppers to cucumbers in response to the high pest pressure posed by this pest. A report by the Regional Government…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Drought and late frost limited yields",
+   "link": "https://www.freshplaza.com/article/9897969/drought-and-late-frost-limited-yields/",
+   "date": "2026-12-01",
+   "summary": "In 2026, the fruit harvest in Austria was below average due to heat and drought. According to Statistik Austria, the harvest volume in commercial fruit growing totaled 165,400 metric tons, which was 15% below the ten-year average and nearly one-third (31%) lower than in 2025. Only stone fruit yielded a…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "South African growers benefit from rainfall despite El Niño drought risk",
+   "link": "https://www.freshplaza.com/article/9898013/south-african-growers-benefit-from-rainfall-despite-el-nino-drought-risk/",
+   "date": "2026-12-01",
+   "summary": "Recent rainfall across parts of South Africa has improved soil moisture and dam levels, although the risk of drought associated with El Niño remains. Weather forecasters expect the severe El Niño event to peak early in 2027, with high temperatures and dry conditions remaining a concern. Rainfall from…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Taiwan rejects 720 kg of New Zealand strawberries over pesticide residues",
+   "link": "https://www.freshplaza.com/article/9898199/taiwan-rejects-720-kg-of-new-zealand-strawberries-over-pesticide-residues/",
+   "date": "2026-12-01",
+   "summary": "Taiwan's Food and Drug Administration (FDA) has intercepted 720 kilograms of fresh strawberries imported from New Zealand after detecting pesticide residues exceeding its testing threshold. According to Liu Fang-ming, director of the FDA's Northern Center for Regional Administration, the shipment…",
+   "topics": [
+    "food_safety"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "China, India, and Vietnam lead pesticide residue breaches in Australian produce imports",
+   "link": "https://www.freshplaza.com/article/9898200/china-india-and-vietnam-lead-pesticide-residue-breaches-in-australian-produce-imports/",
+   "date": "2026-12-01",
+   "summary": "An analysis of Australia's Department of Agriculture, Fisheries and Forestry (DAFF) monthly Failing Food reports between January 2017 and September 2026 identifies China, India, and Vietnam as the main origins of imported fruit and vegetables failing pesticide residue compliance tests. Pesticide…",
+   "topics": [
+    "food_safety"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Storm Argos damages potato crops across Cyprus' Famagusta district",
+   "link": "https://www.freshplaza.com/article/9898252/storm-argos-damages-potato-crops-across-cyprus-famagusta-district/",
+   "date": "2026-12-01",
+   "summary": "Storm Argos has damaged potato crops across the Famagusta district in Cyprus, with flooding expected to cause further crop losses. According to Andreas Karyos, representative of potato growers and chairman of their coordinating committee, crop damage has been reported across Xylofagou, Liopetri, Sotira,…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
   {
    "title": "Avocado output in Australia rises 24% as farmgate value falls 11%",
    "link": "https://www.freshplaza.com/north-america/article/9897445/avocado-output-in-australia-rises-24-as-farmgate-value-falls-11/",
