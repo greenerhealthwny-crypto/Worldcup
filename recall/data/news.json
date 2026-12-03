@@ -1,13 +1,53 @@
 {
- "updated": "2026-12-02T10:59:00+00:00",
+ "updated": "2026-12-03T15:08:07+00:00",
  "sources": [
   {
    "name": "FreshPlaza",
    "ok": true,
-   "count": 8
+   "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "California flooding raises concerns over fresh produce crops",
+   "link": "https://www.freshplaza.com/north-america/article/9899275/california-flooding-raises-concerns-over-fresh-produce-crops/",
+   "date": "2026-12-03",
+   "summary": "Flash flooding affected Southern California between December 1 and 2, 2026, after a storm delivered more than 10 inches of rain in some areas, according to the National Weather Service (NWS). Ventura, Los Angeles, and San Bernardino counties recorded the highest rainfall accumulations, raising concerns…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Port delays and El Niño challenge garlic supply",
+   "link": "https://www.freshplaza.com/north-america/article/9898973/port-delays-and-el-nino-challenge-garlic-supply/",
+   "date": "2026-12-03",
+   "summary": "Shipments of Argentinian garlic into North America are about to begin. \"There was rain in Argentina but it was a steady, slow rain so there's a lot of wet garlic. They had to wait longer for it to dry before they could ship it,\" says Clara Shih of Best Buy Produce International, noting that Argentina…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "New blueberry export requirements for Australia in Thailand and Vietnam",
+   "link": "https://www.freshplaza.com/north-america/article/9899012/new-blueberry-export-requirements-for-australia-in-thailand-and-vietnam/",
+   "date": "2026-12-03",
+   "summary": "Australia is preparing its blueberry export sector for phytosanitary requirements in Vietnam and Thailand. On December 1, the Department of Agriculture opened accreditation applications for growing sites and packing facilities supplying Vietnam during the 2027/28 season and invited growers and exporters…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "\"In 1997/98, it was exactly the same: a smaller crop and very early\"",
+   "link": "https://www.freshplaza.com/north-america/article/9897436/in-1997-98-it-was-exactly-the-same-a-smaller-crop-and-very-early/",
+   "date": "2026-12-03",
+   "summary": "It's four weeks into the new grape harvest, and on the Nel Brothers' farms, the early white varieties like Prime (still the Orange River's single biggest cultivar) and Early Sweet have been packed and loaded out. From budbreak already they could see that the vines carried fewer and smaller bunches, says…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
   {
    "title": "Blueberry exports from Chile forecast at 94.071 tons despite El Niño concerns",
    "link": "https://www.freshplaza.com/north-america/article/9898038/blueberry-exports-from-chile-forecast-at-94-071-tons-despite-el-nino-concerns/",
