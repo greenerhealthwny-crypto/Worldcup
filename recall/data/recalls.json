@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03T15:08:07+00:00",
+ "updated": "2026-12-04T13:27:59+00:00",
  "sources": [
   {
    "name": "FDA enforcement reports (openFDA)",
    "ok": true,
-   "count": 376
+   "count": 373
   },
   {
    "name": "FDA recall announcements (RSS)",
@@ -24,6 +24,26 @@
   }
  ],
  "recalls": [
+  {
+   "id": "fdarss-raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+   "source": "FDA",
+   "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
+   "product": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning. Amanita muscaria, also known as fly agaric, contains muscimol, ibotenic",
+   "reason": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning. Amanita muscaria, also known as fly agaric, contains muscimol, ibotenic",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [],
+   "date": "2026-12-03",
+   "reported": "2026-12-03",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+   "hazards": [
+    "other"
+   ],
+   "hazard": "other",
+   "food": null
+  },
   {
    "id": "fdarss-kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allerge",
    "source": "FDA",
@@ -4015,28 +4035,6 @@
    ],
    "hazard": "botulism",
    "food": "seafood"
-  },
-  {
-   "id": "fdarss-natural-grocers-recalls-natural-grocers-brand-organic-2-pound-mung-beans-due-pot",
-   "source": "FDA",
-   "title": "Natural Grocers Recalls Natural Grocers Brand Organic 2 Pound Mung Beans Due to Potential Presence of Foreign Material",
-   "product": "Natural Grocers Recalls Natural Grocers Brand Organic 2 Pound Mung Beans Due to Potential Presence of Foreign Material 10/22/2026, Vitamin Cottage Natural Food Markets, Inc., Lakewood, Colorado, is recalling Natural Grocers Brand Organic 2-Pound Mung Beans due to the potential presence of glass.",
-   "reason": "Natural Grocers Recalls Natural Grocers Brand Organic 2 Pound Mung Beans Due to Potential Presence of Foreign Material 10/22/2026, Vitamin Cottage Natural Food Markets, Inc., Lakewood, Colorado, is recalling Natural Grocers Brand Organic 2-Pound Mung Beans due to the potential presence of glass.",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "CO"
-   ],
-   "date": "2026-10-22",
-   "reported": "2026-10-22",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/natural-grocers-recalls-natural-grocers-brand-organic-2-pound-mung-beans-due-potential-presence",
-   "hazards": [
-    "foreign_material"
-   ],
-   "hazard": "foreign_material",
-   "food": null
   },
   {
    "id": "fda-H-0094-2027",
@@ -11926,76 +11924,6 @@
    ],
    "hazard": "listeria",
    "food": "dairy"
-  },
-  {
-   "id": "fda-H-1191-2026",
-   "source": "FDA",
-   "title": "DQ Chocolate Reduced Fat Ice Cream Mix, 5 GAL (18",
-   "product": "DQ Chocolate Reduced Fat Ice Cream Mix, 5 GAL (18.9L). Keep refrigerated.",
-   "reason": "Foreign material found in product (identified as metal shavings)",
-   "firm": "Galliker Dairy Co, Inc.",
-   "classification": "Class II",
-   "status": "Terminated",
-   "distribution": "The product was distributed to the following states: PA, DE, NJ, MD, NY",
-   "states": [
-    "DE",
-    "MD",
-    "NJ",
-    "NY",
-    "PA"
-   ],
-   "date": "2026-05-21",
-   "reported": "2026-08-05",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-   "hazards": [
-    "foreign_material"
-   ],
-   "hazard": "foreign_material",
-   "food": "dairy"
-  },
-  {
-   "id": "fda-H-1189-2026",
-   "source": "FDA",
-   "title": "Requeson (soft ricotta) 1 lb",
-   "product": "Requeson (soft ricotta) 1 lb. packed into a clear clamshell package with no labeling information. \"Requeson\" is handwritten in black marker on the top lid of the clamshell package. No lot code or UPC.",
-   "reason": "Products may be contaminated with Listeria monocytogenes.",
-   "firm": "Nelson & Isa Lacteos LLC",
-   "classification": "Class I",
-   "status": "Ongoing",
-   "distribution": "Only in NY.",
-   "states": [
-    "NY"
-   ],
-   "date": "2026-06-05",
-   "reported": "2026-08-05",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-   "hazards": [
-    "listeria"
-   ],
-   "hazard": "listeria",
-   "food": "seafood"
-  },
-  {
-   "id": "fda-H-1190-2026",
-   "source": "FDA",
-   "title": "Mellish Island Super Skin",
-   "product": "Mellish Island Super Skin; Dietary Supplement; 60 Capsules, 2 per day; Distributed by Mellish Island Corp. UPC: 8 58792 00332 3",
-   "reason": "Firm's finished product label does not declare the source of marine collagen which was determined to be fish.",
-   "firm": "Mellish Island Corp",
-   "classification": "Class II",
-   "status": "Ongoing",
-   "distribution": "Product is distributed through TikTok exclusively. Presumably nationwide.",
-   "states": [
-    "ALL"
-   ],
-   "date": "2026-07-01",
-   "reported": "2026-08-05",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-   "hazards": [
-    "allergen"
-   ],
-   "hazard": "allergen",
-   "food": "supplements"
   }
  ],
  "outbreaks": [

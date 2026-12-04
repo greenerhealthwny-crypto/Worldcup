@@ -1,13 +1,93 @@
 {
- "updated": "2026-12-03T15:08:07+00:00",
+ "updated": "2026-12-04T13:27:59+00:00",
  "sources": [
   {
    "name": "FreshPlaza",
    "ok": true,
-   "count": 4
+   "count": 12
   }
  ],
  "articles": [
+  {
+   "title": "California storms could pressure Mexican organic wet veg supply",
+   "link": "https://www.freshplaza.com/article/9898974/california-storms-could-pressure-mexican-organic-wet-veg-supply/",
+   "date": "2026-12-04",
+   "summary": "The organic vegetable production season out of Mexico that is shipping into Canada started slightly early this year. \"We're contracting growing out of the state of Guanajuato–it's pretty well known for doing a lot of vegetable production in the wintertime,\" says Stefan Misse of Discovery Organics, noting…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "\"Despite the loss of northern Peru's mango crop, there is no shortage on the market\"",
+   "link": "https://www.freshplaza.com/article/9899318/despite-the-loss-of-northern-peru-s-mango-crop-there-is-no-shortage-on-the-market/",
+   "date": "2026-12-04",
+   "summary": "A combination of factors has created an exceptional situation in the mango market. \"We tend to use that term quite often in our trade, but this time the situation really is extreme. A large proportion of the early-season supply from Peru has been completely wiped out by rainfall caused by El Niño,\"…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "\"We are closing the citrus campaign with 30-40% more volume following the 2025 frosts\"",
+   "link": "https://www.freshplaza.com/article/9899445/we-are-closing-the-citrus-campaign-with-30-40-more-volume-following-the-2025-frosts/",
+   "date": "2026-12-04",
+   "summary": "In 2026, the Argentinian company El Paruco has had a better mandarin and citrus campaign, following the damage caused by last year's frosts. \"I'm very satisfied in terms of both volume and quality. I estimate our volume is up by around 30–40% compared to last year. Our season isn't over yet, but it will…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Floods damage 120 hectares of onion and garlic crops in Vietnam",
+   "link": "https://www.freshplaza.com/article/9899521/floods-damage-120-hectares-of-onion-and-garlic-crops-in-vietnam/",
+   "date": "2026-12-04",
+   "summary": "Onion and garlic growers in Ly Son, Vietnam, are restoring fields and replanting crops after flooding damaged 120 hectares of cultivation, affecting the winter-spring growing season. Growers are clearing debris, restoring drainage, and tending to surviving garlic plants following waterlogging, rot, and…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Morocco could fill Russia's citrus supply gap following Turkish transport disruptions",
+   "link": "https://www.freshplaza.com/article/9899522/morocco-could-fill-russia-s-citrus-supply-gap-following-turkish-transport-disruptions/",
+   "date": "2026-12-04",
+   "summary": "Morocco could help compensate for disruptions to Russia's fruit and vegetable imports from Turkey following the exhaustion of bilateral road transport permits. According to Dmitry Vostrikov, executive director of the Russian association of food growers and suppliers, Rusprodsoyuz, shipments from…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Record El Niño raises concerns for global potato growing seasons",
+   "link": "https://www.freshplaza.com/article/9899527/record-el-nino-raises-concerns-for-global-potato-growing-seasons/",
+   "date": "2026-12-04",
+   "summary": "The World Meteorological Organization (WMO) on December 3 described the 2026–27 El Niño as the strongest since modern records began in 1950. The event is expected to peak in December or January, with a nearly 100 per cent probability of conditions persisting through March 2027. The probability of…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Moroccan tomato supply set to climb through December, but shortage won't end overnight, grower says",
+   "link": "https://www.freshplaza.com/article/9899733/moroccan-tomato-supply-set-to-climb-through-december-but-shortage-won-t-end-overnight-grower-says/",
+   "date": "2026-12-04",
+   "summary": "Moroccan tomato volumes should rise steadily through December, with stronger supply possible from mid-December into January, according to Muhammad Asif Malik of GreenGro, which grows in Agadir and distributes wholesale in the UK. The grower warns that Europe's tomato shortage will not ease right away. He…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Water shortages tighten India's banana supply as exports struggle",
+   "link": "https://www.freshplaza.com/article/9899748/water-shortages-tighten-india-s-banana-supply-as-exports-struggle/",
+   "date": "2026-12-04",
+   "summary": "India's banana production is facing a sharp decline this season due to a lack of rainfall and water shortages, according to Solapur-based farmer Abhijeet Patil. He estimates that production across the country is significantly below normal levels, tightening the availability of export-grade fruit. At the…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
   {
    "title": "California flooding raises concerns over fresh produce crops",
    "link": "https://www.freshplaza.com/north-america/article/9899275/california-flooding-raises-concerns-over-fresh-produce-crops/",
