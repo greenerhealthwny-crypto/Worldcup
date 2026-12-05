@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:27:59+00:00",
+ "updated": "2026-12-05T07:59:59+00:00",
  "sources": [
   {
    "name": "FDA enforcement reports (openFDA)",
@@ -25,6 +25,30 @@
  ],
  "recalls": [
   {
+   "id": "fdarss-blue-chip-group-issues-allergy-alert-undeclared-wheat-af-vegetable-medley",
+   "source": "FDA",
+   "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AF VEGETABLE MEDLEY",
+   "product": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AF VEGETABLE MEDLEY Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
+   "reason": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AF VEGETABLE MEDLEY Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "IN",
+    "UT"
+   ],
+   "date": "2026-12-04",
+   "reported": "2026-12-04",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-af-vegetable-medley",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "grains"
+  },
+  {
    "id": "fdarss-raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
    "source": "FDA",
    "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
@@ -43,6 +67,26 @@
    ],
    "hazard": "other",
    "food": null
+  },
+  {
+   "id": "fdarss-novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+   "source": "FDA",
+   "title": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK",
+   "product": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is issuing a recall regarding multiple cake products because the product has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people",
+   "reason": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is issuing a recall regarding multiple cake products because the product has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [],
+   "date": "2026-12-03",
+   "reported": "2026-12-03",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+   "hazards": [
+    "listeria"
+   ],
+   "hazard": "listeria",
+   "food": "grains"
   },
   {
    "id": "fdarss-kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allerge",
@@ -3988,53 +4032,6 @@
    ],
    "hazard": "allergen",
    "food": "grains"
-  },
-  {
-   "id": "fdarss-taylor-farms-issues-recall-h-e-b-backyard-bbq-chop-salad-kit-due-potential-undec",
-   "source": "FDA",
-   "title": "Taylor Farms Issues Recall for H-E-B Backyard BBQ Chop Salad Kit Due to the Potential Undeclared Soy and Tree Nuts(Almonds)",
-   "product": "Taylor Farms Issues Recall for H-E-B Backyard BBQ Chop Salad Kit Due to the Potential Undeclared Soy and Tree Nuts(Almonds) Taylor Farms of Dallas, Texas is recalling H-E-B Backyard BBQ Chop Salad kit due to the potential undeclared soy and tree nuts(almonds).",
-   "reason": "Taylor Farms Issues Recall for H-E-B Backyard BBQ Chop Salad Kit Due to the Potential Undeclared Soy and Tree Nuts(Almonds) Taylor Farms of Dallas, Texas is recalling H-E-B Backyard BBQ Chop Salad kit due to the potential undeclared soy and tree nuts(almonds).",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "TX"
-   ],
-   "date": "2026-10-27",
-   "reported": "2026-10-27",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/taylor-farms-issues-recall-h-e-b-backyard-bbq-chop-salad-kit-due-potential-undeclared-soy-and-tree",
-   "hazards": [
-    "allergen",
-    "labeling"
-   ],
-   "hazard": "allergen",
-   "food": "leafy_greens"
-  },
-  {
-   "id": "fdarss-haifa-smoked-fish-recalls-cold-smoked-sprats-due-potential-health-risk",
-   "source": "FDA",
-   "title": "HAIFA SMOKED FISH Recalls Cold Smoked Sprats Due to Potential Health Risk",
-   "product": "HAIFA SMOKED FISH Recalls Cold Smoked Sprats Due to Potential Health Risk HAIFA SMOKED FISH of QUEENS NY is recalling approximately 560 lbs. of Cold Smoked Sprats, due to potential contamination with Clostridium botulinum, a bacterium which can cause life-threatening illness. Consumers are warned not to use the product even if it does not look or smell spoiled.",
-   "reason": "HAIFA SMOKED FISH Recalls Cold Smoked Sprats Due to Potential Health Risk HAIFA SMOKED FISH of QUEENS NY is recalling approximately 560 lbs. of Cold Smoked Sprats, due to potential contamination with Clostridium botulinum, a bacterium which can cause life-threatening illness. Consumers are warned not to use the product even if it does not look or smell spoiled.",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "NY"
-   ],
-   "date": "2026-10-27",
-   "reported": "2026-10-27",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/haifa-smoked-fish-recalls-cold-smoked-sprats-due-potential-health-risk",
-   "hazards": [
-    "botulism",
-    "allergen",
-    "insanitary"
-   ],
-   "hazard": "botulism",
-   "food": "seafood"
   },
   {
    "id": "fda-H-0094-2027",
