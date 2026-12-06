@@ -26,6 +26,11 @@ jobs:
           python-version: "3.12"
       - name: Pull FDA, USDA, CDC and FreshPlaza feeds
         run: python3 recall/tools/fetch_feeds.py
+      - name: Pull US Census trade statistics (needs the CENSUS_API_KEY secret)
+        continue-on-error: true   # a Census outage must not block the recall refresh
+        env:
+          CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
+        run: python3 recall/tools/trade_stats.py
       - name: Validate data
         run: python3 tests/validate_recall.py
       - name: Commit if anything changed
@@ -35,6 +40,7 @@ jobs:
           git config user.name "recall-radar-bot"
           git config user.email "recall-radar-bot@users.noreply.github.com"
           git add recall/data/recalls.json recall/data/news.json
+          if [ -f recall/data/trade.json ]; then git add recall/data/trade.json; fi
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Recall Radar: recall and news refresh" || { echo "::error::git commit failed"; exit 1; }
           # Up to 3 tries; if someone pushed meanwhile, rebase onto their work first.

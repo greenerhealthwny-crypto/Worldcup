@@ -90,3 +90,31 @@ if problems:
     sys.exit(1)
 print(f"Recall Radar data OK: {len(k['hazards'])} hazards, {len(k['foods'])} food groups, "
       f"{len(s['crops'])} crops x {len(s['states'])} states, {len(r['recalls'])} recalls, {len(n['articles'])} articles")
+
+
+# ---- Jamaica farmgate prices and US Census trade data (optional files) ----
+more = []
+jm_path = os.path.join(DATA, "jamaica.json")
+if os.path.exists(jm_path):
+    jm = load("jamaica.json")
+    if jm:
+        W, P, C = len(jm.get("weeks", [])), len(jm.get("parishes", [])), len(jm.get("crops", []))
+        if not (W and P and C):
+            more.append("jamaica.json: missing weeks, parishes or crops")
+        for row in jm.get("prices", []):
+            if len(row) != 8 or not (0 <= row[0] < W and 0 <= row[1] < P and 0 <= row[2] < C) or not (row[5] and row[5] > 0):
+                more.append(f"jamaica.json: bad price row {row}")
+                break
+        if jm.get("weeks") != sorted(jm.get("weeks", [])):
+            more.append("jamaica.json: weeks out of order")
+tr_path = os.path.join(DATA, "trade.json")
+if os.path.exists(tr_path):
+    tr = load("trade.json")
+    if tr:
+        for p in tr.get("products", []):
+            if not (p.get("hs") and p.get("name") and isinstance(p.get("us_imports_12m", {}).get("value"), (int, float))):
+                more.append(f"trade.json: incomplete product {p.get('hs')}")
+if more:
+    print("\n".join("FAIL " + x for x in more))
+    sys.exit(1)
+print("Jamaica and trade data OK" + ("" if os.path.exists(tr_path) else " (trade.json not built yet: needs CENSUS_API_KEY)"))

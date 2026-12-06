@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recall Radar: US Trade</title>
+<meta name="description" content="Official US Census trade data for Caribbean produce: US imports, Jamaica's share, import prices, Florida imports and export markets.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="trade">
+<main class="wide">
+<header><h1>Recall Radar</h1><p>Food recalls, crop news and what's in season, Florida to Maine, plus Jamaica farmgate prices.</p></header>
+<nav class="tabs"><a data-track="tab-recalls" href="./">Recalls</a><a data-track="tab-crop-news" href="news.html">Crop News</a><a data-track="tab-in-season" href="season.html">In Season</a><a data-track="tab-jamaica" href="jamaica.html">Jamaica Prices</a><a data-track="tab-seller-edge" href="seller.html">Seller Edge</a><a data-track="tab-us-trade" href="trade.html" class="on">US Trade</a></nav>
+<div class="card"><p class="mute" style="margin:0">Official US trade figures for the produce Jamaica grows: how much the US imports, how much comes from Jamaica, what importers pay per kg, what Florida buys, and where US produce is exported. From the US Census Bureau, the same data behind ITA's TradeStats Express and the Census Global Market Finder.</p></div>
+<div id="app"><div class="card">Loading…</div></div>
+<footer>Trade data: US Census Bureau International Trade API. Farmgate prices: Jamaica's weekly Farmgate Prices report. Container costs and import rules: <a href="import-calculator.html" data-track="open-import-calculator">Caribbean to Florida container calculator</a>. Not financial advice.</footer>
+</main>
+<script src="../counter.js"></script>
+<script src="trade.js"></script>
+</body>
+</html>

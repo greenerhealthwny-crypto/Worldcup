@@ -43,3 +43,26 @@ Site address once Pages is on: `https://greenerhealthwny-crypto.github.io/Worldc
 Visits and clicks on every Worldcup site (Recall Radar, Magic 8 Ball and Daily Strategy Drill) are counted by the shared `counter.js` at the repo root, using [GoatCounter](https://www.goatcounter.com): free for small sites, no cookies, no personal data. It's off until you set `GOATCOUNTER_CODE` in `counter.js`.
 
 Recall Radar's tracked clicks: `tab-*`, `open-biology`, `open-swaps`, `official-notice-fda` / `-usda`, `fda-live-check`, `fda-recalls-page`, `usda-recalls-page`, `cdc-outbreak`, `freshplaza-article` and `state-guide-<state>`. The link page (github.com/greenerhealthwny-crypto/Greenerhealthlinktree) tracks `link-<site>`. To count another link or button, give it `data-track="some-name"`.
+
+## Jamaica Prices, Seller Edge and US Trade tabs
+
+- **Jamaica Prices** (`jamaica.html`): weekly farmgate prices (J$/kg) for 47 crops in 13 parishes, with change between any two weeks and every parish's price per crop.
+- **Seller Edge** (`seller.html`): pick where you grow or buy and where you sell (a parish, the best-paying parish, or Florida). Each crop gets an edge score out of 100 from margin after transport, how cheaply you buy versus the national median, how scarce it is in your market, and price momentum. It lists supply gaps in your market, and in the Florida view shows your cost in US$/lb beside what US importers pay.
+- **US Trade** (`trade.html`): official US Census Bureau trade figures for the produce Jamaica grows: US imports by supplier country, Jamaica's share, US import price per kg against Jamaican farmgate cost, Florida's imports, and the top US and Florida export markets for fruit and vegetables. This is the data behind ITA's [TradeStats Express](https://www.trade.gov/tradestats-express-national-and-state-trade-data) and the Census [Global Market Finder](https://www.census.gov/library/visualizations/interactive/export-markets.html), both linked on the tab.
+- **Container calculator** (`import-calculator.html`): Caribbean to Florida landed cost per container and per lb.
+
+### Adding a new Farmgate report
+
+1. Save the weekly `.xlsx` into `recall/data/jamaica-reports/` (any file name).
+2. Run `pip install openpyxl` once, then `python3 recall/tools/jamaica_prices.py`. Exact duplicate files are skipped, and a week reported twice keeps one copy.
+3. Commit `recall/data/jamaica.json` and the new report.
+
+### Turning on the US trade data
+
+`recall/tools/trade_stats.py` reads the Census International Trade API, which needs a free key:
+
+1. Request one at https://api.census.gov/data/key_signup.html (it arrives by email).
+2. On GitHub: Worldcup → Settings → Secrets and variables → Actions → New repository secret. Name `CENSUS_API_KEY`, value the key.
+3. The 12-hourly refresh then rebuilds `recall/data/trade.json`. Census publishes each month's trade data about five weeks after the month ends, so new figures arrive monthly. If Census is down, the recall refresh still runs and the tab keeps its last data.
+
+Tracked items (HS6): yams, sweet potatoes, taro (dasheen), yautia (coco), plantains, bananas, ginger, turmeric, peppers, pineapples, papayas, watermelons, tomatoes, cucumbers, pumpkins and carrots. Edit `PRODUCTS` in `trade_stats.py` to change them.

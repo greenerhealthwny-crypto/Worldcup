@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caribbean to Florida Produce Container Calculator</title>
+<style>
+:root{--bg:#f6f7f4;--card:#fff;--ink:#1d2a22;--mute:#5d6b63;--line:#dfe4dc;--green:#1f6b45;--green2:#e6f2ea;--amber:#9a5b00;--amber2:#fff3dc;--red:#a32020;--red2:#fde8e8;--blue:#1d4f91}
+@media (prefers-color-scheme:dark){:root{--bg:#121714;--card:#1b231e;--ink:#e8efe9;--mute:#9bab9f;--line:#2d3a31;--green:#6fcf9b;--green2:#193324;--amber:#f0b45a;--amber2:#3a2c12;--red:#ff8a8a;--red2:#3b1a1a;--blue:#8db8f5}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:20px 18px 8px;max-width:1100px;margin:auto}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--mute);margin:0}
+nav{max-width:1100px;margin:10px auto 0;padding:0 18px;display:flex;gap:6px;flex-wrap:wrap}
+nav button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:8px;cursor:pointer;font:inherit}
+nav button[aria-selected=true]{background:var(--green);color:#fff;border-color:var(--green)}
+@media (prefers-color-scheme:dark){nav button[aria-selected=true]{color:#0c1a12}}
+main{max-width:1100px;margin:14px auto 40px;padding:0 18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:820px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px;min-width:0}
+.card h2{font-size:16px;margin:0 0 10px}
+label{display:block;font-size:13px;color:var(--mute);margin:10px 0 3px}
+select,input[type=number],input[type=text]{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tag{display:inline-block;font-size:11px;font-weight:600;padding:1px 7px;border-radius:99px;margin-left:6px;vertical-align:middle}
+.tv{background:var(--green2);color:var(--green)}
+.tu{background:var(--amber2);color:var(--amber)}
+.big{font-size:28px;font-weight:700}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kpi{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px}
+.kpi small{color:var(--mute);display:block}
+.kpi b{font-size:20px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.warn{background:var(--amber2);color:var(--amber);border-radius:8px;padding:10px;margin:10px 0;font-size:14px}
+.bad{background:var(--red2);color:var(--red);border-radius:8px;padding:10px;margin:10px 0;font-size:14px}
+.ok{background:var(--green2);color:var(--green);border-radius:8px;padding:10px;margin:10px 0;font-size:14px}
+a{color:var(--blue)}
+.hide{display:none}
+ul{padding-left:20px;margin:6px 0}
+li{margin:4px 0}
+.src{font-size:12px;color:var(--mute)}
+</style>
+<script src="../counter.js" defer></script>
+</head>
+<body>
+<div style="max-width:1100px;margin:0 auto;padding:10px 18px 0;font-size:14px"><a href="./" style="color:var(--blue)">← Recall Radar</a> · <a href="seller.html" style="color:var(--blue)">Seller Edge</a> · <a href="jamaica.html" style="color:var(--blue)">Jamaica prices</a></div>
+<header>
+<h1>Caribbean to Florida: Produce Container Calculator</h1>
+<p class="sub">Reefer container loads, landed cost per container and per lb. Data checked 6 Dec 2026. Green tag = checked against a source. Amber tag = placeholder, replace with a real quote.</p>
+</header>
+<nav role="tablist" id="tabs">
+<button role="tab" aria-selected="true" data-t="calc">Calculator</button>
+<button role="tab" aria-selected="false" data-t="docs">Permits and paperwork</button>
+<button role="tab" aria-selected="false" data-t="ship">Shippers and ports</button>
+<button role="tab" aria-selected="false" data-t="src">Sources and gaps</button>
+</nav>
+<main>
+
+<section id="t-calc">
+<div class="grid">
+<div>
+<div class="card"><h2>1. Route</h2>
+<label for="origin">Leaving country</label>
+<select id="origin"></select>
+<label for="oport">Origin port</label>
+<select id="oport"></select>
+<label for="fport">Entering Florida port</label>
+<select id="fport"></select>
+<div id="transit" class="src" style="margin-top:8px"></div>
+<div id="onote" style="margin-top:8px"></div>
+</div>
+
+<div class="card"><h2>2. Produce and container</h2>
+<label for="produce">Produce</label>
+<select id="produce"></select>
+<label for="cont">Container</label>
+<select id="cont"></select>
+<div class="row">
+<div><label for="bpp">Boxes per pallet <span id="t_bpp"></span></label><input type="number" id="bpp" min="1"></div>
+<div><label for="kpb">Net kg per box <span id="t_kpb"></span></label><input type="number" id="kpb" min="0.1" step="0.01"></div>
+</div>
+<div class="row">
+<div><label for="pal">Pallets in container <span id="t_pal"></span></label><input type="number" id="pal" min="1"></div>
+<div><label for="pay">Max cargo weight, kg <span id="t_pay"></span></label><input type="number" id="pay" min="1"></div>
+</div>
+<div class="row">
+<div><label for="shrink">Loss / rejects, % <span class="tag tu">your estimate</span></label><input type="number" id="shrink" value="0" min="0" max="100" step="0.5"></div>
+<div><label for="ncont">Number of containers</label><input type="number" id="ncont" value="1" min="1"></div>
+</div>
+<div id="loadnote"></div>
+</div>
+
+<div class="card"><h2>3. Product value and duty</h2>
+<div class="row">
+<div><label for="fob">Buy price at origin, $ per lb <span class="tag tu">placeholder</span></label><input type="number" id="fob" value="0.50" min="0" step="0.01"></div>
+<div><label for="sell">Your sell price in Florida, $ per lb (optional)</label><input type="number" id="sell" value="" min="0" step="0.01"></div>
+</div>
+<div class="row">
+<div><label for="dtype">Duty type <span id="t_duty"></span></label>
+<select id="dtype"><option value="kg">cents per kg</option><option value="pct">percent of value</option></select></div>
+<div><label for="drate">Duty rate</label><input type="number" id="drate" min="0" step="0.01"></div>
+</div>
+<label><input type="checkbox" id="pref"> Assume a duty-free trade program applies (check with your broker first)</label>
+<div class="src" id="dutynote"></div>
+</div>
+</div>
+
+<div>
+<div class="card"><h2>4. Costs per container</h2>
+<div id="costs"></div>
+<div class="src" style="margin-top:8px">Edit any amount. Customs fees below are calculated for you.</div>
+</div>
+
+<div class="card"><h2>Results</h2>
+<div class="kpis" id="kpis"></div>
+<div id="flags"></div>
+<table id="bd" style="margin-top:12px"></table>
+</div>
+</div>
+</div>
+</section>
+
+<section id="t-docs" class="hide">
+<div class="card"><h2>What you need before the first container</h2>
+<table>
+<tr><th>Item</th><th>What and when</th><th>Source</th></tr>
+<tr><td>APHIS import permit (PPQ 587)</td><td>Fresh fruits and vegetables need an APHIS permit and must follow the permit conditions. Dried, cured or processed items (not frozen) are exempt. Apply in APHIS eFile. Check each fruit in the ACIR database first: if a phytosanitary certificate is not listed for your crop and country, none is needed.</td><td class="src"><a href="https://www.ecfr.gov/current/title-7/subtitle-B/chapter-III/part-319/subpart-L" target="_blank">7 CFR 319.56-3(b)</a>, <a href="https://www.aphis.usda.gov/efile" target="_blank">APHIS eFile</a>, <a href="https://acir.aphis.usda.gov/s/acir-help" target="_blank">ACIR help</a></td></tr>
+<tr><td>Phytosanitary certificate</td><td>Issued by the exporting country's plant protection agency when ACIR or your permit lists it for that crop. Some crops need treatment or pest-free-area language on it.</td><td class="src"><a href="https://acir.aphis.usda.gov/s/acir-help" target="_blank">ACIR help</a></td></tr>
+<tr><td>Inspection at first port</td><td>All imported fruit and vegetables are subject to inspection at the port of first arrival and can be treated or re-inspected. Plan for holds.</td><td class="src"><a href="https://www.ecfr.gov/current/title-7/subtitle-B/chapter-III/part-319/subpart-L" target="_blank">7 CFR 319.56-3(d)</a></td></tr>
+<tr><td>FDA food facility registration</td><td>Foreign facilities that pack or hold food for the US (your packhouse) must register with FDA, renewed every two years from 1 October to 31 December of even-numbered years.</td><td class="src"><a href="https://www.fda.gov/food/hfp-constituent-updates/fda-reminds-food-facilities-biennial-renewal-requirements" target="_blank">FDA</a></td></tr>
+<tr><td>FDA Prior Notice</td><td>Required for every food shipment. For ocean freight, submit at least 8 hours before arrival at the port.</td><td class="src"><a href="https://www.fda.gov/media/161541/download" target="_blank">FDA Q&amp;A</a></td></tr>
+<tr><td>FSVP (Foreign Supplier Verification)</td><td>The US importer must verify each foreign supplier and identify itself at entry with a DUNS number as the facility identifier. Exemptions exist (juice and seafood under HACCP), and modified rules apply to very small importers. Ask your broker whether the produce safety rule covers your crop.</td><td class="src"><a href="https://www.fda.gov/food/food-safety-modernization-act-fsma/final-rule-foreign-supplier-verification-programs-fsvp-glance" target="_blank">FDA FSVP</a></td></tr>
+<tr><td>CBP Importer Security Filing (ISF)</td><td>Eight data elements due at least 24 hours before the cargo is loaded on the vessel, two more as early as possible and no later than 24 hours before arrival.</td><td class="src"><a href="https://www.help.cbp.gov/s/article/Article-1868" target="_blank">CBP</a></td></tr>
+<tr><td>Wooden pallets</td><td>APHIS and CBP resumed enforcing the ISPM 15 hyphen requirement on 1 Jan 2026. Use properly stamped pallets.</td><td class="src"><a href="https://www.aphis.usda.gov/news/program-update/reminder-temporary-suspension-ispm-15-hyphen-requirement-ends-december-31-2025" target="_blank">APHIS</a></td></tr>
+<tr><td>Customs broker, importer of record, bond</td><td>Not confirmed in my research. Almost every importer uses a licensed broker. Ask the broker about a customs bond and importer of record number.</td><td class="src">Unverified</td></tr>
+</table>
+<div class="bad"><b>Haiti mango warning.</b> USDA suspended mango imports from Haiti at the end of January 2023 because inspectors could not safely do the required pre-clearance inspections. I could not confirm that it has resumed as of December 2026. Ask APHIS (plantproducts.permits@usda.gov, 877-770-5990) before you plan any Haitian mango.
+<div class="src"><a href="https://www.bluebookservices.com/u-s-suspends-haitian-mango-imports/" target="_blank">Blue Book Services</a>, <a href="https://www.haitilibre.com/en/news-42741-haiti-agriculture-towards-a-resumption-of-mango-exports-to-the-usa.html" target="_blank">HaitiLibre, July 2024</a></div></div>
+</div>
+<div class="card"><h2>Puerto Rico and the US Virgin Islands</h2>
+<p>These are US territories, so the foreign-import rows above (APHIS import permit, origin phytosanitary certificate, customs entry, duty, MPF, HMF) are written for foreign origins and do not describe these moves. What applies instead:</p>
+<table>
+<tr><th>Item</th><th>What I confirmed</th><th>Source</th></tr>
+<tr><td>Crop must be authorized</td><td>No fruit or vegetable may move to the mainland from Hawaii or the territories unless APHIS has determined its pest risk can be mitigated. Crops already authorized before 15 Oct 2018 continue under their earlier conditions. APHIS keeps the list of authorized crops and conditions in its online manuals.</td><td class="src"><a href="https://www.ecfr.gov/current/title-7/subtitle-B/chapter-III/part-318/subpart-A/section-318.13-4" target="_blank">7 CFR 318.13-4</a>, <a href="https://www.aphis.usda.gov/aphis/ourfocus/planthealth/complete-list-of-electronic-manuals" target="_blank">APHIS manuals</a></td></tr>
+<tr><td>Conditions APHIS can attach</td><td>Field or post-harvest treatments, trapping and field inspection, safeguarded transport, box labeling, registered fields, orchards and packinghouses, and inspection in the territory by an APHIS inspector.</td><td class="src">7 CFR 318.13-4(b)</td></tr>
+<tr><td>Is your crop authorized from Puerto Rico?</td><td><span class="tag tu">not checked</span> I did not read the crop-by-crop manual. Ask APHIS Plant Protection and Quarantine in Puerto Rico before you buy fruit for this lane.</td><td class="src">Unverified</td></tr>
+<tr><td>FDA rules, Jones Act, tax</td><td><span class="tag tu">not checked</span> I did not confirm how FDA food rules, the Jones Act (US-flag shipping between US ports) or any harbor tax apply to this lane.</td><td class="src">Unverified</td></tr>
+</table></div>
+</section>
+
+<section id="t-ship" class="hide">
+<div class="card"><h2>Carriers that Port Everglades lists</h2>
+<table>
+<tr><th>Carrier</th><th>Serves (per Port Everglades)</th><th>Notes</th></tr>
+<tr><td>Crowley Liner Services</td><td>Dominican Republic, Haiti, Cayman, Costa Rica, Guatemala, Honduras, Panama, Virgin Islands</td><td>Weekly. Crowley also runs a cold-treatment (HMAP) facility at the port.</td></tr>
+<tr><td>Seaboard Marine</td><td>Caribbean, Central America, Mexico. Origin list includes Port-au-Prince, Rio Haina, Puerto Plata, Kingston, Montego Bay</td><td>Weekly. Also ships from Miami and Palm Beach. Handles refrigerated containers.</td></tr>
+<tr><td>Accordia Shipping</td><td>Dominican Republic, Haiti, Mexico. Haiti origins: St. Marc, Port-au-Prince, Miragoane</td><td>Three times a month. Dry and refrigerated containers. Posted a Haiti trade notice effective 1 Dec 2026, so read it.</td></tr>
+<tr><td>CMA CGM</td><td>Jamaica and others. Haiti feeder from Cap-Haitien, Lafito and Kingston</td><td>Haiti to Port Everglades: 11 days from Cap-Haitien, 13 from Lafito.</td></tr>
+<tr><td>King Ocean Services</td><td>Dominican Republic, Haiti, Eastern Caribbean</td><td>Weekly sailings from Port Everglades. Refrigerated units. I only confirmed the outbound DR schedule.</td></tr>
+</table>
+<div class="src">Sources: <a href="https://www.porteverglades.net/cargo/shipping-lines/" target="_blank">Port Everglades shipping lines</a>, <a href="https://www.cma-cgm.com/assets/public/documents/HAITI%20FEEDER.pdf" target="_blank">CMA CGM Haiti feeder</a>, <a href="https://www.accordiashipping.com/" target="_blank">Accordia</a>, <a href="https://kingocean.com/services/dominican-republic/" target="_blank">King Ocean</a>, <a href="https://www.seaboardmarine.com/jamaica/" target="_blank">Seaboard</a>.</div>
+<div class="warn">These pages describe each carrier's lanes. They do not say who is the most reliable. I found no on-time performance data, so "reliable" here means an established weekly service. Get quotes from at least three and ask each for northbound reefer rates and their reefer cut-off times.</div>
+</div>
+<div class="card"><h2>Other islands and Puerto Rico</h2>
+<ul>
+<li><b>Puerto Rico to Florida.</b> Trailer Bridge ranks San Juan among the top Caribbean ports. A search snippet named TOTE, Trailer Bridge and Crowley for Puerto Rico to Jacksonville. I did not open a schedule or a rate. Treat all three as leads, not confirmed services. <span class="src"><a href="https://www.trailerbridge.com/insights-resources/blogs/top-caribbean-ports-for-global-shipping-and-international-trade/" target="_blank">Trailer Bridge</a></span></li>
+<li><b>Cayman Islands and US Virgin Islands.</b> Crowley is the only carrier I found listed for these (Port Everglades page, above).</li>
+<li><b>The Bahamas, Eastern Caribbean, Trinidad, Aruba, Curacao, French islands.</b> I found no carrier or transit time I could verify for these origins. Ask a freight forwarder for reefer service to Florida; many of these lanes are served through transshipment.</li>
+</ul></div>
+<div class="card"><h2>Florida ports</h2>
+<ul>
+<li><b>Port Everglades.</b> Leads Florida in perishable throughput, nearly half of all ocean reefer containers in the state. Transit from the Dominican Republic and Jamaica is listed at 4 days. On-port services include fumigation, cold treatment (HMAP) facilities, USDA and CBP offices. <span class="src"><a href="https://www.porteverglades.net/cargo/cargo-types/perishables/" target="_blank">Port Everglades</a></span></li>
+<li><b>PortMiami.</b> Markets itself as a perishables express lane with refrigerated warehouse space near the port. Both ports handle reefers; check the carrier's reefer cut-off, plug-in time and genset availability. <span class="src"><a href="https://interwf.com/blog/portmiami-vs-port-everglades/" target="_blank">Interwf comparison</a></span></li>
+<li><b>Palm Beach, Jacksonville, Port Manatee.</b> Used by some Seaboard origins (Palm Beach). I did not verify reefer services or fresh-produce inspection capability at these ports. Fruit that needs cold treatment can only enter specific ports (7 CFR part 305).</li>
+</ul>
+</div>
+</section>
+
+<section id="t-src" class="hide">
+<div class="card"><h2>What is verified and what is not</h2>
+<table>
+<tr><th>Item</th><th>Status</th><th>Value and source</th></tr>
+<tr><td>MPF</td><td><span class="tag tv">verified</span></td><td>0.3464% of value, minimum $34.58, maximum $670.86 per formal entry (CBP user fee table, last modified 9 Oct 2026). An older CBP help article shows the FY2026 figures $33.58 and $651.50.</td></tr>
+<tr><td>HMF</td><td><span class="tag tv">verified</span></td><td>0.125% of value. <a href="https://www.cbp.gov/trade/basic-import-export/user-fee-table" target="_blank">CBP user fee table</a></td></tr>
+<tr><td>Duty, fresh mango</td><td><span class="tag tv">verified</span></td><td>General rate 6.6 cents/kg (HTS 0804.50.40 and .60). Special column lists duty-free program codes, including E. I did not confirm which codes cover Haiti, DR or Jamaica.</td></tr>
+<tr><td>Duty, pineapple in crates</td><td><span class="tag tv">verified</span></td><td>1.1 cents/kg (0804.30.40)</td></tr>
+<tr><td>Duty, avocado, papaya, Persian lime</td><td><span class="tag tv">verified</span></td><td>11.2 cents/kg (0804.40.00), 5.4% (0807.20), 0.8% (0805.50.30). Source: USITC HTS revision 2026HTSRev23.</td></tr>
+<tr><td>Duty, banana and plantain</td><td><span class="tag tu">not found</span></td><td>My lookup returned only processed rows. Enter the rate from the HTS.</td></tr>
+<tr><td>40 ft reefer</td><td><span class="tag tv">verified</span></td><td>Max cargo weight 28,600 kg, inside 1157.7 x 229.4 x 211 cm. CargoLab says typical figures, check the box plate. 20 standard pallets fit on the floor.</td></tr>
+<tr><td>20 ft reefer, 40 ft high cube reefer</td><td><span class="tag tu">placeholder</span></td><td>Pallet count (10) comes from a general guide to 20 ft containers, not reefers. Weight limits are my placeholders.</td></tr>
+<tr><td>Mango load</td><td><span class="tag tv">verified</span></td><td>144 or 195 trays per pallet (National Mango Board study), 20 pallets. At the 4 kg box that is 11.5 to 15.6 tonnes. Relayed by a carton manufacturer's guide. <a href="https://www.fuxingglobal.com/mango-export-packaging-guide.html" target="_blank">Fuxing guide</a></td></tr>
+<tr><td>Banana load</td><td><span class="tag tv">verified</span></td><td>48 boxes of 18.14 kg per pallet, 20 pallets, about 17.4 tonnes. <a href="https://www.fuxingglobal.com/banana-carton-manufacturer.html" target="_blank">Fuxing guide</a></td></tr>
+<tr><td>Plantain, pineapple, avocado, papaya, lime loads</td><td><span class="tag tu">placeholder</span></td><td>Box weights are partly sourced (plantain box up to 22.7 kg, pineapple carton 10 to 12 kg) but pallet counts are not. Use your packer's spec.</td></tr>
+<tr><td>Northbound reefer ocean freight</td><td><span class="tag tu">no public rate found</span></td><td>Carriers quote these case by case. The only posted anchors I found are for other cases: a dry 20 ft Santo Domingo to Miami indicative $1,282 (Globy), and US to Haiti dry rates $2,400 to $3,200 for a 40 ft (Latin American Cargo). The $3,500 in the calculator is a placeholder.</td></tr>
+<tr><td>Origin port names</td><td><span class="tag tv">checked</span></td><td>Names marked without an asterisk appear in CBP's foreign port code list (Appendix F, Schedule K, Feb 2025). Names with an asterisk (San Juan, Ponce, Mayaguez, Willemstad, Basseterre, Castries, Vieux Fort, Kingstown, Philipsburg) are from my own knowledge and not in that list as I read it. A port being listed does not mean it handles reefers. <a href="https://www.cbp.gov/sites/default/files/2025-02/ACE%20Appendix%20F%20Schedule%20K_26_2_2025_v2_508c_0.pdf" target="_blank">CBP</a></td></tr>
+<tr><td>Transit times</td><td><span class="tag tu">mostly missing</span></td><td>Only Lafito, Cap-Haitien, Rio Haina, Puerto Plata and Kingston have a sourced time. Every other port shows "not verified".</td></tr>
+<tr><td>Cuba</td><td><span class="tag tv">verified</span></td><td>BIS says the US keeps a comprehensive embargo on Cuba. OFAC authorizes some imports from independent private-sector entrepreneurs (31 CFR 515.582). I did not confirm fresh produce is covered. <a href="https://www.bis.gov/articles/cuba-export-controls" target="_blank">BIS</a>, <a href="https://ofac.treasury.gov/faqs/topic/1541" target="_blank">OFAC FAQ</a></td></tr>
+<tr><td>Puerto Rico and USVI rules</td><td><span class="tag tv">partly</span></td><td>7 CFR 318.13-4 is verified (eCFR, current to 3 Dec 2026). Crop-by-crop authorization, USVI customs treatment, FDA and Jones Act handling are not.</td></tr>
+<tr><td>Duty-free programs by country (CBI, HOPE/HELP, others)</td><td><span class="tag tu">not checked</span></td><td>I did not verify which countries qualify for zero duty on your crop. The "duty-free program" checkbox is your assumption. Confirm with a broker using the HTS special column.</td></tr>
+<tr><td>Countries not included</td><td><span class="tag tu">scope</span></td><td>Island countries and territories only. Belize, Guyana, Suriname, the Central American Caribbean coast, Bonaire, Sint Eustatius and Saba are not listed. Pick Other Caribbean for those.</td></tr>
+<tr><td>Origin, drayage, broker, bond, cold storage costs</td><td><span class="tag tu">placeholder</span></td><td>No published sources found. Replace with quotes.</td></tr>
+</table>
+</div>
+</section>
+</main>
+
+<script>
+/* ---------- data ---------- */
+/* mode: foreign = normal import (duty, MPF, HMF). domestic = US territory, no import duty or fees applied (APHIS 7 CFR 318 rules instead).
+   blocked = embargo. Port tuple: [name, transit days to Port Everglades or null, nameChecked]. nameChecked false = port name not found in CBP's Feb 2025 foreign port code list. */
+var ORIGINS={
+ ai:{name:'Anguilla',mode:'foreign',ports:[['Anguilla',null,true]]},
+ ag:{name:'Antigua and Barbuda',mode:'foreign',ports:[["St. John's",null,true],['Parham Harbour',null,true]]},
+ aw:{name:'Aruba',mode:'foreign',ports:[['Oranjestad',null,true],['San Nicolas',null,true]]},
+ bs:{name:'Bahamas',mode:'foreign',ports:[['Freeport, Grand Bahama',null,true],['Nassau',null,true],['Marsh Harbour',null,true]]},
+ bb:{name:'Barbados',mode:'foreign',ports:[['Bridgetown',null,true]]},
+ vg:{name:'British Virgin Islands',mode:'foreign',ports:[['Road Town, Tortola',null,true]]},
+ ky:{name:'Cayman Islands',mode:'foreign',ports:[['Georgetown, Grand Cayman',null,true]]},
+ cu:{name:'Cuba',mode:'blocked',ports:[['Havana',null,true],['Mariel',null,true]]},
+ cw:{name:'Curacao',mode:'foreign',ports:[['Willemstad',null,false]]},
+ dm:{name:'Dominica',mode:'foreign',ports:[['Woodbridge Bay (Roseau)',null,true],['Portsmouth',null,true]]},
+ dr:{name:'Dominican Republic',mode:'foreign',ports:[['Rio Haina',4,true],['Caucedo',null,true],['Puerto Plata',4,true],['Manzanillo (Monte Cristi)',null,true],['La Romana',null,true]]},
+ gd:{name:'Grenada',mode:'foreign',ports:[["St. George's",null,true]]},
+ gp:{name:'Guadeloupe (France)',mode:'foreign',ports:[['Pointe-a-Pitre',null,true],['Basse-Terre',null,true]]},
+ haiti:{name:'Haiti',mode:'foreign',ports:[['Port-au-Prince',null,true],['Lafito',13,true],['Cap-Haitien',11,true],['St. Marc',null,true],['Miragoane',null,true],['Les Cayes',null,true],['Jacmel',null,true],['Port-de-Paix',null,true]]},
+ jm:{name:'Jamaica',mode:'foreign',ports:[['Kingston',4,true],['Montego Bay',null,true],['Port Antonio',null,true],['Ocho Rios',null,true]]},
+ mq:{name:'Martinique (France)',mode:'foreign',ports:[['Fort-de-France',null,true]]},
+ ms:{name:'Montserrat',mode:'foreign',ports:[['Plymouth',null,true]]},
+ pr:{name:'Puerto Rico (US territory)',mode:'domestic',ports:[['San Juan',null,false],['Ponce',null,false],['Mayaguez',null,false]]},
+ bl:{name:'Saint Barthelemy (France)',mode:'foreign',ports:[['Gustavia',null,true]]},
+ kn:{name:'Saint Kitts and Nevis',mode:'foreign',ports:[['Basseterre',null,false]]},
+ lc:{name:'Saint Lucia',mode:'foreign',ports:[['Castries',null,false],['Vieux Fort',null,false]]},
+ mf:{name:'Saint Martin (France)',mode:'foreign',ports:[['Marigot',null,true]]},
+ vc:{name:'Saint Vincent and the Grenadines',mode:'foreign',ports:[['Kingstown',null,false]]},
+ sx:{name:'Sint Maarten (Netherlands)',mode:'foreign',ports:[['Philipsburg',null,false]]},
+ tt:{name:'Trinidad and Tobago',mode:'foreign',ports:[['Port of Spain',null,true],['Point Lisas',null,true],['Scarborough, Tobago',null,true]]},
+ tc:{name:'Turks and Caicos Islands',mode:'foreign',ports:[['Providenciales',null,true],['Grand Turk',null,true]]},
+ vi:{name:'US Virgin Islands (US territory)',mode:'domestic',ports:[['Charlotte Amalie, St. Thomas',null,true],['Christiansted, St. Croix',null,true],['Frederiksted, St. Croix',null,true]]},
+ other:{name:'Other Caribbean',mode:'foreign',ports:[['Other',null,true]]}
+};
+var FPORTS=[['Port Everglades',true],['PortMiami',true],['Port of Palm Beach',false],['JAXPORT (Jacksonville)',false],['Port Manatee',false]];
+/* transit days are verified only for Lafito/Cap-Haitien (CMA CGM) and DR/Jamaica to Port Everglades (Port Everglades page) */
+var CONT={
+ r40:{name:'40 ft reefer',pal:20,pay:28600,vPal:true,vPay:true},
+ r40h:{name:'40 ft high cube reefer',pal:20,pay:28600,vPal:true,vPay:false},
+ r20:{name:'20 ft reefer',pal:10,pay:21000,vPal:false,vPay:false}
+};
+var PRODUCE={
+ mango_hi:{name:'Mango (195 trays per pallet, 4 kg box)',bpp:195,kpb:4,vL:true,dtype:'kg',drate:6.6,vD:true},
+ mango_lo:{name:'Mango (144 trays per pallet, 4 kg box)',bpp:144,kpb:4,vL:true,dtype:'kg',drate:6.6,vD:true},
+ banana:{name:'Banana (48 boxes of 18.14 kg)',bpp:48,kpb:18.14,vL:true,dtype:'pct',drate:0,vD:false},
+ plantain:{name:'Plantain (22.7 kg box)',bpp:48,kpb:22.7,vL:false,dtype:'pct',drate:0,vD:false},
+ pine:{name:'Pineapple (11 kg carton)',bpp:60,kpb:11,vL:false,dtype:'kg',drate:1.1,vD:true},
+ avo:{name:'Avocado',bpp:100,kpb:4,vL:false,dtype:'kg',drate:11.2,vD:true},
+ papaya:{name:'Papaya',bpp:80,kpb:9,vL:false,dtype:'pct',drate:5.4,vD:true},
+ lime:{name:'Persian lime',bpp:80,kpb:18,vL:false,dtype:'pct',drate:0.8,vD:true},
+ custom:{name:'Other produce (enter specs)',bpp:60,kpb:10,vL:false,dtype:'pct',drate:0,vD:false}
+};
+/* cost lines per container; v:true means verified (none of the quoted lines are) */
+var COSTS=[
+ {id:'c_pack',grp:'Origin',label:'Packhouse, packing and pre-cooling',val:400},
+ {id:'c_inl',grp:'Origin',label:'Trucking to origin port',val:350},
+ {id:'c_exp',grp:'Origin',label:'Export documents, phyto certificate, port fees',val:300},
+ {id:'c_ocean',grp:'Ocean',label:'Ocean freight, reefer, port to port',val:3500},
+ {id:'c_thc',grp:'Florida',label:'Terminal handling, reefer plug-in, port fees',val:500},
+ {id:'c_dray',grp:'Florida',label:'Drayage to your warehouse',val:450},
+ {id:'c_brk',grp:'Florida',label:'Customs broker and ISF filing (per container)',val:250},
+ {id:'c_bond',grp:'Florida',label:'Customs bond (share per container)',val:100},
+ {id:'c_ins',grp:'Florida',label:'Inspection, exam or cold-storage holds',val:300},
+ {id:'c_port',grp:'Florida',label:'Extra cost of your chosen Florida port vs. baseline',val:0},
+ {id:'c_ins2',grp:'Other',label:'Cargo insurance',val:150}
+];
+
+/* ---------- pure calc (tested in node) ---------- */
+//CALC_START
+function calc(p){
+ var cap=Math.max(0,p.pay);
+ var palletsByCount=Math.max(0,Math.floor(p.pal));
+ var kgPerPallet=p.bpp*p.kpb;
+ var palletsByWeight=kgPerPallet>0?Math.floor(cap/kgPerPallet):0;
+ var pallets=Math.min(palletsByCount,palletsByWeight);
+ var limit=palletsByWeight<palletsByCount?'weight':'space';
+ var boxes=pallets*p.bpp;
+ var kg=boxes*p.kpb;
+ var lbs=kg*2.2046226218;
+ var sellLbs=lbs*(1-p.shrink/100);
+ var valuePer=lbs*p.fob;            /* customs value per container, at origin price */
+ var N=Math.max(1,Math.floor(p.n));
+ var shipValue=valuePer*N;
+ var dutyPer=0;
+ var dom=!!p.domestic;
+ if(!p.pref&&!dom){dutyPer=p.dtype==='kg'?kg*p.drate/100:valuePer*p.drate/100;}
+ var mpfEntry=dom?0:Math.min(670.86,Math.max(34.58,shipValue*0.003464));
+ var hmfEntry=dom?0:shipValue*0.00125;
+ var mpfPer=mpfEntry/N, hmfPer=hmfEntry/N;
+ var costsPer=0;for(var k in p.costs){costsPer+=p.costs[k];}
+ var unvPer=0;for(var k2 in p.costs){unvPer+=p.costs[k2];}
+ var landedPer=valuePer+costsPer+dutyPer+mpfPer+hmfPer;
+ var perLb=sellLbs>0?landedPer/sellLbs:0;
+ var revenue=(p.sell>0)?sellLbs*p.sell:0;
+ return {palletsByCount:palletsByCount,palletsByWeight:palletsByWeight,pallets:pallets,limit:limit,boxes:boxes,kg:kg,lbs:lbs,sellLbs:sellLbs,
+  valuePer:valuePer,dutyPer:dutyPer,mpfEntry:mpfEntry,hmfEntry:hmfEntry,mpfPer:mpfPer,hmfPer:hmfPer,costsPer:costsPer,
+  landedPer:landedPer,perLb:perLb,revenue:revenue,profit:revenue>0?revenue-landedPer:0,N:N,
+  totalShip:landedPer*N,mpfAtMin:!dom&&shipValue*0.003464<34.58,mpfAtMax:!dom&&shipValue*0.003464>670.86,domestic:dom};
+}
+//CALC_END
+
+/* ---------- UI ---------- */
+function $(i){return document.getElementById(i);}
+function tag(v){return v?'<span class="tag tv">verified</span>':'<span class="tag tu">placeholder</span>';}
+function money(x){return '$'+x.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function num(x,d){return x.toLocaleString('en-US',{maximumFractionDigits:d==null?0:d});}
+function fill(sel,items){sel.innerHTML='';items.forEach(function(it){var o=document.createElement('option');o.value=it[0];o.textContent=it[1];sel.appendChild(o);});}
+
+fill($('origin'),Object.keys(ORIGINS).map(function(k){return [k,ORIGINS[k].name];}));
+fill($('fport'),FPORTS.map(function(f,i){return [i,f[0]];}));
+fill($('produce'),Object.keys(PRODUCE).map(function(k){return [k,PRODUCE[k].name];}));
+fill($('cont'),Object.keys(CONT).map(function(k){return [k,CONT[k].name];}));
+
+function setPorts(){
+ var o=ORIGINS[$('origin').value];
+ fill($('oport'),o.ports.map(function(p,i){return [i,p[0]+(p[2]===false?' *':'')];}));
+}
+function setNote(){
+ var o=ORIGINS[$('origin').value],h='';
+ if(o.mode==='blocked')h+='<div class="bad"><b>Cuba: do not plan this lane.</b> The US keeps a comprehensive embargo on trade with Cuba (BIS). OFAC authorizes limited imports of goods from independent private-sector entrepreneurs (31 CFR 515.582). I did not confirm that fresh produce qualifies. Get written advice from a sanctions attorney before you do anything. The numbers below use ordinary import rules and are not a go-ahead.</div>';
+ if(o.mode==='domestic')h+='<div class="warn"><b>US territory, not an import.</b> No import duty, MPF or HMF is applied. Fruit and vegetables moving to the mainland follow APHIS rules for Hawaii and the territories (7 CFR part 318). Each crop must be authorized, with the measures APHIS lists for it (7 CFR 318.13-4). Check the Permits tab.</div>';
+ if($('origin').value==='vi')h+='<div class="warn">The US Virgin Islands have their own customs status. I did not confirm how duty and fees apply to goods shipped from there, so this calculator treats it like Puerto Rico. Ask a customs broker.</div>';
+ if($('origin').value==='haiti')h+='<div class="warn">Haitian mango: see the mango warning on the Permits tab.</div>';
+ if(o.ports.some(function(p){return p[2]===false;}))h+='<div class="src">* Port name is not in CBP\'s Feb 2025 foreign port code list. I have not checked that it handles reefer containers.</div>';
+ $('onote').innerHTML=h;
+}
+function setContainer(){
+ var c=CONT[$('cont').value];
+ $('pal').value=c.pal;$('pay').value=c.pay;
+ $('t_pal').innerHTML=tag(c.vPal);$('t_pay').innerHTML=tag(c.vPay);
+}
+function setProduce(){
+ var p=PRODUCE[$('produce').value];
+ $('bpp').value=p.bpp;$('kpb').value=p.kpb;
+ $('dtype').value=p.dtype;$('drate').value=p.drate;
+ $('t_bpp').innerHTML=tag(p.vL);$('t_kpb').innerHTML=tag(p.vL||$('produce').value==='plantain'||$('produce').value==='pine');
+ $('t_duty').innerHTML=tag(p.vD);
+ $('dutynote').textContent=p.vD?'General rate from the 2026 HTS. Duty-free programs may apply; confirm with your broker.':'Rate not verified. Look up your HTS number and enter it.';
+}
+function buildCosts(){
+ var h='',last='';
+ COSTS.forEach(function(c){
+  if(c.grp!==last){h+='<div style="margin-top:8px;font-weight:600">'+c.grp+'</div>';last=c.grp;}
+  h+='<label for="'+c.id+'">'+c.label+' <span class="tag tu">placeholder</span></label><input type="number" id="'+c.id+'" value="'+c.val+'" min="0" step="1">';
+ });
+ $('costs').innerHTML=h;
+}
+function transit(){
+ var o=ORIGINS[$('origin').value],p=o.ports[+$('oport').value]||o.ports[0];
+ var f=FPORTS[+$('fport').value];
+ var t='';
+ if(ORIGINS[$('origin').value].mode==='domestic'){t='Transit time for this route is not verified. Ask the carrier. Cargo between US ports must follow the Jones Act (US-built, US-flag, US-crewed vessels) - not verified here.';}
+ else if(p&&p[1]!=null&&f[0]==='Port Everglades'){t='Transit to Port Everglades: about '+p[1]+' days (port-listed). Add days for cut-off, loading and customs release.';}
+ else t='Transit time for this route is not verified. Ask the carrier. Add days for cut-off, loading and customs release.';
+ $('transit').textContent=t;
+}
+
+function nn(id,max){var v=parseFloat($(id).value);if(!isFinite(v)||v<0)v=0;return max!=null?Math.min(v,max):v;}
+function read(){
+ var costs={};COSTS.forEach(function(c){costs[c.id]=nn(c.id);});
+ return {bpp:nn('bpp'),kpb:nn('kpb'),pal:nn('pal'),pay:nn('pay'),shrink:nn('shrink',100),
+  n:Math.max(1,nn('ncont')),fob:nn('fob'),sell:nn('sell'),dtype:$('dtype').value,drate:nn('drate'),
+  pref:$('pref').checked,costs:costs,domestic:ORIGINS[$('origin').value].mode==='domestic'};
+}
+function render(){
+ var p=read(),r=calc(p);
+ var k='';
+ function K(l,v){k+='<div class="kpi"><small>'+l+'</small><b>'+v+'</b></div>';}
+ K('Net lbs per container',num(r.lbs));
+ K('Net kg per container',num(r.kg));
+ K('Boxes per container',num(r.boxes));
+ K('Pallets used',r.pallets+' of '+r.palletsByCount);
+ K('Landed cost per container',money(r.landedPer));
+ K('Landed cost per sellable lb',r.sellLbs>0?money(r.perLb):'-');
+ if(p.n>1)K('Total for '+r.N+' containers',money(r.totalShip));
+ if(r.revenue>0)K('Profit per container',money(r.profit));
+ $('kpis').innerHTML=k;
+ var f='';
+ if(r.pallets===0)f+='<div class="bad">Nothing fits. Check boxes per pallet, kg per box and the weight limit.</div>';
+ else if(r.limit==='weight')f+='<div class="warn">This load is limited by container weight ('+num(p.pay)+' kg), not pallet space. You can use '+r.pallets+' of '+r.palletsByCount+' pallet positions.</div>';
+ else f+='<div class="ok">This load is limited by pallet space. Weight used: '+num(r.kg)+' of '+num(p.pay)+' kg.</div>';
+ if(r.mpfAtMin)f+='<div class="warn">MPF is at the $34.58 minimum for this entry.</div>';
+ if(r.mpfAtMax)f+='<div class="warn">MPF is capped at $670.86 for this entry.</div>';
+ var unv=0,tot=r.landedPer-r.valuePer;
+ COSTS.forEach(function(c){unv+=p.costs[c.id];});
+ var share=r.landedPer>0?Math.round((unv+r.valuePer)/r.landedPer*100):0;
+ f+='<div class="warn">About '+share+'% of this total comes from placeholders (your buy price and the cost lines). Replace them with real quotes before you rely on the number.</div>';
+ $('flags').innerHTML=f;
+ var rows=[
+  ['Product at origin price',r.valuePer],
+  ['Origin, ocean and Florida costs',r.costsPer],
+  ['Import duty'+(r.domestic?' (none, US territory)':p.pref?' (waived by your assumption)':''),r.dutyPer],
+  ['Merchandise processing fee (MPF), per container share'+(r.domestic?' (none)':''),r.mpfPer],
+  ['Harbor maintenance fee (HMF)'+(r.domestic?' (none)':''),r.hmfPer]
+ ];
+ var t='<tr><th>Per container</th><th class="n">USD</th></tr>';
+ rows.forEach(function(x){t+='<tr><td>'+x[0]+'</td><td class="n">'+money(x[1])+'</td></tr>';});
+ t+='<tr><th>Landed cost</th><th class="n">'+money(r.landedPer)+'</th></tr>';
+ $('bd').innerHTML=t;
+}
+
+$('origin').addEventListener('change',function(){setPorts();setNote();transit();render();});
+$('oport').addEventListener('change',function(){transit();});
+$('fport').addEventListener('change',function(){transit();});
+$('cont').addEventListener('change',function(){setContainer();render();});
+$('produce').addEventListener('change',function(){setProduce();render();});
+document.addEventListener('input',function(e){if(e.target.closest&&e.target.closest('#t-calc'))render();});
+document.addEventListener('change',function(e){if(e.target.id==='pref'||e.target.id==='dtype')render();});
+
+var tabs=document.querySelectorAll('#tabs button');
+Array.prototype.forEach.call(tabs,function(b){b.addEventListener('click',function(){
+ Array.prototype.forEach.call(tabs,function(x){x.setAttribute('aria-selected',x===b?'true':'false');});
+ ['calc','docs','ship','src'].forEach(function(id){$('t-'+id).classList.toggle('hide',id!==b.getAttribute('data-t'));});
+});});
+
+setPorts();setNote();setContainer();buildCosts();setProduce();transit();render();
+</script>
+</body>
+</html>
