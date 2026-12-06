@@ -146,7 +146,7 @@
     var P = d.parishes.map(function (p, i) { return [i, p]; });
     var st = {
       src: store('se-src') != null ? store('se-src') : String(d.parishes.indexOf('St. Elizabeth')),
-      mkt: store('se-mkt') || 'best',
+      mkt: (/[?&]mkt=fl\b/.test(location.search) ? 'fl' : null) || store('se-mkt') || 'best',  // ?mkt=fl opens the Florida view
       tr: +(store('se-tr') || 0), fx: +(store('se-fx') || DEFAULT_FX)
     };
     $('#controls').innerHTML = '<div class="controls3">' +
