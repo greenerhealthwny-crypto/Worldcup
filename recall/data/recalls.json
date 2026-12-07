@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:23:46+00:00",
+ "updated": "2026-12-07T00:26:11+00:00",
  "sources": [
   {
    "name": "FDA enforcement reports (openFDA)",
@@ -8,9 +8,8 @@
   },
   {
    "name": "FDA recall announcements (RSS)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 401: Unauthorized"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "USDA FSIS recalls",
@@ -25,6 +24,112 @@
   }
  ],
  "recalls": [
+  {
+   "id": "fdarss-blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-me",
+   "source": "FDA",
+   "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AUGASON FARMS VEGETABLE MEDLEY",
+   "product": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AUGASON FARMS VEGETABLE MEDLEY Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
+   "reason": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AUGASON FARMS VEGETABLE MEDLEY Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "IN",
+    "UT"
+   ],
+   "date": "2026-12-04",
+   "reported": "2026-12-04",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "grains"
+  },
+  {
+   "id": "fdarss-raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+   "source": "FDA",
+   "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
+   "product": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning. Amanita muscaria, also known as fly agaric, contains muscimol, ibotenic",
+   "reason": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning. Amanita muscaria, also known as fly agaric, contains muscimol, ibotenic",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [],
+   "date": "2026-12-03",
+   "reported": "2026-12-03",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+   "hazards": [
+    "other"
+   ],
+   "hazard": "other",
+   "food": null
+  },
+  {
+   "id": "fdarss-novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+   "source": "FDA",
+   "title": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK",
+   "product": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is issuing a recall regarding multiple cake products because the product has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people",
+   "reason": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is issuing a recall regarding multiple cake products because the product has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [],
+   "date": "2026-12-03",
+   "reported": "2026-12-03",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+   "hazards": [
+    "listeria"
+   ],
+   "hazard": "listeria",
+   "food": "grains"
+  },
+  {
+   "id": "fdarss-kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allerge",
+   "source": "FDA",
+   "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
+   "product": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions",
+   "reason": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [],
+   "date": "2026-11-30",
+   "reported": "2026-11-30",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "peanuts"
+  },
+  {
+   "id": "fdarss-abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-al",
+   "source": "FDA",
+   "title": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to undeclared allergen",
+   "product": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to undeclared allergen Abdallah Candies is voluntarily recalling a specific lot of Chocolate Fudge due to undeclared Walnut allergen. People who have an allergy or severe sensitivity to walnuts run the risk of serious or life-threatening allergic reaction if they consume this product.",
+   "reason": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to undeclared allergen Abdallah Candies is voluntarily recalling a specific lot of Chocolate Fudge due to undeclared Walnut allergen. People who have an allergy or severe sensitivity to walnuts run the risk of serious or life-threatening allergic reaction if they consume this product.",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [],
+   "date": "2026-11-27",
+   "reported": "2026-11-27",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "tree_nuts"
+  },
   {
    "id": "fda-H-0218-2027",
    "source": "FDA",
@@ -455,6 +560,95 @@
    "food": "juice"
   },
   {
+   "id": "fdarss-advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black",
+   "source": "FDA",
+   "title": "Advanced Nutritional Supplements LLC Issues Nationwide Recall of PRE-FORMANCE BLACK Due to Undeclared DMAA",
+   "product": "Advanced Nutritional Supplements LLC Issues Nationwide Recall of PRE-FORMANCE BLACK Due to Undeclared DMAA Advanced Nutritional Supplements LLC of Harrisburg, PA is recalling all lots and flavors of United Nutra PRE-FORMANCE BLACK, a powdered pre-workout dietary supplement, to the consumer level. Laboratory testing conducted by the U.S. Food and Drug Administration (FDA)",
+   "reason": "Advanced Nutritional Supplements LLC Issues Nationwide Recall of PRE-FORMANCE BLACK Due to Undeclared DMAA Advanced Nutritional Supplements LLC of Harrisburg, PA is recalling all lots and flavors of United Nutra PRE-FORMANCE BLACK, a powdered pre-workout dietary supplement, to the consumer level. Laboratory testing conducted by the U.S. Food and Drug Administration (FDA)",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-11-25",
+   "reported": "2026-11-25",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa",
+   "hazards": [
+    "labeling"
+   ],
+   "hazard": "labeling",
+   "food": "spices"
+  },
+  {
+   "id": "fdarss-prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-he",
+   "source": "FDA",
+   "title": "Prime Food Processing LLC Issues Safety Warning Regarding Uneviscerated “Dried Herring Fish”",
+   "product": "Prime Food Processing LLC Issues Safety Warning Regarding Uneviscerated “Dried Herring Fish” Brooklyn, NY – Prime Food Processing LLC is voluntarily recalling 225 cases of “Dried Herring Fish” because the product was not adequately eviscerated. The sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more",
+   "reason": "Prime Food Processing LLC Issues Safety Warning Regarding Uneviscerated “Dried Herring Fish” Brooklyn, NY – Prime Food Processing LLC is voluntarily recalling 225 cases of “Dried Herring Fish” because the product was not adequately eviscerated. The sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "NY"
+   ],
+   "date": "2026-11-23",
+   "reported": "2026-11-23",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-herring-fish-0",
+   "hazards": [
+    "botulism",
+    "allergen"
+   ],
+   "hazard": "botulism",
+   "food": "seafood"
+  },
+  {
+   "id": "fdarss-shanghai-san-niu-food-co-ltd-recalling-sanniu-evergeen-biscuits-due-undeclared-m",
+   "source": "FDA",
+   "title": "Shanghai San Niu Food Co., LTD. Is Recalling Sanniu Evergeen Biscuits Due to Undeclared Milk and Sanniu Salt and Pepper Soda Biscuits Due to Undeclared Milk and Shrimp",
+   "product": "Shanghai San Niu Food Co., LTD. Is Recalling Sanniu Evergeen Biscuits Due to Undeclared Milk and Sanniu Salt and Pepper Soda Biscuits Due to Undeclared Milk and Shrimp Shanghai San Niu Food Co., Ltd.of Shanghai, China is recalling all Sanniu Evergreen Biscuits and Salt and Pepper Soda Biscuits, because it may contain undeclared milk in Sanniu Evergreen Biscuits (三牛万年青饼干) and undeclared milk and shrimp in Sanniu Salt and Pepper Soda Biscuits (三牛苏打饼干椒盐味). People",
+   "reason": "Shanghai San Niu Food Co., LTD. Is Recalling Sanniu Evergeen Biscuits Due to Undeclared Milk and Sanniu Salt and Pepper Soda Biscuits Due to Undeclared Milk and Shrimp Shanghai San Niu Food Co., Ltd.of Shanghai, China is recalling all Sanniu Evergreen Biscuits and Salt and Pepper Soda Biscuits, because it may contain undeclared milk in Sanniu Evergreen Biscuits (三牛万年青饼干) and undeclared milk and shrimp in Sanniu Salt and Pepper Soda Biscuits (三牛苏打饼干椒盐味). People",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [],
+   "date": "2026-11-20",
+   "reported": "2026-11-20",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/shanghai-san-niu-food-co-ltd-recalling-sanniu-evergeen-biscuits-due-undeclared-milk-and-sanniu-salt",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "seafood"
+  },
+  {
+   "id": "fdarss-grand-strand-sandwich-company-recalls-lunch-box-bacon-egg-and-cheese-biscuit-lun",
+   "source": "FDA",
+   "title": "Grand Strand Sandwich Company Recalls Lunch Box Bacon Egg and Cheese Biscuit, Lunch Box Jumbo Sausage Biscuit, Lunch Box Sausage Egg and Cheese Biscuit, Lunch Box Chicken Sausage Biscuit Due to Listeria Monocytogenes Contamination",
+   "product": "Grand Strand Sandwich Company Recalls Lunch Box Bacon Egg and Cheese Biscuit, Lunch Box Jumbo Sausage Biscuit, Lunch Box Sausage Egg and Cheese Biscuit, Lunch Box Chicken Sausage Biscuit Due to Listeria Monocytogenes Contamination Longs, SC – 11/19/2026 – Grand Strand Sandwich Company Inc. is recalling Lunch Box Chicken Sausage Biscuit 3.75 oz package; Lunch Box Sausage Egg & Cheese Biscuit 5 oz package; Lunch Box Jumbo Sausage Biscuit 4 oz package; and Lunch Box Bacon Egg and Cheese Biscuit 4 oz package due to a potential co",
+   "reason": "Grand Strand Sandwich Company Recalls Lunch Box Bacon Egg and Cheese Biscuit, Lunch Box Jumbo Sausage Biscuit, Lunch Box Sausage Egg and Cheese Biscuit, Lunch Box Chicken Sausage Biscuit Due to Listeria Monocytogenes Contamination Longs, SC – 11/19/2026 – Grand Strand Sandwich Company Inc. is recalling Lunch Box Chicken Sausage Biscuit 3.75 oz package; Lunch Box Sausage Egg & Cheese Biscuit 5 oz package; Lunch Box Jumbo Sausage Biscuit 4 oz package; and Lunch Box Bacon Egg and Cheese Biscuit 4 oz package due to a potential co",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "SC"
+   ],
+   "date": "2026-11-19",
+   "reported": "2026-11-19",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/grand-strand-sandwich-company-recalls-lunch-box-bacon-egg-and-cheese-biscuit-lunch-box-jumbo-sausage",
+   "hazards": [
+    "listeria",
+    "allergen"
+   ],
+   "hazard": "listeria",
+   "food": "beef"
+  },
+  {
    "id": "fda-H-0203-2027",
    "source": "FDA",
    "title": "Ground Up Nut Butter Cups filled with Almond & Cashew Butter Dark Chocolate Two Pack",
@@ -712,6 +906,95 @@
    ],
    "hazard": "salmonella",
    "food": "sprouts"
+  },
+  {
+   "id": "fdarss-larbi-inc-recalls-yellow-dock-root-because-possible-health-risk",
+   "source": "FDA",
+   "title": "Larbi Inc. Recalls Yellow Dock Root Because of Possible Health Risk",
+   "product": "Larbi Inc. Recalls Yellow Dock Root Because of Possible Health Risk Larbi Inc. of Valley Cottage, NY, is recalling three lots of Herb To Body Yellow Dock Root C/S 4oz, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened",
+   "reason": "Larbi Inc. Recalls Yellow Dock Root Because of Possible Health Risk Larbi Inc. of Valley Cottage, NY, is recalling three lots of Herb To Body Yellow Dock Root C/S 4oz, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "NY"
+   ],
+   "date": "2026-11-17",
+   "reported": "2026-11-17",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/larbi-inc-recalls-yellow-dock-root-because-possible-health-risk",
+   "hazards": [
+    "salmonella"
+   ],
+   "hazard": "salmonella",
+   "food": "seafood"
+  },
+  {
+   "id": "fdarss-fresh-ready-foods-llc-expands-recall-include-fresh-you-brand-sausage-egg-cheese-",
+   "source": "FDA",
+   "title": "Fresh & Ready Foods LLC Expands Recall to Include Fresh to You Brand Sausage, Egg & Cheese Biscuit Sandwich and Meals Made in Minutes Brand Biscuit & Sausage Gravy Due to Possible Health Risk",
+   "product": "Fresh & Ready Foods LLC Expands Recall to Include Fresh to You Brand Sausage, Egg & Cheese Biscuit Sandwich and Meals Made in Minutes Brand Biscuit & Sausage Gravy Due to Possible Health Risk LONGVIEW, Texas, November 17, 2026 — Fresh & Ready Foods LLC is expanding its November 8th recall of select Fresh To You Sausage, Egg & Cheese Biscuit Sandwiches to now include the additional products listed below produced at Fresh & Ready’s Longview, Texas facility. This recall is due to the expans",
+   "reason": "Fresh & Ready Foods LLC Expands Recall to Include Fresh to You Brand Sausage, Egg & Cheese Biscuit Sandwich and Meals Made in Minutes Brand Biscuit & Sausage Gravy Due to Possible Health Risk LONGVIEW, Texas, November 17, 2026 — Fresh & Ready Foods LLC is expanding its November 8th recall of select Fresh To You Sausage, Egg & Cheese Biscuit Sandwiches to now include the additional products listed below produced at Fresh & Ready’s Longview, Texas facility. This recall is due to the expans",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "TX"
+   ],
+   "date": "2026-11-17",
+   "reported": "2026-11-17",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-expands-recall-include-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-and",
+   "hazards": [
+    "allergen"
+   ],
+   "hazard": "allergen",
+   "food": "beef"
+  },
+  {
+   "id": "fdarss-aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-protein-herb-cheese-",
+   "source": "FDA",
+   "title": "ALDI Recalls Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni Because Of Possible Health Risk",
+   "product": "ALDI Recalls Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni Because Of Possible Health Risk ALDI of Batavia, IL, is recalling Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni sold at select stores because the products may not have been stored, distributed or sold at appropriate temperatures, which may allow growth of pathogens including Clostridium botulinum",
+   "reason": "ALDI Recalls Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni Because Of Possible Health Risk ALDI of Batavia, IL, is recalling Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni sold at select stores because the products may not have been stored, distributed or sold at appropriate temperatures, which may allow growth of pathogens including Clostridium botulinum",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "IL"
+   ],
+   "date": "2026-11-16",
+   "reported": "2026-11-16",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-protein-herb-cheese-tortelloni-because",
+   "hazards": [
+    "botulism"
+   ],
+   "hazard": "botulism",
+   "food": "dairy"
+  },
+  {
+   "id": "fdarss-naia-inc-recalls-chocolate-banana-bar-sorbetto-because-undeclared-milk-eggs-and-",
+   "source": "FDA",
+   "title": "Naia, Inc. Recalls Chocolate Banana Bar Sorbetto Because of Undeclared Milk, Eggs, and Nuts",
+   "product": "Naia, Inc. Recalls Chocolate Banana Bar Sorbetto Because of Undeclared Milk, Eggs, and Nuts Naia, Inc. of Hercules, CA is recalling Chocolate Banana Bar Sorbetto with code dates of 10/5/2027, 10/6/2027, 10/7/2027, and 10/8/2026, because it may contain undeclared tree nuts (pistachio), milk, and egg allergens. People who have an allergy or severe sensitivity to tree nuts (pistachio), milk o",
+   "reason": "Naia, Inc. Recalls Chocolate Banana Bar Sorbetto Because of Undeclared Milk, Eggs, and Nuts Naia, Inc. of Hercules, CA is recalling Chocolate Banana Bar Sorbetto with code dates of 10/5/2027, 10/6/2027, 10/7/2027, and 10/8/2026, because it may contain undeclared tree nuts (pistachio), milk, and egg allergens. People who have an allergy or severe sensitivity to tree nuts (pistachio), milk o",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "CA"
+   ],
+   "date": "2026-11-16",
+   "reported": "2026-11-16",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/naia-inc-recalls-chocolate-banana-bar-sorbetto-because-undeclared-milk-eggs-and-nuts",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "seafood"
   },
   {
    "id": "fda-H-0204-2027",
@@ -1121,6 +1404,73 @@
    "food": null
   },
   {
+   "id": "fdarss-prime-food-processing-llc-issues-safety-warning-regarding-two-uneviscerated-drie",
+   "source": "FDA",
+   "title": "Prime Food Processing LLC Issues Safety Warning Regarding Two Uneviscerated Dried Fish Products",
+   "product": "Prime Food Processing LLC Issues Safety Warning Regarding Two Uneviscerated Dried Fish Products Brooklyn, NY – Prime Food Processing LLC is voluntarily recalling 200 cases of Dried Croaker Fish under 2 different Item numbers because the products were not adequately eviscerated. The sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostr",
+   "reason": "Prime Food Processing LLC Issues Safety Warning Regarding Two Uneviscerated Dried Fish Products Brooklyn, NY – Prime Food Processing LLC is voluntarily recalling 200 cases of Dried Croaker Fish under 2 different Item numbers because the products were not adequately eviscerated. The sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostr",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "NY"
+   ],
+   "date": "2026-11-10",
+   "reported": "2026-11-10",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-two-uneviscerated-dried-fish-products",
+   "hazards": [
+    "allergen"
+   ],
+   "hazard": "allergen",
+   "food": "seafood"
+  },
+  {
+   "id": "fdarss-family-farmstead-dairy-announces-recall-all-cheddar-cheese-products-because-poss",
+   "source": "FDA",
+   "title": "Family Farmstead Dairy Announces Recall of All Cheddar Cheese Products Because of Possible Health Risk",
+   "product": "Family Farmstead Dairy Announces Recall of All Cheddar Cheese Products Because of Possible Health Risk Worcester, New York – Family Farmstead Dairy is recalling all cheddar cheese products because it has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened",
+   "reason": "Family Farmstead Dairy Announces Recall of All Cheddar Cheese Products Because of Possible Health Risk Worcester, New York – Family Farmstead Dairy is recalling all cheddar cheese products because it has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "NY"
+   ],
+   "date": "2026-11-10",
+   "reported": "2026-11-10",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/family-farmstead-dairy-announces-recall-all-cheddar-cheese-products-because-possible-health-risk",
+   "hazards": [
+    "listeria"
+   ],
+   "hazard": "listeria",
+   "food": "dairy"
+  },
+  {
+   "id": "fdarss-fresh-ready-foods-llc-recalls-fresh-you-brand-sausage-egg-cheese-biscuit-sandwic",
+   "source": "FDA",
+   "title": "Fresh & Ready Foods LLC Recalls Fresh To You Brand Sausage, Egg & Cheese Biscuit Sandwich Due to Possible Health Risk",
+   "product": "Fresh & Ready Foods LLC Recalls Fresh To You Brand Sausage, Egg & Cheese Biscuit Sandwich Due to Possible Health Risk November 7, 2026, Fresh & Ready Foods LLC of Renton, WA is recalling 2,414 of Fresh To You Sausage, Egg & Cheese Biscuit Sandwiches (4.6 oz) because it has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young childr",
+   "reason": "Fresh & Ready Foods LLC Recalls Fresh To You Brand Sausage, Egg & Cheese Biscuit Sandwich Due to Possible Health Risk November 7, 2026, Fresh & Ready Foods LLC of Renton, WA is recalling 2,414 of Fresh To You Sausage, Egg & Cheese Biscuit Sandwiches (4.6 oz) because it has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young childr",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "WA"
+   ],
+   "date": "2026-11-08",
+   "reported": "2026-11-08",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-recalls-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-due-possible",
+   "hazards": [
+    "listeria",
+    "allergen"
+   ],
+   "hazard": "listeria",
+   "food": "beef"
+  },
+  {
    "id": "fda-H-0184-2027",
    "source": "FDA",
    "title": "Gluten Free Truly AIP Rustic Bread Mix, 14 oz",
@@ -1462,6 +1812,94 @@
    ],
    "hazard": "insanitary",
    "food": null
+  },
+  {
+   "id": "fdarss-snack-right-super-foods-inc-dba-brads-raw-chips-recalls-brads-crunchy-kale-veggi",
+   "source": "FDA",
+   "title": "Snack Right Super Foods, Inc. dba Brad's Raw Chips Recalls Brad's Crunchy Kale & Veggie Chips Due to Potential Thallium Contamination",
+   "product": "Snack Right Super Foods, Inc. dba Brad's Raw Chips Recalls Brad's Crunchy Kale & Veggie Chips Due to Potential Thallium Contamination Coral Gables, FL - Snack Right Super Foods, Inc., doing business as Brad's Raw Chips, is recalling certain Brad's Plant Based Crunchy Kale (2 oz) and Brad's Veggie Chips Kale (3 oz) products because they may contain thallium.",
+   "reason": "Snack Right Super Foods, Inc. dba Brad's Raw Chips Recalls Brad's Crunchy Kale & Veggie Chips Due to Potential Thallium Contamination Coral Gables, FL - Snack Right Super Foods, Inc., doing business as Brad's Raw Chips, is recalling certain Brad's Plant Based Crunchy Kale (2 oz) and Brad's Veggie Chips Kale (3 oz) products because they may contain thallium.",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "FL"
+   ],
+   "date": "2026-11-02",
+   "reported": "2026-11-02",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/snack-right-super-foods-inc-dba-brads-raw-chips-recalls-brads-crunchy-kale-veggie-chips-due",
+   "hazards": [
+    "heavy_metal"
+   ],
+   "hazard": "heavy_metal",
+   "food": "leafy_greens"
+  },
+  {
+   "id": "fdarss-once-upon-farm-recalls-all-lots-and-varieties-tractor-wheels-organic-toddler-sof",
+   "source": "FDA",
+   "title": "Once Upon A Farm Recalls All Lots and Varieties of Tractor Wheels Organic Toddler Soft-Baked Bars Due to Potential Choking Hazard",
+   "product": "Once Upon A Farm Recalls All Lots and Varieties of Tractor Wheels Organic Toddler Soft-Baked Bars Due to Potential Choking Hazard Once Upon a Farm (Berkeley, CA) is recalling all lots and varieties of fruit-flavored Tractor Wheel Organic Toddler Soft-Baked bars due to reports that the composition of the Tractor Wheel toddler snack can rapidly hydrate into a dense, dry, and sticky mass upon contact with saliva and during chewin",
+   "reason": "Once Upon A Farm Recalls All Lots and Varieties of Tractor Wheels Organic Toddler Soft-Baked Bars Due to Potential Choking Hazard Once Upon a Farm (Berkeley, CA) is recalling all lots and varieties of fruit-flavored Tractor Wheel Organic Toddler Soft-Baked bars due to reports that the composition of the Tractor Wheel toddler snack can rapidly hydrate into a dense, dry, and sticky mass upon contact with saliva and during chewin",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "CA"
+   ],
+   "date": "2026-10-30",
+   "reported": "2026-10-30",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/once-upon-farm-recalls-all-lots-and-varieties-tractor-wheels-organic-toddler-soft-baked-bars-due",
+   "hazards": [
+    "foreign_material"
+   ],
+   "hazard": "foreign_material",
+   "food": "grains"
+  },
+  {
+   "id": "fdarss-vitality-works-inc-recalls-365-whole-foods-market-ashwagandha-capsules-sold-nati",
+   "source": "FDA",
+   "title": "Vitality Works Inc. Recalls 365 Whole Foods Market Ashwagandha Capsules Sold Nationwide Due to Potential Salmonella Contamination",
+   "product": "Vitality Works Inc. Recalls 365 Whole Foods Market Ashwagandha Capsules Sold Nationwide Due to Potential Salmonella Contamination Vitality Works Inc. of Albuquerque, New Mexico, is recalling one lot (lot number 2025-26227) of 365 Whole Foods Market Standardized + Full Spectrum Blend Ashwagandha Capsules 120 count because it has the potential to be contaminated with Salmonella, an organism that can cause serious and sometimes f",
+   "reason": "Vitality Works Inc. Recalls 365 Whole Foods Market Ashwagandha Capsules Sold Nationwide Due to Potential Salmonella Contamination Vitality Works Inc. of Albuquerque, New Mexico, is recalling one lot (lot number 2025-26227) of 365 Whole Foods Market Standardized + Full Spectrum Blend Ashwagandha Capsules 120 count because it has the potential to be contaminated with Salmonella, an organism that can cause serious and sometimes f",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-10-30",
+   "reported": "2026-10-30",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/vitality-works-inc-recalls-365-whole-foods-market-ashwagandha-capsules-sold-nationwide-due-potential",
+   "hazards": [
+    "salmonella"
+   ],
+   "hazard": "salmonella",
+   "food": "seafood"
+  },
+  {
+   "id": "fdarss-slr-food-distribution-inc-recalls-wise-wife-brand-ground-cinnamon-due-elevated-l",
+   "source": "FDA",
+   "title": "SLR Food Distribution Inc. Recalls Wise Wife Brand Ground Cinnamon Due to Elevated Lead Levels",
+   "product": "SLR Food Distribution Inc. Recalls Wise Wife Brand Ground Cinnamon Due to Elevated Lead Levels SLR Food Distribution Inc. of Hicksville, New York, is voluntarily recalling Wise Wife Brand Ground Cinnamon because it has the potential to be contaminated with elevated levels of lead.",
+   "reason": "SLR Food Distribution Inc. Recalls Wise Wife Brand Ground Cinnamon Due to Elevated Lead Levels SLR Food Distribution Inc. of Hicksville, New York, is voluntarily recalling Wise Wife Brand Ground Cinnamon because it has the potential to be contaminated with elevated levels of lead.",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "NY"
+   ],
+   "date": "2026-10-29",
+   "reported": "2026-10-29",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/slr-food-distribution-inc-recalls-wise-wife-brand-ground-cinnamon-due-elevated-lead-levels",
+   "hazards": [
+    "heavy_metal"
+   ],
+   "hazard": "heavy_metal",
+   "food": "spices"
   },
   {
    "id": "fda-H-0130-2027",
