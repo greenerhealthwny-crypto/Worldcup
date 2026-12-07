@@ -150,18 +150,32 @@ def build(key, n_months):
                 continue
             c = by.setdefault(r["CTY_CODE"], {"code": r["CTY_CODE"], "country": nice(r["CTY_NAME"]), "value": 0.0, "kg": 0.0})
             c["value"] += num(r["GEN_VAL_MO"])
+            # HS6 rows carry no quantity unit; kg comes from the 10-digit rows below
+        # Census publishes quantities only for 10-digit codes. Pull them with a wildcard and use
+        # rows measured in kg (value and kg from the same rows, so US$/kg is like for like).
+        try:
+            q = fetch_range("imports/hs", {"get": "CTY_CODE,I_COMMODITY,GEN_VAL_MO,GEN_QY1_MO,UNIT_QY1", "COMM_LVL": "HS10", "I_COMMODITY": hs + "*"}, key, months)
+        except CensusError as e:
+            if "rejected" in str(e):
+                raise
+            q, _ = [], notes.append(f"{hs} {name}: 10-digit quantities unavailable ({e})")
+        for r in q:
+            if r.get("time") not in last12 or r.get("CTY_CODE") not in by:
+                continue
             unit = (r.get("UNIT_QY1") or "").strip().upper()
             units_seen.add(unit or "(blank)")
-            if unit in ("KG", "KGM", "KILOGRAMS"):
-                c["kg"] += num(r["GEN_QY1_MO"])
-            elif unit in ("T", "MT", "TNE"):  # metric tons
-                c["kg"] += num(r["GEN_QY1_MO"]) * 1000
+            factor = 1 if unit in ("KG", "KGM") else 1000 if unit in ("T", "MT", "TNE") else None
+            if factor:
+                c = by[r["CTY_CODE"]]
+                c["kg"] += num(r["GEN_QY1_MO"]) * factor
+                c["kg_value"] = c.get("kg_value", 0.0) + num(r["GEN_VAL_MO"])
         countries = sorted(by.values(), key=lambda c: -c["value"])
         total_v = sum(c["value"] for c in countries)
         total_kg = sum(c["kg"] for c in countries)
+        total_kgv = sum(c.get("kg_value", 0.0) for c in countries)
         for c in countries:
             c["share"] = round(c["value"] / total_v * 100, 1) if total_v else 0
-            c["usd_per_kg"] = round(c["value"] / c["kg"], 2) if c["kg"] else None
+            c["usd_per_kg"] = round(c.pop("kg_value", 0.0) / c["kg"], 2) if c["kg"] else None
             c["value"] = round(c["value"])
             c["kg"] = round(c["kg"])
         jm = next((c for c in countries if c["code"] == JAMAICA), None)
@@ -180,7 +194,7 @@ def build(key, n_months):
         products.append({
             "hs": hs, "name": name, "quantity_units": sorted(units_seen), "census_desc": (rows[0].get("I_COMMODITY_SDESC") or "").strip(), "farmgate_crop": crop,
             "latest_month": latest, "months": last12,
-            "us_imports_12m": {"value": round(total_v), "kg": round(total_kg), "usd_per_kg": round(total_v / total_kg, 2) if total_kg else None},
+            "us_imports_12m": {"value": round(total_v), "kg": round(total_kg), "usd_per_kg": round(total_kgv / total_kg, 2) if total_kg else None},
             "jamaica_12m": jm,
             "top_suppliers": countries[:8], "supplier_count": len(countries),
             "monthly": [{"month": k, "value": round(v["value"]), "jamaica": round(v["jm"])} for k, v in sorted(monthly.items())][-13:],
