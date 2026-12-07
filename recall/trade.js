@@ -80,8 +80,8 @@
       }).join('') + '</div>';
     }
     h += '<div class="card"><h3 class="sec" style="margin-top:0">Where US and Florida produce is exported, last 12 months</h3><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(280px,1fr))">' +
-      mk('florida_vegetables', 'Florida vegetable exports') + mk('florida_fruit', 'Florida fruit exports') + mk('us_vegetables', 'US vegetable exports') + mk('us_fruit', 'US fruit exports') +
-      '</div><p class="legend">★ = Caribbean market. Source: Census export statistics, the data behind the Global Market Finder.</p></div>';
+      mk('florida_vegetables', 'Florida vegetable exports') + mk('florida_fruit_and_nuts', 'Florida fruit and nut exports') + mk('florida_fruit', 'Florida fruit exports') + mk('us_vegetables', 'US vegetable exports') + mk('us_fruit_and_nuts', 'US fruit and nut exports') + mk('us_fruit', 'US fruit exports') +
+      '</div><p class="legend">★ = Caribbean market. Fruit includes nuts (almonds, pistachios), as Census groups them in one chapter. Source: Census export statistics, the data behind the Global Market Finder.</p></div>';
     $('#app').innerHTML = h;
   }
 })();

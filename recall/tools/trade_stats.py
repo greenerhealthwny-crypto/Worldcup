@@ -101,6 +101,13 @@ def months_back(n):
     return sorted(out)
 
 
+def nice(name):
+    """Census country names are upper case: 'TRINIDAD AND TOBAGO' -> 'Trinidad and Tobago'."""
+    small = {"And", "Of", "The"}
+    words = (name or "").strip().title().split()
+    return " ".join(w.lower() if i and w in small else w for i, w in enumerate(words))
+
+
 def num(v):
     try:
         return float(v)
@@ -137,14 +144,18 @@ def build(key, n_months):
             continue
         latest = max(r["time"] for r in rows)
         last12 = sorted({r["time"] for r in rows})[-12:]
-        by = {}
+        by, units_seen = {}, set()
         for r in rows:
             if r["time"] not in last12:
                 continue
-            c = by.setdefault(r["CTY_CODE"], {"code": r["CTY_CODE"], "country": r["CTY_NAME"].title(), "value": 0.0, "kg": 0.0})
+            c = by.setdefault(r["CTY_CODE"], {"code": r["CTY_CODE"], "country": nice(r["CTY_NAME"]), "value": 0.0, "kg": 0.0})
             c["value"] += num(r["GEN_VAL_MO"])
-            if (r.get("UNIT_QY1") or "").upper() == "KG":
+            unit = (r.get("UNIT_QY1") or "").strip().upper()
+            units_seen.add(unit or "(blank)")
+            if unit in ("KG", "KGM", "KILOGRAMS"):
                 c["kg"] += num(r["GEN_QY1_MO"])
+            elif unit in ("T", "MT", "TNE"):  # metric tons
+                c["kg"] += num(r["GEN_QY1_MO"]) * 1000
         countries = sorted(by.values(), key=lambda c: -c["value"])
         total_v = sum(c["value"] for c in countries)
         total_kg = sum(c["kg"] for c in countries)
@@ -165,9 +176,9 @@ def build(key, n_months):
         fl_jm = sum(num(r["GEN_VAL_MO"]) for r in fl12 if r["CTY_CODE"] == JAMAICA)
         fl_by = {}
         for r in fl12:
-            fl_by[r["CTY_NAME"].title()] = fl_by.get(r["CTY_NAME"].title(), 0) + num(r["GEN_VAL_MO"])
+            fl_by[nice(r["CTY_NAME"])] = fl_by.get(nice(r["CTY_NAME"]), 0) + num(r["GEN_VAL_MO"])
         products.append({
-            "hs": hs, "name": name, "census_desc": (rows[0].get("I_COMMODITY_SDESC") or "").strip(), "farmgate_crop": crop,
+            "hs": hs, "name": name, "quantity_units": sorted(units_seen), "census_desc": (rows[0].get("I_COMMODITY_SDESC") or "").strip(), "farmgate_crop": crop,
             "latest_month": latest, "months": last12,
             "us_imports_12m": {"value": round(total_v), "kg": round(total_kg), "usd_per_kg": round(total_v / total_kg, 2) if total_kg else None},
             "jamaica_12m": jm,
@@ -180,13 +191,13 @@ def build(key, n_months):
 
     markets = {}
     for label, path, extra in (("us", "exports/hs", {}), ("florida", "exports/statehs", {"STATE": "FL"})):
-        for hs2, what in (("07", "vegetables"), ("08", "fruit")):
+        for hs2, what in (("07", "vegetables"), ("08", "fruit_and_nuts")):  # HS chapter 08 is edible fruit AND nuts
             rows = fetch_range(path, dict({"get": "CTY_CODE,CTY_NAME,ALL_VAL_MO", "COMM_LVL": "HS2", "E_COMMODITY": hs2}, **extra), key, months)
             rows = [r for r in rows if r.get("CTY_CODE", "").isdigit() and not r["CTY_CODE"].startswith(("0", "1"))]
             last12 = sorted({r["time"] for r in rows})[-12:]
             agg = {}
             for r in rows:
-                c = agg.setdefault(r["CTY_NAME"].title(), {"value": 0.0, "code": r["CTY_CODE"]})
+                c = agg.setdefault(nice(r["CTY_NAME"]), {"value": 0.0, "code": r["CTY_CODE"]})
                 if r["time"] in last12:
                     c["value"] += num(r["ALL_VAL_MO"])
             top = sorted(agg.items(), key=lambda kv: -kv[1]["value"])[:12]

@@ -322,11 +322,13 @@ def run(name, fn, status, *args):
         return None
 
 
-def merge(new_items, old_items, failed_sources, cutoff):
-    """New items win. Old items are kept only if their source failed this run."""
+def merge(new_items, old_items, failed_prefixes, cutoff):
+    """New items win. Old items are kept only if the feed they came from failed this run.
+    Feeds are told apart by id prefix (fda-, fdarss-, fsis-), so one FDA feed failing
+    keeps its own items even when the other FDA feed works."""
     by_id = {}
     for it in old_items:
-        if it.get("source") in failed_sources:
+        if str(it.get("id", "")).startswith(tuple(failed_prefixes)):
             by_id[it["id"]] = it
     for it in new_items:
         by_id[it["id"]] = it
@@ -357,14 +359,14 @@ def main():
         return
 
     status = []
-    groups = {
-        "FDA": [run("FDA enforcement reports (openFDA)", from_openfda, status, a.days),
-                run("FDA recall announcements (RSS)", from_fda_rss, status)],
-        "USDA": [run("USDA FSIS recalls", from_fsis, status, a.days)],
+    feeds = {  # id prefix -> items (None if the feed failed)
+        "fda-": run("FDA enforcement reports (openFDA)", from_openfda, status, a.days),
+        "fdarss-": run("FDA recall announcements (RSS)", from_fda_rss, status),
+        "fsis-": run("USDA FSIS recalls", from_fsis, status, a.days),
     }
-    failed = {src for src, results in groups.items() if all(x is None for x in results)}
-    new = [clf.tag(r) for results in groups.values() for x in results if x for r in x]
-    recalls = merge(new, old_r.get("recalls", []), failed, cutoff)
+    failed_prefixes = {k for k, v in feeds.items() if v is None}
+    new = [clf.tag(r) for v in feeds.values() if v for r in v]
+    recalls = merge(new, old_r.get("recalls", []), failed_prefixes, cutoff)
 
     cdc = run("CDC outbreak notices", from_cdc, status)
     outbreaks = cdc if cdc is not None else old_r.get("outbreaks", [])
@@ -382,7 +384,7 @@ def main():
     print(f"recalls: {len(recalls)}  outbreaks: {len(outbreaks)}  news: {len(articles)}")
     for s in status + nstatus:
         print(("  ok  " if s["ok"] else "  FAIL") + f" {s['name']}: {s['count']}" + (f"  ({s.get('error')})" if not s["ok"] else ""))
-    if {"FDA", "USDA"} <= failed:
+    if failed_prefixes == set(feeds):
         sys.exit(1)
 
 
