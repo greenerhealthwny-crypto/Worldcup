@@ -1,6 +1,6 @@
 {
  "_about": "US trade in Caribbean produce from the US Census Bureau International Trade API. Values in US$ (general imports, total exports). Built by recall/tools/trade_stats.py.",
- "built": "2026-12-07T00:24:39+00:00",
+ "built": "2026-12-07T00:26:30+00:00",
  "source": {
   "api": "https://api.census.gov/data/timeseries/intltrade/",
   "tradestats_express": "https://www.trade.gov/tradestats-express-national-and-state-trade-data",
@@ -27,6 +27,9 @@
   {
    "hs": "071430",
    "name": "Yams",
+   "quantity_units": [
+    "-"
+   ],
    "census_desc": "YAMS, FRESH, CHILLED, FROZEN OR DRIED",
    "farmgate_crop": "Yam [Yellow]",
    "latest_month": "2026-09",
@@ -221,6 +224,9 @@
   {
    "hs": "071420",
    "name": "Sweet potatoes",
+   "quantity_units": [
+    "-"
+   ],
    "census_desc": "SWEET POTATOES, FRESH OR DRIED, WHETHER/NT PELLETS",
    "farmgate_crop": "Sweet Potato",
    "latest_month": "2026-09",
@@ -408,6 +414,9 @@
   {
    "hs": "071440",
    "name": "Taro (dasheen)",
+   "quantity_units": [
+    "-"
+   ],
    "census_desc": "TARO, FRESH, CHILLED, FROZEN OR DRIED",
    "farmgate_crop": "Dasheen",
    "latest_month": "2026-09",
@@ -602,6 +611,9 @@
   {
    "hs": "071450",
    "name": "Yautia (coco)",
+   "quantity_units": [
+    "-"
+   ],
    "census_desc": "YAUTIA, FRESH, CHILLED, FROZEN OR DRIED",
    "farmgate_crop": "Coco",
    "latest_month": "2026-09",
@@ -796,6 +808,9 @@
   {
    "hs": "080310",
    "name": "Plantains",
+   "quantity_units": [
+    "-"
+   ],
    "census_desc": "PLANTAINS, FRESH OR DRIED",
    "farmgate_crop": "Plantain [Green]",
    "latest_month": "2026-09",
@@ -990,6 +1005,9 @@
   {
    "hs": "080390",
    "name": "Bananas",
+   "quantity_units": [
+    "-"
+   ],
    "census_desc": "BANANAS, FRESH OR DRIED, NESOI",
    "farmgate_crop": "Green Banana",
    "latest_month": "2026-09",
@@ -1184,6 +1202,9 @@
   {
    "hs": "091011",
    "name": "Ginger",
+   "quantity_units": [
+    "-"
+   ],
    "census_desc": "GINGER, NEITHER CRUSHED NOR GROUND",
    "farmgate_crop": "Ginger",
    "latest_month": "2026-09",
@@ -1378,6 +1399,9 @@
   {
    "hs": "091030",
    "name": "Turmeric",
+   "quantity_units": [
+    "-"
+   ],
    "census_desc": "TUMERIC (CURCUMA)",
    "farmgate_crop": "Turmeric",
    "latest_month": "2026-09",
@@ -1572,6 +1596,9 @@
   {
    "hs": "070960",
    "name": "Peppers (capsicum)",
+   "quantity_units": [
+    "-"
+   ],
    "census_desc": "FRUITS OF GENUS CAPSICUM OR PIMENTA, FRESH/CHILLED",
    "farmgate_crop": "Sweet Pepper [Green]",
    "latest_month": "2026-09",
@@ -1766,6 +1793,9 @@
   {
    "hs": "080430",
    "name": "Pineapples",
+   "quantity_units": [
+    "-"
+   ],
    "census_desc": "PINEAPPLES, FRESH OR DRIED",
    "farmgate_crop": "Pineapple [Md 2]",
    "latest_month": "2026-09",
@@ -1960,6 +1990,9 @@
   {
    "hs": "080720",
    "name": "Papayas",
+   "quantity_units": [
+    "-"
+   ],
    "census_desc": "PAPAYAS (PAPAWS), FRESH",
    "farmgate_crop": "Papaya",
    "latest_month": "2026-09",
@@ -2131,6 +2164,9 @@
   {
    "hs": "080711",
    "name": "Watermelons",
+   "quantity_units": [
+    "-"
+   ],
    "census_desc": "WATERMELONS, FRESH",
    "farmgate_crop": "Watermelon",
    "latest_month": "2026-09",
@@ -2310,6 +2346,9 @@
   {
    "hs": "070200",
    "name": "Tomatoes",
+   "quantity_units": [
+    "-"
+   ],
    "census_desc": "TOMATOES, FRESH OR CHILLED",
    "farmgate_crop": "Tomato [Salad]",
    "latest_month": "2026-09",
@@ -2493,6 +2532,9 @@
   {
    "hs": "070700",
    "name": "Cucumbers",
+   "quantity_units": [
+    "-"
+   ],
    "census_desc": "CUCUMBERS AND GHERKINS, FRESH OR CHILLED",
    "farmgate_crop": "Cucumber",
    "latest_month": "2026-09",
@@ -2680,6 +2722,9 @@
   {
    "hs": "070993",
    "name": "Pumpkins and squash",
+   "quantity_units": [
+    "-"
+   ],
    "census_desc": "PUMPKINS, SQUASH AND GOURDS, FRESH OR CHILLED",
    "farmgate_crop": "Pumpkin",
    "latest_month": "2026-09",
@@ -2769,7 +2814,7 @@
     },
     {
      "code": "2740",
-     "country": "Trinidad And Tobago",
+     "country": "Trinidad and Tobago",
      "value": 94680,
      "kg": 0,
      "share": 0.0,
@@ -2874,6 +2919,9 @@
   {
    "hs": "070610",
    "name": "Carrots and turnips",
+   "quantity_units": [
+    "-"
+   ],
    "census_desc": "CARROTS AND TURNIPS, FRESH OR CHILLED",
    "farmgate_crop": "Carrot",
    "latest_month": "2026-09",
@@ -3134,7 +3182,7 @@
     "is_caribbean": false
    }
   ],
-  "us_fruit": [
+  "us_fruit_and_nuts": [
    {
     "country": "India",
     "code": "5330",
@@ -3222,7 +3270,7 @@
     "is_caribbean": true
    },
    {
-    "country": "Trinidad And Tobago",
+    "country": "Trinidad and Tobago",
     "code": "2740",
     "value": 11350900,
     "is_caribbean": true
@@ -3240,7 +3288,7 @@
     "is_caribbean": true
    },
    {
-    "country": "Turks And Caicos Islands",
+    "country": "Turks and Caicos Islands",
     "code": "2430",
     "value": 7974908,
     "is_caribbean": true
@@ -3264,7 +3312,7 @@
     "is_caribbean": true
    },
    {
-    "country": "Antigua And Barbuda",
+    "country": "Antigua and Barbuda",
     "code": "2484",
     "value": 4754482,
     "is_caribbean": true
@@ -3282,7 +3330,7 @@
     "is_caribbean": true
    }
   ],
-  "florida_fruit": [
+  "florida_fruit_and_nuts": [
    {
     "country": "Bahamas",
     "code": "2360",
@@ -3296,7 +3344,7 @@
     "is_caribbean": true
    },
    {
-    "country": "Trinidad And Tobago",
+    "country": "Trinidad and Tobago",
     "code": "2740",
     "value": 16360026,
     "is_caribbean": true
@@ -3326,7 +3374,7 @@
     "is_caribbean": true
    },
    {
-    "country": "Turks And Caicos Islands",
+    "country": "Turks and Caicos Islands",
     "code": "2430",
     "value": 10310917,
     "is_caribbean": true
