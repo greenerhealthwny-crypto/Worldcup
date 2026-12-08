@@ -1,13 +1,83 @@
 {
- "updated": "2026-12-07T08:30:41+00:00",
+ "updated": "2026-12-08T02:16:12+00:00",
  "sources": [
   {
    "name": "FreshPlaza",
    "ok": true,
-   "count": 8
+   "count": 7
   }
  ],
  "articles": [
+  {
+   "title": "Peruvian fresh blueberry exports fell by 12% in 2026 due to El Niño",
+   "link": "https://www.freshplaza.com/north-america/article/9899960/peruvian-fresh-blueberry-exports-fell-by-12-in-2026-due-to-el-nino/",
+   "date": "2026-12-07",
+   "summary": "Peruvian fresh blueberry exports totaled 285.06 million kilograms from January 1 to November 28, 2026, a 12.07% decrease from the 324.20 million kilograms shipped during the same period in 2025, according to Fernando Cillóniz Benavides, chairman of the consultancy firm Inform@cción. At the start of 2026,…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "No shortage of Indian grapes expected for export this season",
+   "link": "https://www.freshplaza.com/north-america/article/9900211/no-shortage-of-indian-grapes-expected-for-export-this-season/",
+   "date": "2026-12-07",
+   "summary": "India's grape production is expected to return to normal levels this season, following a shortfall of around 30–35 per cent last year due to unseasonal rain. Export availability is also expected to be sufficient, but exporters face a less certain picture in overseas markets. Competition from other…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Polish fruit growers to receive €25 million in EU frost damage aid",
+   "link": "https://www.freshplaza.com/article/9900009/polish-fruit-growers-to-receive-eur25-million-in-eu-frost-damage-aid/",
+   "date": "2026-12-07",
+   "summary": "Polish fruit growers affected by spring frosts are set to receive EUR 25 million (PLN 111 million) from the EU agricultural reserve. Poland will receive more than 58 per cent of the EUR 43 million allocated to Poland, Czechia, and Hungary. EU regulations are expected to allow national governments to…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Hail damages an estimated 5,740 hectares of crops and facilities in South Korea",
+   "link": "https://www.freshplaza.com/article/9900014/hail-damages-an-estimated-5-740-hectares-of-crops-and-facilities-in-south-korea/",
+   "date": "2026-12-07",
+   "summary": "Hail that struck Seogwipo, Jeju, on December 6 is estimated to have damaged 5,740 hectares of crops and agricultural facilities, including 3,000 hectares of winter radishes, 1,650 hectares of open-field citrus, and 800 hectares of greenhouses used for protected citrus cultivation. The affected winter…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Uganda to tighten pesticide residue controls on fresh produce",
+   "link": "https://www.freshplaza.com/article/9900037/uganda-to-tighten-pesticide-residue-controls-on-fresh-produce/",
+   "date": "2026-12-07",
+   "summary": "Uganda's Ministry of Agriculture, Animal Industry and Fisheries (MAAIF) plans to intensify enforcement against agricultural produce containing pesticide residues exceeding food safety standards. In partnership with the Centre for Agriculture and Bioscience International (CABI), the ministry conducted…",
+   "topics": [
+    "food_safety"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Potato prices in Egypt reach US$0.93/kg amid supply shortages",
+   "link": "https://www.freshplaza.com/article/9900039/potato-prices-in-egypt-reach-us-0-93-kg-amid-supply-shortages/",
+   "date": "2026-12-07",
+   "summary": "Retail potato prices in Egypt have reached around 50 Egyptian pounds (US$0.93) per kilogram in some markets due to increased demand and seasonal supply constraints. Hussein Abu Saddam, head of the Farmers Syndicate, attributed the increase to demand during the Coptic fast and rainfall in the Nile Delta,…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Tenerife banana growers face water shortages and potential EU aid cuts",
+   "link": "https://www.freshplaza.com/article/9900053/tenerife-banana-growers-face-water-shortages-and-potential-eu-aid-cuts/",
+   "date": "2026-12-07",
+   "summary": "Agriculture employs approximately 25 per cent of residents in Isla Baja, Tenerife, Canary Islands, comprising the municipalities of Los Silos, Buenavista del Norte, and Garachico. In Los Silos, 96-97 per cent of agricultural jobs are linked to banana cultivation. The region has 831.6 hectares under…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
   {
    "title": "California storms could pressure Mexican organic wet veg supply",
    "link": "https://www.freshplaza.com/article/9898974/california-storms-could-pressure-mexican-organic-wet-veg-supply/",
