@@ -1,6 +1,6 @@
 {
  "_about": "US trade in Caribbean produce from the US Census Bureau International Trade API. Values in US$ (general imports, total exports). Built by recall/tools/trade_stats.py.",
- "built": "2026-12-08T02:17:21+00:00",
+ "built": "2026-12-08T23:38:59+00:00",
  "source": {
   "api": "https://api.census.gov/data/timeseries/intltrade/",
   "tradestats_express": "https://www.trade.gov/tradestats-express-national-and-state-trade-data",
@@ -32,9 +32,8 @@
    ],
    "census_desc": "YAMS, FRESH, CHILLED, FROZEN OR DRIED",
    "farmgate_crop": "Yam [Yellow]",
-   "latest_month": "2026-09",
+   "latest_month": "2026-10",
    "months": [
-    "2025-10",
     "2025-11",
     "2025-12",
     "2026-01",
@@ -45,94 +44,90 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
    ],
    "us_imports_12m": {
-    "value": 56939688,
-    "kg": 53652158,
-    "usd_per_kg": 1.06
+    "value": 53902750,
+    "kg": 52103659,
+    "usd_per_kg": 1.03
    },
    "jamaica_12m": {
     "code": "2410",
     "country": "Jamaica",
-    "value": 18128243,
-    "kg": 7911249,
-    "share": 31.8,
-    "usd_per_kg": 2.29
+    "value": 15968212,
+    "kg": 7537749,
+    "share": 29.6,
+    "usd_per_kg": 2.12
    },
    "top_suppliers": [
     {
      "code": "2410",
      "country": "Jamaica",
-     "value": 18128243,
-     "kg": 7911249,
-     "share": 31.8,
-     "usd_per_kg": 2.29
+     "value": 15968212,
+     "kg": 7537749,
+     "share": 29.6,
+     "usd_per_kg": 2.12
     },
     {
      "code": "2230",
      "country": "Costa Rica",
-     "value": 10428398,
-     "kg": 7746766,
-     "share": 18.3,
-     "usd_per_kg": 1.35
+     "value": 10420207,
+     "kg": 7620179,
+     "share": 19.3,
+     "usd_per_kg": 1.37
     },
     {
      "code": "7490",
      "country": "Ghana",
-     "value": 9460665,
-     "kg": 14409836,
-     "share": 16.6,
-     "usd_per_kg": 0.66
+     "value": 8870436,
+     "kg": 13691219,
+     "share": 16.5,
+     "usd_per_kg": 0.65
     },
     {
      "code": "3010",
      "country": "Colombia",
-     "value": 8056390,
-     "kg": 8800730,
-     "share": 14.1,
-     "usd_per_kg": 0.92
+     "value": 7650506,
+     "kg": 8422326,
+     "share": 14.2,
+     "usd_per_kg": 0.91
     },
     {
      "code": "3510",
      "country": "Brazil",
-     "value": 4272772,
-     "kg": 7450030,
-     "share": 7.5,
+     "value": 4266726,
+     "kg": 7453311,
+     "share": 7.9,
      "usd_per_kg": 0.57
     },
     {
      "code": "5880",
      "country": "Japan",
-     "value": 3549508,
-     "kg": 1784945,
-     "share": 6.2,
+     "value": 3621188,
+     "kg": 1821295,
+     "share": 6.7,
      "usd_per_kg": 1.99
     },
     {
      "code": "5700",
      "country": "China",
-     "value": 1728501,
-     "kg": 4800508,
-     "share": 3.0,
+     "value": 1737110,
+     "kg": 4775950,
+     "share": 3.2,
      "usd_per_kg": 0.36
     },
     {
      "code": "5650",
      "country": "Philippines",
-     "value": 460074,
-     "kg": 167163,
-     "share": 0.8,
-     "usd_per_kg": 2.75
+     "value": 462866,
+     "kg": 166616,
+     "share": 0.9,
+     "usd_per_kg": 2.78
     }
    ],
-   "supplier_count": 24,
+   "supplier_count": 25,
    "monthly": [
-    {
-     "month": "2025-09",
-     "value": 5519069,
-     "jamaica": 2198072
-    },
     {
      "month": "2025-10",
      "value": 7058685,
@@ -192,23 +187,28 @@
      "month": "2026-09",
      "value": 5401822,
      "jamaica": 2040386
+    },
+    {
+     "month": "2026-10",
+     "value": 4021747,
+     "jamaica": 612486
     }
    ],
    "florida_imports_12m": {
-    "value": 20506486,
-    "from_jamaica": 13525978,
+    "value": 18559466,
+    "from_jamaica": 11777043,
     "top": [
      {
       "country": "Jamaica",
-      "value": 13525978
+      "value": 11777043
      },
      {
       "country": "Costa Rica",
-      "value": 3375553
+      "value": 3259494
      },
      {
       "country": "Colombia",
-      "value": 3134351
+      "value": 3011248
      },
      {
       "country": "Nicaragua",
@@ -216,7 +216,7 @@
      },
      {
       "country": "Ghana",
-      "value": 145596
+      "value": 185196
      }
     ]
    }
@@ -229,9 +229,8 @@
    ],
    "census_desc": "SWEET POTATOES, FRESH OR DRIED, WHETHER/NT PELLETS",
    "farmgate_crop": "Sweet Potato",
-   "latest_month": "2026-09",
+   "latest_month": "2026-10",
    "months": [
-    "2025-10",
     "2025-11",
     "2025-12",
     "2026-01",
@@ -242,87 +241,83 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
    ],
    "us_imports_12m": {
-    "value": 42478176,
-    "kg": 82513997,
-    "usd_per_kg": 0.51
+    "value": 44474387,
+    "kg": 85692883,
+    "usd_per_kg": 0.52
    },
    "jamaica_12m": null,
    "top_suppliers": [
     {
      "code": "5700",
      "country": "China",
-     "value": 27300041,
-     "kg": 69543721,
-     "share": 64.3,
-     "usd_per_kg": 0.39
+     "value": 28539702,
+     "kg": 72032581,
+     "share": 64.2,
+     "usd_per_kg": 0.4
     },
     {
      "code": "2470",
      "country": "Dominican Republic",
-     "value": 6997288,
-     "kg": 7370905,
-     "share": 16.5,
-     "usd_per_kg": 0.95
+     "value": 7205900,
+     "kg": 7174001,
+     "share": 16.2,
+     "usd_per_kg": 1.0
     },
     {
      "code": "3330",
      "country": "Peru",
-     "value": 3434027,
-     "kg": 1344816,
-     "share": 8.1,
-     "usd_per_kg": 2.55
-    },
-    {
-     "code": "4700",
-     "country": "Spain",
-     "value": 1043979,
-     "kg": 538027,
-     "share": 2.5,
-     "usd_per_kg": 1.94
+     "value": 3561915,
+     "kg": 1418644,
+     "share": 8.0,
+     "usd_per_kg": 2.51
     },
     {
      "code": "7290",
      "country": "Egypt",
-     "value": 1022585,
-     "kg": 1327692,
-     "share": 2.4,
+     "value": 1258114,
+     "kg": 1624823,
+     "share": 2.8,
      "usd_per_kg": 0.77
+    },
+    {
+     "code": "4700",
+     "country": "Spain",
+     "value": 1048774,
+     "kg": 540404,
+     "share": 2.4,
+     "usd_per_kg": 1.94
     },
     {
      "code": "2150",
      "country": "Honduras",
-     "value": 817960,
-     "kg": 713828,
+     "value": 859847,
+     "kg": 1050203,
      "share": 1.9,
-     "usd_per_kg": 1.15
+     "usd_per_kg": 0.82
     },
     {
      "code": "3570",
      "country": "Argentina",
-     "value": 662166,
-     "kg": 462380,
-     "share": 1.6,
+     "value": 611256,
+     "kg": 427004,
+     "share": 1.4,
      "usd_per_kg": 1.43
     },
     {
      "code": "5520",
      "country": "Vietnam",
-     "value": 373040,
-     "kg": 646025,
+     "value": 395976,
+     "kg": 728091,
      "share": 0.9,
-     "usd_per_kg": 0.58
+     "usd_per_kg": 0.54
     }
    ],
-   "supplier_count": 27,
+   "supplier_count": 28,
    "monthly": [
-    {
-     "month": "2025-09",
-     "value": 2495907,
-     "jamaica": 0
-    },
     {
      "month": "2025-10",
      "value": 2511580,
@@ -382,19 +377,28 @@
      "month": "2026-09",
      "value": 2991352,
      "jamaica": 0
+    },
+    {
+     "month": "2026-10",
+     "value": 4507791,
+     "jamaica": 0
     }
    ],
    "florida_imports_12m": {
-    "value": 661481,
+    "value": 559391,
     "from_jamaica": 0,
     "top": [
      {
-      "country": "Honduras",
-      "value": 272553
+      "country": "Spain",
+      "value": 187826
      },
      {
-      "country": "Spain",
-      "value": 196034
+      "country": "Honduras",
+      "value": 121807
+     },
+     {
+      "country": "Belgium",
+      "value": 101845
      },
      {
       "country": "Egypt",
@@ -403,10 +407,6 @@
      {
       "country": "Argentina",
       "value": 52800
-     },
-     {
-      "country": "Belgium",
-      "value": 44981
      }
     ]
    }
@@ -419,9 +419,8 @@
    ],
    "census_desc": "TARO, FRESH, CHILLED, FROZEN OR DRIED",
    "farmgate_crop": "Dasheen",
-   "latest_month": "2026-09",
+   "latest_month": "2026-10",
    "months": [
-    "2025-10",
     "2025-11",
     "2025-12",
     "2026-01",
@@ -432,94 +431,90 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
    ],
    "us_imports_12m": {
-    "value": 70539572,
-    "kg": 68462225,
-    "usd_per_kg": 1.03
+    "value": 73184254,
+    "kg": 68266025,
+    "usd_per_kg": 1.07
    },
    "jamaica_12m": {
     "code": "2410",
     "country": "Jamaica",
-    "value": 196871,
-    "kg": 45246,
-    "share": 0.3,
-    "usd_per_kg": 4.35
+    "value": 182419,
+    "kg": 40945,
+    "share": 0.2,
+    "usd_per_kg": 4.46
    },
    "top_suppliers": [
     {
      "code": "3310",
      "country": "Ecuador",
-     "value": 37539423,
-     "kg": 34005389,
-     "share": 53.2,
-     "usd_per_kg": 1.1
+     "value": 39955998,
+     "kg": 33957224,
+     "share": 54.6,
+     "usd_per_kg": 1.18
     },
     {
      "code": "2010",
      "country": "Mexico",
-     "value": 14547056,
-     "kg": 19642537,
-     "share": 20.6,
+     "value": 14448703,
+     "kg": 19434333,
+     "share": 19.7,
      "usd_per_kg": 0.74
     },
     {
      "code": "2230",
      "country": "Costa Rica",
-     "value": 8120715,
-     "kg": 6016419,
-     "share": 11.5,
-     "usd_per_kg": 1.35
+     "value": 8298935,
+     "kg": 5812846,
+     "share": 11.3,
+     "usd_per_kg": 1.43
     },
     {
      "code": "2190",
      "country": "Nicaragua",
-     "value": 6206159,
-     "kg": 5636897,
-     "share": 8.8,
-     "usd_per_kg": 1.1
+     "value": 6274821,
+     "kg": 5786822,
+     "share": 8.6,
+     "usd_per_kg": 1.08
     },
     {
      "code": "6863",
      "country": "Fiji",
-     "value": 1195465,
-     "kg": 472726,
+     "value": 1233338,
+     "kg": 485552,
      "share": 1.7,
-     "usd_per_kg": 2.53
+     "usd_per_kg": 2.54
     },
     {
      "code": "2470",
      "country": "Dominican Republic",
-     "value": 979683,
-     "kg": 509115,
-     "share": 1.4,
-     "usd_per_kg": 1.92
+     "value": 978944,
+     "kg": 495420,
+     "share": 1.3,
+     "usd_per_kg": 1.98
     },
     {
      "code": "2150",
      "country": "Honduras",
-     "value": 425760,
-     "kg": 498688,
-     "share": 0.6,
-     "usd_per_kg": 0.85
+     "value": 482920,
+     "kg": 559471,
+     "share": 0.7,
+     "usd_per_kg": 0.86
     },
     {
      "code": "5700",
      "country": "China",
-     "value": 405141,
-     "kg": 1182881,
+     "value": 426570,
+     "kg": 1227923,
      "share": 0.6,
-     "usd_per_kg": 0.34
+     "usd_per_kg": 0.35
     }
    ],
    "supplier_count": 28,
    "monthly": [
-    {
-     "month": "2025-09",
-     "value": 4335312,
-     "jamaica": 12874
-    },
     {
      "month": "2025-10",
      "value": 5204777,
@@ -579,31 +574,36 @@
      "month": "2026-09",
      "value": 5167614,
      "jamaica": 10800
+    },
+    {
+     "month": "2026-10",
+     "value": 7849459,
+     "jamaica": 7770
     }
    ],
    "florida_imports_12m": {
-    "value": 33929090,
-    "from_jamaica": 191506,
+    "value": 35752604,
+    "from_jamaica": 177054,
     "top": [
      {
       "country": "Ecuador",
-      "value": 25865675
+      "value": 27307531
      },
      {
       "country": "Costa Rica",
-      "value": 4892219
+      "value": 5028542
      },
      {
       "country": "Mexico",
-      "value": 1724381
+      "value": 1918817
      },
      {
       "country": "Dominican Republic",
-      "value": 954826
+      "value": 962500
      },
      {
       "country": "Jamaica",
-      "value": 191506
+      "value": 177054
      }
     ]
    }
@@ -616,9 +616,8 @@
    ],
    "census_desc": "YAUTIA, FRESH, CHILLED, FROZEN OR DRIED",
    "farmgate_crop": "Coco",
-   "latest_month": "2026-09",
+   "latest_month": "2026-10",
    "months": [
-    "2025-10",
     "2025-11",
     "2025-12",
     "2026-01",
@@ -629,12 +628,13 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
    ],
    "us_imports_12m": {
-    "value": 24690476,
-    "kg": 21158491,
-    "usd_per_kg": 1.17
+    "value": 25399664,
+    "kg": 21515379,
+    "usd_per_kg": 1.18
    },
    "jamaica_12m": {
     "code": "2410",
@@ -649,42 +649,42 @@
     {
      "code": "2010",
      "country": "Mexico",
-     "value": 11566947,
-     "kg": 12780341,
-     "share": 46.8,
-     "usd_per_kg": 0.91
+     "value": 11684582,
+     "kg": 12677878,
+     "share": 46.0,
+     "usd_per_kg": 0.92
     },
     {
      "code": "2230",
      "country": "Costa Rica",
-     "value": 4878675,
-     "kg": 2986469,
-     "share": 19.8,
-     "usd_per_kg": 1.63
+     "value": 4835081,
+     "kg": 2937756,
+     "share": 19.0,
+     "usd_per_kg": 1.65
     },
     {
      "code": "2190",
      "country": "Nicaragua",
-     "value": 4398054,
-     "kg": 2808890,
-     "share": 17.8,
-     "usd_per_kg": 1.57
+     "value": 4356567,
+     "kg": 2795405,
+     "share": 17.2,
+     "usd_per_kg": 1.56
     },
     {
      "code": "2470",
      "country": "Dominican Republic",
-     "value": 3173714,
-     "kg": 2117897,
-     "share": 12.9,
-     "usd_per_kg": 1.5
+     "value": 3785737,
+     "kg": 2641888,
+     "share": 14.9,
+     "usd_per_kg": 1.43
     },
     {
      "code": "3310",
      "country": "Ecuador",
-     "value": 621222,
-     "kg": 404814,
-     "share": 2.5,
-     "usd_per_kg": 1.53
+     "value": 685833,
+     "kg": 402372,
+     "share": 2.7,
+     "usd_per_kg": 1.7
     },
     {
      "code": "2250",
@@ -713,11 +713,6 @@
    ],
    "supplier_count": 10,
    "monthly": [
-    {
-     "month": "2025-09",
-     "value": 1990905,
-     "jamaica": 0
-    },
     {
      "month": "2025-10",
      "value": 1564854,
@@ -777,19 +772,24 @@
      "month": "2026-09",
      "value": 2013332,
      "jamaica": 0
+    },
+    {
+     "month": "2026-10",
+     "value": 2274042,
+     "jamaica": 0
     }
    ],
    "florida_imports_12m": {
-    "value": 1027534,
+    "value": 1073149,
     "from_jamaica": 0,
     "top": [
      {
       "country": "Costa Rica",
-      "value": 821857
+      "value": 873772
      },
      {
       "country": "Ecuador",
-      "value": 131797
+      "value": 125497
      },
      {
       "country": "Mexico",
@@ -814,9 +814,8 @@
    ],
    "census_desc": "PLANTAINS, FRESH OR DRIED",
    "farmgate_crop": "Plantain [Green]",
-   "latest_month": "2026-09",
+   "latest_month": "2026-10",
    "months": [
-    "2025-10",
     "2025-11",
     "2025-12",
     "2026-01",
@@ -827,11 +826,12 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
    ],
    "us_imports_12m": {
-    "value": 433903198,
-    "kg": 538398383,
+    "value": 436457956,
+    "kg": 537579967,
     "usd_per_kg": 0.81
    },
    "jamaica_12m": {
@@ -847,75 +847,70 @@
     {
      "code": "2050",
      "country": "Guatemala",
-     "value": 239732742,
-     "kg": 267372945,
-     "share": 55.3,
+     "value": 236814412,
+     "kg": 262816090,
+     "share": 54.3,
      "usd_per_kg": 0.9
     },
     {
      "code": "3310",
      "country": "Ecuador",
-     "value": 84226395,
-     "kg": 157686747,
-     "share": 19.4,
-     "usd_per_kg": 0.53
+     "value": 87012771,
+     "kg": 160524012,
+     "share": 19.9,
+     "usd_per_kg": 0.54
     },
     {
      "code": "3010",
      "country": "Colombia",
-     "value": 60449939,
-     "kg": 58315462,
-     "share": 13.9,
-     "usd_per_kg": 1.04
+     "value": 62619927,
+     "kg": 59020134,
+     "share": 14.3,
+     "usd_per_kg": 1.06
     },
     {
      "code": "2010",
      "country": "Mexico",
-     "value": 20733742,
-     "kg": 22961304,
+     "value": 20827588,
+     "kg": 22889973,
      "share": 4.8,
-     "usd_per_kg": 0.9
+     "usd_per_kg": 0.91
     },
     {
      "code": "2230",
      "country": "Costa Rica",
-     "value": 14320688,
-     "kg": 14487715,
-     "share": 3.3,
+     "value": 14824436,
+     "kg": 14925992,
+     "share": 3.4,
      "usd_per_kg": 0.99
     },
     {
      "code": "2150",
      "country": "Honduras",
-     "value": 10874289,
-     "kg": 12415389,
+     "value": 10697868,
+     "kg": 12216845,
      "share": 2.5,
      "usd_per_kg": 0.88
     },
     {
      "code": "2250",
      "country": "Panama",
-     "value": 1354554,
-     "kg": 2534906,
+     "value": 1397308,
+     "kg": 2583988,
      "share": 0.3,
-     "usd_per_kg": 0.53
+     "usd_per_kg": 0.54
     },
     {
      "code": "2470",
      "country": "Dominican Republic",
-     "value": 762632,
-     "kg": 529635,
+     "value": 788581,
+     "kg": 584200,
      "share": 0.2,
-     "usd_per_kg": 1.44
+     "usd_per_kg": 1.35
     }
    ],
    "supplier_count": 22,
    "monthly": [
-    {
-     "month": "2025-09",
-     "value": 33040464,
-     "jamaica": 0
-    },
     {
      "month": "2025-10",
      "value": 35288781,
@@ -975,31 +970,36 @@
      "month": "2026-09",
      "value": 38191523,
      "jamaica": 0
+    },
+    {
+     "month": "2026-10",
+     "value": 37843539,
+     "jamaica": 0
     }
    ],
    "florida_imports_12m": {
-    "value": 185624312,
+    "value": 186262569,
     "from_jamaica": 0,
     "top": [
      {
       "country": "Guatemala",
-      "value": 153192666
+      "value": 152737043
      },
      {
       "country": "Ecuador",
-      "value": 18036028
+      "value": 18552792
      },
      {
       "country": "Colombia",
-      "value": 9651910
+      "value": 10069315
      },
      {
       "country": "Costa Rica",
-      "value": 2114203
+      "value": 2071003
      },
      {
       "country": "Panama",
-      "value": 1334154
+      "value": 1376908
      }
     ]
    }
@@ -1012,9 +1012,8 @@
    ],
    "census_desc": "BANANAS, FRESH OR DRIED, NESOI",
    "farmgate_crop": "Green Banana",
-   "latest_month": "2026-09",
+   "latest_month": "2026-10",
    "months": [
-    "2025-10",
     "2025-11",
     "2025-12",
     "2026-01",
@@ -1025,94 +1024,90 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
    ],
    "us_imports_12m": {
-    "value": 2751077531,
-    "kg": 4739156399,
+    "value": 2769014072,
+    "kg": 4754043389,
     "usd_per_kg": 0.58
    },
    "jamaica_12m": {
     "code": "2410",
     "country": "Jamaica",
-    "value": 173328,
-    "kg": 109837,
+    "value": 182827,
+    "kg": 113293,
     "share": 0.0,
-    "usd_per_kg": 1.58
+    "usd_per_kg": 1.61
    },
    "top_suppliers": [
     {
      "code": "2050",
      "country": "Guatemala",
-     "value": 987033944,
-     "kg": 1880656620,
-     "share": 35.9,
-     "usd_per_kg": 0.52
+     "value": 982572054,
+     "kg": 1867839643,
+     "share": 35.5,
+     "usd_per_kg": 0.53
     },
     {
      "code": "3310",
      "country": "Ecuador",
-     "value": 618858321,
-     "kg": 1002603338,
-     "share": 22.5,
+     "value": 643442388,
+     "kg": 1039953839,
+     "share": 23.2,
      "usd_per_kg": 0.62
     },
     {
      "code": "2230",
      "country": "Costa Rica",
-     "value": 304486081,
-     "kg": 500353573,
-     "share": 11.1,
+     "value": 303612420,
+     "kg": 497796162,
+     "share": 11.0,
      "usd_per_kg": 0.61
     },
     {
      "code": "3010",
      "country": "Colombia",
-     "value": 278621601,
-     "kg": 403266831,
+     "value": 279158301,
+     "kg": 402100308,
      "share": 10.1,
      "usd_per_kg": 0.69
     },
     {
      "code": "2150",
      "country": "Honduras",
-     "value": 241753049,
-     "kg": 456633971,
-     "share": 8.8,
+     "value": 239708996,
+     "kg": 452440007,
+     "share": 8.7,
      "usd_per_kg": 0.53
     },
     {
      "code": "2010",
      "country": "Mexico",
-     "value": 228145643,
-     "kg": 353767403,
-     "share": 8.3,
-     "usd_per_kg": 0.64
+     "value": 226548219,
+     "kg": 349013539,
+     "share": 8.2,
+     "usd_per_kg": 0.65
     },
     {
      "code": "2250",
      "country": "Panama",
-     "value": 40454028,
-     "kg": 79666596,
+     "value": 42543692,
+     "kg": 83342439,
      "share": 1.5,
      "usd_per_kg": 0.51
     },
     {
      "code": "3330",
      "country": "Peru",
-     "value": 32941894,
-     "kg": 43749862,
+     "value": 32892644,
+     "kg": 43628903,
      "share": 1.2,
      "usd_per_kg": 0.75
     }
    ],
-   "supplier_count": 27,
+   "supplier_count": 28,
    "monthly": [
-    {
-     "month": "2025-09",
-     "value": 222367591,
-     "jamaica": 24192
-    },
     {
      "month": "2025-10",
      "value": 205328028,
@@ -1172,31 +1167,36 @@
      "month": "2026-09",
      "value": 231409022,
      "jamaica": 14400
+    },
+    {
+     "month": "2026-10",
+     "value": 223264569,
+     "jamaica": 28699
     }
    ],
    "florida_imports_12m": {
-    "value": 983056787,
-    "from_jamaica": 85632,
+    "value": 993077551,
+    "from_jamaica": 114331,
     "top": [
      {
       "country": "Guatemala",
-      "value": 492653184
+      "value": 499215715
      },
      {
       "country": "Ecuador",
-      "value": 207511229
+      "value": 215787795
      },
      {
       "country": "Honduras",
-      "value": 90321181
+      "value": 90549959
      },
      {
       "country": "Mexico",
-      "value": 80089635
+      "value": 77092401
      },
      {
       "country": "Costa Rica",
-      "value": 32506035
+      "value": 29801231
      }
     ]
    }
@@ -1209,9 +1209,8 @@
    ],
    "census_desc": "GINGER, NEITHER CRUSHED NOR GROUND",
    "farmgate_crop": "Ginger",
-   "latest_month": "2026-09",
+   "latest_month": "2026-10",
    "months": [
-    "2025-10",
     "2025-11",
     "2025-12",
     "2026-01",
@@ -1222,11 +1221,12 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
    ],
    "us_imports_12m": {
-    "value": 110255366,
-    "kg": 108901907,
+    "value": 112284729,
+    "kg": 110662057,
     "usd_per_kg": 1.01
    },
    "jamaica_12m": {
@@ -1241,58 +1241,58 @@
     {
      "code": "3330",
      "country": "Peru",
-     "value": 45812960,
-     "kg": 29649334,
-     "share": 41.6,
-     "usd_per_kg": 1.55
+     "value": 46561497,
+     "kg": 30210734,
+     "share": 41.5,
+     "usd_per_kg": 1.54
     },
     {
      "code": "5700",
      "country": "China",
-     "value": 37155535,
-     "kg": 60900257,
-     "share": 33.7,
+     "value": 37299421,
+     "kg": 61432383,
+     "share": 33.2,
      "usd_per_kg": 0.61
     },
     {
      "code": "3510",
      "country": "Brazil",
-     "value": 12839880,
-     "kg": 10947571,
-     "share": 11.6,
-     "usd_per_kg": 1.17
+     "value": 13814893,
+     "kg": 11540068,
+     "share": 12.3,
+     "usd_per_kg": 1.2
     },
     {
      "code": "5490",
      "country": "Thailand",
-     "value": 3271678,
-     "kg": 1988035,
-     "share": 3.0,
+     "value": 3263652,
+     "kg": 1973575,
+     "share": 2.9,
      "usd_per_kg": 1.65
     },
     {
      "code": "5330",
      "country": "India",
-     "value": 2699845,
-     "kg": 728439,
-     "share": 2.4,
-     "usd_per_kg": 3.71
+     "value": 2751552,
+     "kg": 752259,
+     "share": 2.5,
+     "usd_per_kg": 3.66
     },
     {
      "code": "2230",
      "country": "Costa Rica",
-     "value": 2395188,
-     "kg": 1927884,
+     "value": 2453976,
+     "kg": 1962886,
      "share": 2.2,
-     "usd_per_kg": 1.24
+     "usd_per_kg": 1.25
     },
     {
      "code": "5520",
      "country": "Vietnam",
-     "value": 1825614,
-     "kg": 576607,
-     "share": 1.7,
-     "usd_per_kg": 3.17
+     "value": 1769257,
+     "kg": 563627,
+     "share": 1.6,
+     "usd_per_kg": 3.14
     },
     {
      "code": "2150",
@@ -1303,13 +1303,8 @@
      "usd_per_kg": 1.67
     }
    ],
-   "supplier_count": 38,
+   "supplier_count": 41,
    "monthly": [
-    {
-     "month": "2025-09",
-     "value": 8374426,
-     "jamaica": 0
-    },
     {
      "month": "2025-10",
      "value": 6488185,
@@ -1369,23 +1364,28 @@
      "month": "2026-09",
      "value": 9394839,
      "jamaica": 0
+    },
+    {
+     "month": "2026-10",
+     "value": 8517548,
+     "jamaica": 0
     }
    ],
    "florida_imports_12m": {
-    "value": 29001038,
+    "value": 30087583,
     "from_jamaica": 15000,
     "top": [
      {
       "country": "Peru",
-      "value": 18225853
+      "value": 18672700
      },
      {
       "country": "Brazil",
-      "value": 8069493
+      "value": 8641520
      },
      {
       "country": "Costa Rica",
-      "value": 1389254
+      "value": 1421168
      },
      {
       "country": "Honduras",
@@ -1393,7 +1393,7 @@
      },
      {
       "country": "China",
-      "value": 422243
+      "value": 462059
      }
     ]
    }
@@ -1406,9 +1406,8 @@
    ],
    "census_desc": "TUMERIC (CURCUMA)",
    "farmgate_crop": "Turmeric",
-   "latest_month": "2026-09",
+   "latest_month": "2026-10",
    "months": [
-    "2025-10",
     "2025-11",
     "2025-12",
     "2026-01",
@@ -1419,69 +1418,70 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
    ],
    "us_imports_12m": {
-    "value": 52865049,
-    "kg": 12902214,
-    "usd_per_kg": 4.1
+    "value": 53715072,
+    "kg": 12966687,
+    "usd_per_kg": 4.14
    },
    "jamaica_12m": {
     "code": "2410",
     "country": "Jamaica",
-    "value": 449039,
-    "kg": 199016,
-    "share": 0.8,
-    "usd_per_kg": 2.26
+    "value": 472363,
+    "kg": 204559,
+    "share": 0.9,
+    "usd_per_kg": 2.31
    },
    "top_suppliers": [
     {
      "code": "5330",
      "country": "India",
-     "value": 40352853,
-     "kg": 8879713,
+     "value": 40978964,
+     "kg": 8971798,
      "share": 76.3,
-     "usd_per_kg": 4.54
+     "usd_per_kg": 4.57
     },
     {
      "code": "6863",
      "country": "Fiji",
-     "value": 6431580,
-     "kg": 2713504,
+     "value": 6530925,
+     "kg": 2691186,
      "share": 12.2,
-     "usd_per_kg": 2.37
+     "usd_per_kg": 2.43
     },
     {
      "code": "5490",
      "country": "Thailand",
-     "value": 1158410,
-     "kg": 260167,
-     "share": 2.2,
-     "usd_per_kg": 4.45
+     "value": 1151277,
+     "kg": 259144,
+     "share": 2.1,
+     "usd_per_kg": 4.44
     },
     {
      "code": "5700",
      "country": "China",
-     "value": 898464,
-     "kg": 64891,
+     "value": 921150,
+     "kg": 69941,
      "share": 1.7,
-     "usd_per_kg": 13.85
+     "usd_per_kg": 13.17
     },
     {
      "code": "5600",
      "country": "Indonesia",
-     "value": 831827,
-     "kg": 318030,
-     "share": 1.6,
-     "usd_per_kg": 2.62
+     "value": 754340,
+     "kg": 275082,
+     "share": 1.4,
+     "usd_per_kg": 2.74
     },
     {
      "code": "2410",
      "country": "Jamaica",
-     "value": 449039,
-     "kg": 199016,
-     "share": 0.8,
-     "usd_per_kg": 2.26
+     "value": 472363,
+     "kg": 204559,
+     "share": 0.9,
+     "usd_per_kg": 2.31
     },
     {
      "code": "2050",
@@ -1494,19 +1494,14 @@
     {
      "code": "4700",
      "country": "Spain",
-     "value": 344624,
-     "kg": 85233,
-     "share": 0.7,
-     "usd_per_kg": 4.04
+     "value": 347865,
+     "kg": 90123,
+     "share": 0.6,
+     "usd_per_kg": 3.86
     }
    ],
    "supplier_count": 40,
    "monthly": [
-    {
-     "month": "2025-09",
-     "value": 4328355,
-     "jamaica": 14925
-    },
     {
      "month": "2025-10",
      "value": 3185825,
@@ -1566,23 +1561,28 @@
      "month": "2026-09",
      "value": 5890132,
      "jamaica": 13483
+    },
+    {
+     "month": "2026-10",
+     "value": 4035848,
+     "jamaica": 40507
     }
    ],
    "florida_imports_12m": {
-    "value": 2532795,
-    "from_jamaica": 365706,
+    "value": 2504422,
+    "from_jamaica": 385662,
     "top": [
      {
       "country": "India",
-      "value": 1816702
+      "value": 1752399
      },
      {
       "country": "Jamaica",
-      "value": 365706
+      "value": 385662
      },
      {
       "country": "Spain",
-      "value": 300804
+      "value": 316778
      },
      {
       "country": "United Kingdom",
@@ -1603,9 +1603,8 @@
    ],
    "census_desc": "FRUITS OF GENUS CAPSICUM OR PIMENTA, FRESH/CHILLED",
    "farmgate_crop": "Sweet Pepper [Green]",
-   "latest_month": "2026-09",
+   "latest_month": "2026-10",
    "months": [
-    "2025-10",
     "2025-11",
     "2025-12",
     "2026-01",
@@ -1616,94 +1615,90 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
    ],
    "us_imports_12m": {
-    "value": 1714474850,
-    "kg": 1069739724,
-    "usd_per_kg": 1.6
+    "value": 1720432969,
+    "kg": 1067987036,
+    "usd_per_kg": 1.61
    },
    "jamaica_12m": {
     "code": "2410",
     "country": "Jamaica",
-    "value": 379770,
-    "kg": 182546,
+    "value": 386616,
+    "kg": 183532,
     "share": 0.0,
-    "usd_per_kg": 2.08
+    "usd_per_kg": 2.11
    },
    "top_suppliers": [
     {
      "code": "2010",
      "country": "Mexico",
-     "value": 1678390855,
-     "kg": 1048997913,
+     "value": 1685102124,
+     "kg": 1047230453,
      "share": 97.9,
-     "usd_per_kg": 1.6
+     "usd_per_kg": 1.61
     },
     {
      "code": "2150",
      "country": "Honduras",
-     "value": 20575666,
-     "kg": 10108550,
-     "share": 1.2,
-     "usd_per_kg": 2.04
+     "value": 19635911,
+     "kg": 9989313,
+     "share": 1.1,
+     "usd_per_kg": 1.97
     },
     {
      "code": "2470",
      "country": "Dominican Republic",
-     "value": 9384320,
-     "kg": 7700047,
-     "share": 0.5,
-     "usd_per_kg": 1.22
+     "value": 9686790,
+     "kg": 7877152,
+     "share": 0.6,
+     "usd_per_kg": 1.23
     },
     {
      "code": "4210",
      "country": "Netherlands",
-     "value": 1541652,
-     "kg": 1100400,
+     "value": 1502324,
+     "kg": 1079721,
      "share": 0.1,
-     "usd_per_kg": 1.4
+     "usd_per_kg": 1.39
     },
     {
      "code": "2050",
      "country": "Guatemala",
-     "value": 1519373,
-     "kg": 387781,
+     "value": 1409542,
+     "kg": 358476,
      "share": 0.1,
-     "usd_per_kg": 3.92
+     "usd_per_kg": 3.93
     },
     {
      "code": "5081",
      "country": "Israel",
-     "value": 930973,
-     "kg": 494150,
+     "value": 926493,
+     "kg": 491350,
      "share": 0.1,
-     "usd_per_kg": 1.88
+     "usd_per_kg": 1.89
     },
     {
      "code": "4700",
      "country": "Spain",
-     "value": 534124,
-     "kg": 318911,
+     "value": 526558,
+     "kg": 314466,
      "share": 0.0,
      "usd_per_kg": 1.67
     },
     {
      "code": "3330",
      "country": "Peru",
-     "value": 387095,
-     "kg": 141677,
+     "value": 414119,
+     "kg": 149761,
      "share": 0.0,
-     "usd_per_kg": 2.73
+     "usd_per_kg": 2.77
     }
    ],
    "supplier_count": 26,
    "monthly": [
-    {
-     "month": "2025-09",
-     "value": 88554535,
-     "jamaica": 0
-    },
     {
      "month": "2025-10",
      "value": 86477062,
@@ -1763,27 +1758,32 @@
      "month": "2026-09",
      "value": 85940052,
      "jamaica": 5856
+    },
+    {
+     "month": "2026-10",
+     "value": 92435181,
+     "jamaica": 6846
     }
    ],
    "florida_imports_12m": {
-    "value": 48734162,
+    "value": 49050349,
     "from_jamaica": 172793,
     "top": [
      {
       "country": "Mexico",
-      "value": 26342834
+      "value": 27153106
      },
      {
       "country": "Honduras",
-      "value": 16097151
+      "value": 15596275
      },
      {
       "country": "Dominican Republic",
-      "value": 5559579
+      "value": 5569738
      },
      {
       "country": "Nicaragua",
-      "value": 274828
+      "value": 280576
      },
      {
       "country": "Jamaica",
@@ -1800,9 +1800,8 @@
    ],
    "census_desc": "PINEAPPLES, FRESH OR DRIED",
    "farmgate_crop": "Pineapple [Md 2]",
-   "latest_month": "2026-09",
+   "latest_month": "2026-10",
    "months": [
-    "2025-10",
     "2025-11",
     "2025-12",
     "2026-01",
@@ -1813,11 +1812,12 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
    ],
    "us_imports_12m": {
-    "value": 931548602,
-    "kg": 1313111745,
+    "value": 934169481,
+    "kg": 1311153794,
     "usd_per_kg": 0.71
    },
    "jamaica_12m": {
@@ -1832,75 +1832,70 @@
     {
      "code": "2230",
      "country": "Costa Rica",
-     "value": 752038521,
-     "kg": 1091701643,
-     "share": 80.7,
+     "value": 752612779,
+     "kg": 1086567626,
+     "share": 80.6,
      "usd_per_kg": 0.69
     },
     {
      "code": "2010",
      "country": "Mexico",
-     "value": 57313901,
-     "kg": 64852414,
-     "share": 6.2,
-     "usd_per_kg": 0.88
+     "value": 58803256,
+     "kg": 66357506,
+     "share": 6.3,
+     "usd_per_kg": 0.89
     },
     {
      "code": "3310",
      "country": "Ecuador",
-     "value": 39848034,
-     "kg": 64996550,
-     "share": 4.3,
-     "usd_per_kg": 0.61
+     "value": 41937295,
+     "kg": 68069951,
+     "share": 4.5,
+     "usd_per_kg": 0.62
     },
     {
      "code": "2150",
      "country": "Honduras",
-     "value": 33606996,
-     "kg": 54185235,
-     "share": 3.6,
+     "value": 32663601,
+     "kg": 52462962,
+     "share": 3.5,
      "usd_per_kg": 0.62
     },
     {
      "code": "2050",
      "country": "Guatemala",
-     "value": 21388326,
-     "kg": 29673473,
+     "value": 21326365,
+     "kg": 29533755,
      "share": 2.3,
      "usd_per_kg": 0.72
     },
     {
      "code": "3330",
      "country": "Peru",
-     "value": 14186132,
-     "kg": 1581272,
-     "share": 1.5,
-     "usd_per_kg": 8.97
+     "value": 13484859,
+     "kg": 1646180,
+     "share": 1.4,
+     "usd_per_kg": 8.19
     },
     {
      "code": "5490",
      "country": "Thailand",
-     "value": 7840901,
-     "kg": 1860718,
+     "value": 7355800,
+     "kg": 1777166,
      "share": 0.8,
-     "usd_per_kg": 4.21
+     "usd_per_kg": 4.14
     },
     {
      "code": "2250",
      "country": "Panama",
-     "value": 1995761,
-     "kg": 3247439,
+     "value": 2184058,
+     "kg": 3499911,
      "share": 0.2,
-     "usd_per_kg": 0.61
+     "usd_per_kg": 0.62
     }
    ],
    "supplier_count": 33,
    "monthly": [
-    {
-     "month": "2025-09",
-     "value": 77784644,
-     "jamaica": 0
-    },
     {
      "month": "2025-10",
      "value": 65116056,
@@ -1960,31 +1955,36 @@
      "month": "2026-09",
      "value": 79747146,
      "jamaica": 0
+    },
+    {
+     "month": "2026-10",
+     "value": 67736935,
+     "jamaica": 0
     }
    ],
    "florida_imports_12m": {
-    "value": 288165179,
+    "value": 289155353,
     "from_jamaica": 4769,
     "top": [
      {
       "country": "Costa Rica",
-      "value": 273484518
+      "value": 273739841
      },
      {
       "country": "Ecuador",
-      "value": 5348436
+      "value": 6042531
      },
      {
       "country": "Guatemala",
-      "value": 4071274
+      "value": 4002809
      },
      {
       "country": "Honduras",
-      "value": 3144077
+      "value": 3020862
      },
      {
       "country": "Panama",
-      "value": 1659019
+      "value": 1938610
      }
     ]
    }
@@ -1997,9 +1997,8 @@
    ],
    "census_desc": "PAPAYAS (PAPAWS), FRESH",
    "farmgate_crop": "Papaya",
-   "latest_month": "2026-09",
+   "latest_month": "2026-10",
    "months": [
-    "2025-10",
     "2025-11",
     "2025-12",
     "2026-01",
@@ -2010,11 +2009,12 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
    ],
    "us_imports_12m": {
-    "value": 168246879,
-    "kg": 263732826,
+    "value": 167205079,
+    "kg": 262593813,
     "usd_per_kg": 0.64
    },
    "jamaica_12m": null,
@@ -2022,59 +2022,54 @@
     {
      "code": "2010",
      "country": "Mexico",
-     "value": 151599423,
-     "kg": 243662517,
-     "share": 90.1,
+     "value": 150061174,
+     "kg": 242371837,
+     "share": 89.7,
      "usd_per_kg": 0.62
     },
     {
      "code": "2050",
      "country": "Guatemala",
-     "value": 9489501,
-     "kg": 10814228,
-     "share": 5.6,
-     "usd_per_kg": 0.88
+     "value": 9675839,
+     "kg": 10838733,
+     "share": 5.8,
+     "usd_per_kg": 0.89
     },
     {
      "code": "2250",
      "country": "Panama",
-     "value": 3869612,
-     "kg": 4770840,
-     "share": 2.3,
-     "usd_per_kg": 0.81
+     "value": 4117660,
+     "kg": 4978978,
+     "share": 2.5,
+     "usd_per_kg": 0.83
     },
     {
      "code": "3510",
      "country": "Brazil",
-     "value": 2435192,
-     "kg": 1851784,
-     "share": 1.4,
-     "usd_per_kg": 1.32
+     "value": 2536275,
+     "kg": 1843149,
+     "share": 1.5,
+     "usd_per_kg": 1.38
     },
     {
      "code": "2080",
      "country": "Belize",
-     "value": 690360,
-     "kg": 2012206,
+     "value": 666360,
+     "kg": 1943619,
      "share": 0.4,
      "usd_per_kg": 0.34
     },
     {
      "code": "2470",
      "country": "Dominican Republic",
-     "value": 162791,
-     "kg": 621251,
+     "value": 147771,
+     "kg": 617497,
      "share": 0.1,
-     "usd_per_kg": 0.26
+     "usd_per_kg": 0.24
     }
    ],
    "supplier_count": 6,
    "monthly": [
-    {
-     "month": "2025-09",
-     "value": 13854899,
-     "jamaica": 0
-    },
     {
      "month": "2025-10",
      "value": 14000128,
@@ -2134,31 +2129,36 @@
      "month": "2026-09",
      "value": 13675528,
      "jamaica": 0
+    },
+    {
+     "month": "2026-10",
+     "value": 12958328,
+     "jamaica": 0
     }
    ],
    "florida_imports_12m": {
-    "value": 17472088,
+    "value": 17981865,
     "from_jamaica": 0,
     "top": [
      {
       "country": "Guatemala",
-      "value": 9489501
+      "value": 9675839
      },
      {
       "country": "Panama",
-      "value": 3869612
+      "value": 4117660
      },
      {
       "country": "Brazil",
-      "value": 1767617
+      "value": 1842452
      },
      {
       "country": "Mexico",
-      "value": 1494367
+      "value": 1533943
      },
      {
       "country": "Belize",
-      "value": 690360
+      "value": 666360
      }
     ]
    }
@@ -2171,9 +2171,8 @@
    ],
    "census_desc": "WATERMELONS, FRESH",
    "farmgate_crop": "Watermelon",
-   "latest_month": "2026-09",
+   "latest_month": "2026-10",
    "months": [
-    "2025-10",
     "2025-11",
     "2025-12",
     "2026-01",
@@ -2184,11 +2183,12 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
    ],
    "us_imports_12m": {
-    "value": 394258626,
-    "kg": 739718514,
+    "value": 388046590,
+    "kg": 733250328,
     "usd_per_kg": 0.53
    },
    "jamaica_12m": null,
@@ -2196,17 +2196,17 @@
     {
      "code": "2010",
      "country": "Mexico",
-     "value": 316286395,
-     "kg": 590395677,
-     "share": 80.2,
-     "usd_per_kg": 0.54
+     "value": 310087362,
+     "kg": 583937599,
+     "share": 79.9,
+     "usd_per_kg": 0.53
     },
     {
      "code": "2050",
      "country": "Guatemala",
      "value": 60095357,
      "kg": 125749085,
-     "share": 15.2,
+     "share": 15.5,
      "usd_per_kg": 0.48
     },
     {
@@ -2214,7 +2214,7 @@
      "country": "Honduras",
      "value": 15511124,
      "kg": 18111911,
-     "share": 3.9,
+     "share": 4.0,
      "usd_per_kg": 0.86
     },
     {
@@ -2228,18 +2228,18 @@
     {
      "code": "3510",
      "country": "Brazil",
-     "value": 593054,
-     "kg": 1187674,
+     "value": 609630,
+     "kg": 1226458,
      "share": 0.2,
      "usd_per_kg": 0.5
     },
     {
      "code": "2470",
      "country": "Dominican Republic",
-     "value": 584172,
-     "kg": 695200,
+     "value": 554593,
+     "kg": 646308,
      "share": 0.1,
-     "usd_per_kg": 0.84
+     "usd_per_kg": 0.86
     },
     {
      "code": "2250",
@@ -2252,11 +2252,6 @@
    ],
    "supplier_count": 7,
    "monthly": [
-    {
-     "month": "2025-09",
-     "value": 2273419,
-     "jamaica": 0
-    },
     {
      "month": "2025-10",
      "value": 31769672,
@@ -2316,10 +2311,15 @@
      "month": "2026-09",
      "value": 2654012,
      "jamaica": 0
+    },
+    {
+     "month": "2026-10",
+     "value": 25557636,
+     "jamaica": 0
     }
    ],
    "florida_imports_12m": {
-    "value": 65549492,
+    "value": 64737188,
     "from_jamaica": 0,
     "top": [
      {
@@ -2332,7 +2332,7 @@
      },
      {
       "country": "Mexico",
-      "value": 3437950
+      "value": 2625646
      },
      {
       "country": "Costa Rica",
@@ -2353,9 +2353,8 @@
    ],
    "census_desc": "TOMATOES, FRESH OR CHILLED",
    "farmgate_crop": "Tomato [Salad]",
-   "latest_month": "2026-09",
+   "latest_month": "2026-10",
    "months": [
-    "2025-10",
     "2025-11",
     "2025-12",
     "2026-01",
@@ -2366,46 +2365,47 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
    ],
    "us_imports_12m": {
-    "value": 2315051568,
-    "kg": 1630462304,
-    "usd_per_kg": 1.42
+    "value": 2360208169,
+    "kg": 1621569537,
+    "usd_per_kg": 1.46
    },
    "jamaica_12m": null,
    "top_suppliers": [
     {
      "code": "2010",
      "country": "Mexico",
-     "value": 2278841775,
-     "kg": 1612402779,
+     "value": 2323618346,
+     "kg": 1603372542,
      "share": 98.4,
-     "usd_per_kg": 1.41
+     "usd_per_kg": 1.45
     },
     {
      "code": "2050",
      "country": "Guatemala",
-     "value": 22163799,
-     "kg": 7838311,
-     "share": 1.0,
-     "usd_per_kg": 2.83
+     "value": 22062827,
+     "kg": 7771762,
+     "share": 0.9,
+     "usd_per_kg": 2.84
     },
     {
      "code": "2470",
      "country": "Dominican Republic",
-     "value": 10942072,
-     "kg": 8658222,
+     "value": 11558359,
+     "kg": 8886960,
      "share": 0.5,
-     "usd_per_kg": 1.26
+     "usd_per_kg": 1.3
     },
     {
      "code": "2150",
      "country": "Honduras",
-     "value": 2895340,
-     "kg": 1504206,
+     "value": 2760055,
+     "kg": 1479487,
      "share": 0.1,
-     "usd_per_kg": 1.92
+     "usd_per_kg": 1.87
     },
     {
      "code": "6141",
@@ -2443,11 +2443,6 @@
    ],
    "supplier_count": 10,
    "monthly": [
-    {
-     "month": "2025-09",
-     "value": 157549034,
-     "jamaica": 0
-    },
     {
      "month": "2025-10",
      "value": 166148148,
@@ -2507,27 +2502,32 @@
      "month": "2026-09",
      "value": 162357374,
      "jamaica": 0
+    },
+    {
+     "month": "2026-10",
+     "value": 211304749,
+     "jamaica": 0
     }
    ],
    "florida_imports_12m": {
-    "value": 84213274,
+    "value": 84631216,
     "from_jamaica": 0,
     "top": [
      {
       "country": "Mexico",
-      "value": 76128860
+      "value": 77012804
      },
      {
       "country": "Guatemala",
-      "value": 6191618
+      "value": 5726637
      },
      {
       "country": "Honduras",
-      "value": 1691354
+      "value": 1682088
      },
      {
       "country": "Dominican Republic",
-      "value": 201442
+      "value": 209687
      }
     ]
    }
@@ -2540,9 +2540,8 @@
    ],
    "census_desc": "CUCUMBERS AND GHERKINS, FRESH OR CHILLED",
    "farmgate_crop": "Cucumber",
-   "latest_month": "2026-09",
+   "latest_month": "2026-10",
    "months": [
-    "2025-10",
     "2025-11",
     "2025-12",
     "2026-01",
@@ -2553,62 +2552,63 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
    ],
    "us_imports_12m": {
-    "value": 783649862,
-    "kg": 859790070,
-    "usd_per_kg": 0.91
+    "value": 794311283,
+    "kg": 859553418,
+    "usd_per_kg": 0.92
    },
    "jamaica_12m": null,
    "top_suppliers": [
     {
      "code": "2010",
      "country": "Mexico",
-     "value": 781374256,
-     "kg": 849083458,
+     "value": 792046422,
+     "kg": 848880870,
      "share": 99.7,
-     "usd_per_kg": 0.92
+     "usd_per_kg": 0.93
     },
     {
      "code": "2470",
      "country": "Dominican Republic",
-     "value": 1285759,
-     "kg": 3717067,
+     "value": 1301263,
+     "kg": 3733595,
      "share": 0.2,
      "usd_per_kg": 0.35
     },
     {
      "code": "2150",
      "country": "Honduras",
-     "value": 805249,
-     "kg": 6879803,
+     "value": 798624,
+     "kg": 6836154,
      "share": 0.1,
      "usd_per_kg": 0.12
     },
     {
      "code": "3310",
      "country": "Ecuador",
-     "value": 85391,
-     "kg": 41929,
+     "value": 74130,
+     "kg": 37380,
      "share": 0.0,
-     "usd_per_kg": 2.04
+     "usd_per_kg": 1.98
     },
     {
      "code": "4210",
      "country": "Netherlands",
-     "value": 49905,
-     "kg": 32808,
+     "value": 47805,
+     "kg": 31458,
      "share": 0.0,
      "usd_per_kg": 1.52
     },
     {
      "code": "4700",
      "country": "Spain",
-     "value": 28043,
-     "kg": 28404,
+     "value": 21780,
+     "kg": 27360,
      "share": 0.0,
-     "usd_per_kg": 0.99
+     "usd_per_kg": 0.8
     },
     {
      "code": "3370",
@@ -2629,11 +2629,6 @@
    ],
    "supplier_count": 9,
    "monthly": [
-    {
-     "month": "2025-09",
-     "value": 42920781,
-     "jamaica": 0
-    },
     {
      "month": "2025-10",
      "value": 49850760,
@@ -2693,27 +2688,32 @@
      "month": "2026-09",
      "value": 48792526,
      "jamaica": 0
+    },
+    {
+     "month": "2026-10",
+     "value": 60512181,
+     "jamaica": 0
     }
    ],
    "florida_imports_12m": {
-    "value": 15045388,
+    "value": 16199424,
     "from_jamaica": 0,
     "top": [
      {
       "country": "Mexico",
-      "value": 12999701
+      "value": 14175757
      },
      {
       "country": "Dominican Republic",
-      "value": 1139847
+      "value": 1135713
      },
      {
       "country": "Honduras",
-      "value": 805249
+      "value": 798624
      },
      {
       "country": "Ecuador",
-      "value": 85391
+      "value": 74130
      },
      {
       "country": "Chile",
@@ -2730,9 +2730,8 @@
    ],
    "census_desc": "PUMPKINS, SQUASH AND GOURDS, FRESH OR CHILLED",
    "farmgate_crop": "Pumpkin",
-   "latest_month": "2026-09",
+   "latest_month": "2026-10",
    "months": [
-    "2025-10",
     "2025-11",
     "2025-12",
     "2026-01",
@@ -2743,12 +2742,13 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
    ],
    "us_imports_12m": {
-    "value": 379619341,
-    "kg": 431822048,
-    "usd_per_kg": 0.88
+    "value": 395427430,
+    "kg": 435452868,
+    "usd_per_kg": 0.91
    },
    "jamaica_12m": {
     "code": "2410",
@@ -2762,56 +2762,56 @@
     {
      "code": "2010",
      "country": "Mexico",
-     "value": 365652965,
-     "kg": 398381547,
-     "share": 96.3,
-     "usd_per_kg": 0.92
+     "value": 381285841,
+     "kg": 401647660,
+     "share": 96.4,
+     "usd_per_kg": 0.95
     },
     {
      "code": "2230",
      "country": "Costa Rica",
-     "value": 7375724,
-     "kg": 14669990,
+     "value": 7372806,
+     "kg": 14304999,
      "share": 1.9,
-     "usd_per_kg": 0.5
+     "usd_per_kg": 0.52
     },
     {
      "code": "2250",
      "country": "Panama",
-     "value": 2281369,
-     "kg": 8460947,
+     "value": 2373905,
+     "kg": 8973289,
      "share": 0.6,
-     "usd_per_kg": 0.27
+     "usd_per_kg": 0.26
     },
     {
      "code": "2050",
      "country": "Guatemala",
-     "value": 1788155,
-     "kg": 1344134,
+     "value": 1854297,
+     "kg": 1423223,
      "share": 0.5,
-     "usd_per_kg": 1.33
+     "usd_per_kg": 1.3
     },
     {
      "code": "2470",
      "country": "Dominican Republic",
-     "value": 1155262,
-     "kg": 1411615,
+     "value": 1176402,
+     "kg": 1477274,
      "share": 0.3,
-     "usd_per_kg": 0.82
+     "usd_per_kg": 0.8
     },
     {
      "code": "2150",
      "country": "Honduras",
-     "value": 1046367,
-     "kg": 7158440,
+     "value": 1065888,
+     "kg": 7240726,
      "share": 0.3,
      "usd_per_kg": 0.15
     },
     {
      "code": "4700",
      "country": "Spain",
-     "value": 155042,
-     "kg": 75203,
+     "value": 117642,
+     "kg": 57063,
      "share": 0.0,
      "usd_per_kg": 2.06
     },
@@ -2826,11 +2826,6 @@
    ],
    "supplier_count": 17,
    "monthly": [
-    {
-     "month": "2025-09",
-     "value": 9628580,
-     "jamaica": 0
-    },
     {
      "month": "2025-10",
      "value": 26631436,
@@ -2890,31 +2885,36 @@
      "month": "2026-09",
      "value": 9654483,
      "jamaica": 2352
+    },
+    {
+     "month": "2026-10",
+     "value": 42439525,
+     "jamaica": 0
     }
    ],
    "florida_imports_12m": {
-    "value": 16214764,
+    "value": 18020952,
     "from_jamaica": 7935,
     "top": [
      {
       "country": "Mexico",
-      "value": 6137533
+      "value": 7675280
      },
      {
       "country": "Costa Rica",
-      "value": 4400866
+      "value": 4446642
      },
      {
       "country": "Panama",
-      "value": 2146613
+      "value": 2242029
      },
      {
       "country": "Guatemala",
-      "value": 1601534
+      "value": 1682174
      },
      {
       "country": "Honduras",
-      "value": 945567
+      "value": 965088
      }
     ]
    }
@@ -2927,9 +2927,8 @@
    ],
    "census_desc": "CARROTS AND TURNIPS, FRESH OR CHILLED",
    "farmgate_crop": "Carrot",
-   "latest_month": "2026-09",
+   "latest_month": "2026-10",
    "months": [
-    "2025-10",
     "2025-11",
     "2025-12",
     "2026-01",
@@ -2940,70 +2939,71 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
    ],
    "us_imports_12m": {
-    "value": 108714130,
-    "kg": 192836573,
-    "usd_per_kg": 0.56
+    "value": 110178186,
+    "kg": 194586544,
+    "usd_per_kg": 0.57
    },
    "jamaica_12m": null,
    "top_suppliers": [
     {
      "code": "2010",
      "country": "Mexico",
-     "value": 85504502,
-     "kg": 168360747,
-     "share": 78.7,
-     "usd_per_kg": 0.51
+     "value": 85565107,
+     "kg": 169849203,
+     "share": 77.7,
+     "usd_per_kg": 0.5
     },
     {
      "code": "2050",
      "country": "Guatemala",
-     "value": 17458217,
-     "kg": 8358276,
-     "share": 16.1,
-     "usd_per_kg": 2.09
+     "value": 18909556,
+     "kg": 8681434,
+     "share": 17.2,
+     "usd_per_kg": 2.18
     },
     {
      "code": "5081",
      "country": "Israel",
      "value": 5191472,
      "kg": 15132977,
-     "share": 4.8,
+     "share": 4.7,
      "usd_per_kg": 0.34
     },
     {
      "code": "2230",
      "country": "Costa Rica",
-     "value": 341963,
-     "kg": 395597,
+     "value": 307872,
+     "kg": 353733,
      "share": 0.3,
-     "usd_per_kg": 0.86
+     "usd_per_kg": 0.87
     },
     {
      "code": "3010",
      "country": "Colombia",
      "value": 165081,
      "kg": 547855,
-     "share": 0.2,
+     "share": 0.1,
      "usd_per_kg": 0.3
-    },
-    {
-     "code": "4231",
-     "country": "Belgium",
-     "value": 24511,
-     "kg": 29975,
-     "share": 0.0,
-     "usd_per_kg": 0.82
     },
     {
      "code": "5880",
      "country": "Japan",
-     "value": 18902,
-     "kg": 7460,
+     "value": 21678,
+     "kg": 8660,
      "share": 0.0,
-     "usd_per_kg": 2.53
+     "usd_per_kg": 2.5
+    },
+    {
+     "code": "4231",
+     "country": "Belgium",
+     "value": 7938,
+     "kg": 8996,
+     "share": 0.0,
+     "usd_per_kg": 0.88
     },
     {
      "code": "3510",
@@ -3016,11 +3016,6 @@
    ],
    "supplier_count": 10,
    "monthly": [
-    {
-     "month": "2025-09",
-     "value": 5939195,
-     "jamaica": 0
-    },
     {
      "month": "2025-10",
      "value": 4767192,
@@ -3080,27 +3075,32 @@
      "month": "2026-09",
      "value": 5420109,
      "jamaica": 0
+    },
+    {
+     "month": "2026-10",
+     "value": 6231248,
+     "jamaica": 0
     }
    ],
    "florida_imports_12m": {
-    "value": 17780663,
+    "value": 19200331,
     "from_jamaica": 0,
     "top": [
      {
       "country": "Guatemala",
-      "value": 16864327
+      "value": 18270849
      },
      {
       "country": "Mexico",
-      "value": 869363
-     },
-     {
-      "country": "Belgium",
-      "value": 24511
+      "value": 899082
      },
      {
       "country": "Costa Rica",
       "value": 15800
+     },
+     {
+      "country": "Belgium",
+      "value": 7938
      },
      {
       "country": "Brazil",
@@ -3115,73 +3115,73 @@
    {
     "country": "Mexico",
     "code": "2010",
-    "value": 627501763,
+    "value": 655393923,
     "is_caribbean": false
    },
    {
     "country": "Japan",
     "code": "5880",
-    "value": 183001870,
+    "value": 173564607,
     "is_caribbean": false
    },
    {
     "country": "Dominican Republic",
     "code": "2470",
-    "value": 106654205,
+    "value": 105989049,
     "is_caribbean": true
    },
    {
     "country": "United Kingdom",
     "code": "4120",
-    "value": 73174878,
+    "value": 71656807,
     "is_caribbean": false
    },
    {
     "country": "Netherlands",
     "code": "4210",
-    "value": 66561084,
+    "value": 66219578,
     "is_caribbean": false
    },
    {
     "country": "Spain",
     "code": "4700",
-    "value": 66164936,
+    "value": 64672113,
     "is_caribbean": false
    },
    {
     "country": "Taiwan",
     "code": "5830",
-    "value": 50841996,
+    "value": 47840915,
     "is_caribbean": false
    },
    {
     "country": "Italy",
     "code": "4759",
-    "value": 48210881,
+    "value": 45032459,
     "is_caribbean": false
    },
    {
     "country": "Costa Rica",
     "code": "2230",
-    "value": 42660762,
+    "value": 44668385,
     "is_caribbean": false
    },
    {
     "country": "Korea, South",
     "code": "5800",
-    "value": 39857507,
+    "value": 40556281,
     "is_caribbean": false
    },
    {
     "country": "Germany",
     "code": "4280",
-    "value": 38289555,
+    "value": 39121926,
     "is_caribbean": false
    },
    {
     "country": "Pakistan",
     "code": "5350",
-    "value": 35548034,
+    "value": 38743602,
     "is_caribbean": false
    }
   ],
@@ -3189,73 +3189,73 @@
    {
     "country": "India",
     "code": "5330",
-    "value": 1756251513,
+    "value": 1911332517,
     "is_caribbean": false
    },
    {
     "country": "Mexico",
     "code": "2010",
-    "value": 1734060902,
+    "value": 1746787308,
     "is_caribbean": false
    },
    {
     "country": "Vietnam",
     "code": "5520",
-    "value": 1034631369,
+    "value": 1112217372,
     "is_caribbean": false
    },
    {
     "country": "Germany",
     "code": "4280",
-    "value": 1006173861,
+    "value": 1022889261,
     "is_caribbean": false
    },
    {
     "country": "Turkey",
     "code": "4890",
-    "value": 950803092,
+    "value": 981864758,
     "is_caribbean": false
    },
    {
     "country": "Spain",
     "code": "4700",
-    "value": 897553339,
+    "value": 895759154,
     "is_caribbean": false
    },
    {
     "country": "Japan",
     "code": "5880",
-    "value": 721161956,
+    "value": 715109076,
     "is_caribbean": false
    },
    {
     "country": "Korea, South",
     "code": "5800",
-    "value": 691216542,
+    "value": 708195100,
     "is_caribbean": false
    },
    {
     "country": "Italy",
     "code": "4759",
-    "value": 658964119,
-    "is_caribbean": false
-   },
-   {
-    "country": "United Arab Emirates",
-    "code": "5200",
-    "value": 548249422,
+    "value": 638726688,
     "is_caribbean": false
    },
    {
     "country": "Netherlands",
     "code": "4210",
-    "value": 530669738,
+    "value": 547132516,
+    "is_caribbean": false
+   },
+   {
+    "country": "United Arab Emirates",
+    "code": "5200",
+    "value": 538019212,
     "is_caribbean": false
    },
    {
     "country": "Hong Kong",
     "code": "5820",
-    "value": 442868386,
+    "value": 474869794,
     "is_caribbean": false
    }
   ],
@@ -3263,73 +3263,73 @@
    {
     "country": "Bahamas",
     "code": "2360",
-    "value": 27422177,
+    "value": 27022185,
     "is_caribbean": true
    },
    {
     "country": "Cayman Islands",
     "code": "2440",
-    "value": 17422499,
+    "value": 17469706,
     "is_caribbean": true
    },
    {
     "country": "Trinidad and Tobago",
     "code": "2740",
-    "value": 11350900,
+    "value": 11560788,
     "is_caribbean": true
    },
    {
     "country": "Dominican Republic",
     "code": "2470",
-    "value": 11264523,
+    "value": 11007107,
     "is_caribbean": true
    },
    {
     "country": "Aruba",
     "code": "2779",
-    "value": 8005155,
+    "value": 8237471,
     "is_caribbean": true
    },
    {
     "country": "Turks and Caicos Islands",
     "code": "2430",
-    "value": 7974908,
+    "value": 7851207,
     "is_caribbean": true
    },
    {
     "country": "Barbados",
     "code": "2720",
-    "value": 7205490,
+    "value": 7287584,
     "is_caribbean": true
    },
    {
     "country": "Cuba",
     "code": "2390",
-    "value": 6555192,
+    "value": 6606291,
     "is_caribbean": true
    },
    {
     "country": "Jamaica",
     "code": "2410",
-    "value": 6150911,
+    "value": 6099669,
     "is_caribbean": true
    },
    {
     "country": "Antigua and Barbuda",
     "code": "2484",
-    "value": 4754482,
+    "value": 5010326,
     "is_caribbean": true
    },
    {
     "country": "Guyana",
     "code": "3120",
-    "value": 4671692,
+    "value": 4644623,
     "is_caribbean": false
    },
    {
     "country": "Sint Maarten",
     "code": "2774",
-    "value": 4209296,
+    "value": 4486900,
     "is_caribbean": true
    }
   ],
@@ -3337,73 +3337,73 @@
    {
     "country": "Bahamas",
     "code": "2360",
-    "value": 28135941,
+    "value": 27406704,
     "is_caribbean": true
    },
    {
     "country": "Cayman Islands",
     "code": "2440",
-    "value": 18563410,
+    "value": 18562627,
     "is_caribbean": true
    },
    {
     "country": "Trinidad and Tobago",
     "code": "2740",
-    "value": 16360026,
+    "value": 16301475,
     "is_caribbean": true
    },
    {
     "country": "Barbados",
     "code": "2720",
-    "value": 14517589,
+    "value": 14354069,
     "is_caribbean": true
    },
    {
     "country": "Taiwan",
     "code": "5830",
-    "value": 14042295,
+    "value": 14186835,
     "is_caribbean": false
    },
    {
     "country": "Mexico",
     "code": "2010",
-    "value": 11829186,
+    "value": 11764971,
     "is_caribbean": false
    },
    {
     "country": "Dominican Republic",
     "code": "2470",
-    "value": 11317292,
-    "is_caribbean": true
-   },
-   {
-    "country": "Turks and Caicos Islands",
-    "code": "2430",
-    "value": 10310917,
+    "value": 11345895,
     "is_caribbean": true
    },
    {
     "country": "Jamaica",
     "code": "2410",
-    "value": 9703377,
+    "value": 10196250,
+    "is_caribbean": true
+   },
+   {
+    "country": "Turks and Caicos Islands",
+    "code": "2430",
+    "value": 10139146,
     "is_caribbean": true
    },
    {
     "country": "Guyana",
     "code": "3120",
-    "value": 8558078,
+    "value": 8588970,
     "is_caribbean": false
    },
    {
     "country": "Aruba",
     "code": "2779",
-    "value": 8456418,
+    "value": 8404401,
     "is_caribbean": true
    },
    {
     "country": "Guatemala",
     "code": "2050",
-    "value": 6519706,
+    "value": 7023022,
     "is_caribbean": false
    }
   ]

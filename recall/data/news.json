@@ -1,13 +1,33 @@
 {
- "updated": "2026-12-08T02:16:12+00:00",
+ "updated": "2026-12-08T23:37:42+00:00",
  "sources": [
   {
    "name": "FreshPlaza",
    "ok": true,
-   "count": 7
+   "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "El Niño rains push up imported dragon fruit pricing",
+   "link": "https://www.freshplaza.com/north-america/article/9900286/el-nino-rains-push-up-imported-dragon-fruit-pricing/",
+   "date": "2026-12-08",
+   "summary": "Dragon fruit supply from Ecuador has tightened up recently. \"They are getting El Niño rain for sure and it's definitely affecting not only the volume of dragon fruit but the quality as well,\" says Alan Goldberg of A&B Tropical Produce, who is currently bringing in white-fleshed fruit from Ecuador. As he…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Indian farmers call for stricter pesticide residue checks on fruit imports",
+   "link": "https://www.freshplaza.com/article/9900492/indian-farmers-call-for-stricter-pesticide-residue-checks-on-fruit-imports/",
+   "date": "2026-12-08",
+   "summary": "Indian farmers' organisation Bharatiya Krishak Samaj (BKS) has called for stricter pesticide residue testing of imported fresh fruits and agricultural commodities, including the rejection of consignments that fail to meet domestic food safety standards. In a letter dated 5 December 2026 to the Food…",
+   "topics": [
+    "food_safety"
+   ],
+   "source": "FreshPlaza"
+  },
   {
    "title": "Peruvian fresh blueberry exports fell by 12% in 2026 due to El Niño",
    "link": "https://www.freshplaza.com/north-america/article/9899960/peruvian-fresh-blueberry-exports-fell-by-12-in-2026-due-to-el-nino/",
