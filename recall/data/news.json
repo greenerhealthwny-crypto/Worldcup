@@ -1,13 +1,53 @@
 {
- "updated": "2026-12-09T11:39:13+00:00",
+ "updated": "2026-12-10T03:17:43+00:00",
  "sources": [
   {
    "name": "FreshPlaza",
    "ok": true,
-   "count": 2
+   "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "Flooding threatens Ecuador's banana and pineapple exports",
+   "link": "https://www.freshplaza.com/north-america/article/9900506/flooding-threatens-ecuador-s-banana-and-pineapple-exports/",
+   "date": "2026-12-09",
+   "summary": "Heavy rainfall in Ecuador is threatening banana export volumes and worsening phytosanitary issues on plantations. It is also reducing pineapple quality and export availability, while concerns are mounting over how El Niño will develop in the coming months. \"Many farms, particularly banana plantations,…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Southern California flooding threatens fruit and vegetable harvests",
+   "link": "https://www.freshplaza.com/north-america/article/9900799/southern-california-flooding-threatens-fruit-and-vegetable-harvests/",
+   "date": "2026-12-09",
+   "summary": "Heavy rainfall and flash flooding across Southern California on December 1 and 2 have raised concerns over harvest delays, crop damage, and fresh produce supplies. According to the National Weather Service, some locations received more than 10 inches of rain. Ventura, Los Angeles, and San Bernardino…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "IFPA launches initiative to shift food safety from reaction to prevention",
+   "link": "https://www.freshplaza.com/north-america/article/9900752/ifpa-launches-initiative-to-shift-food-safety-from-reaction-to-prevention/",
+   "date": "2026-12-09",
+   "summary": "The International Fresh Produce Association (IFPA) released the Food Safety Moonshot. The policy and action framework is built on shared accountability. Its goal is a measurable, lasting reduction in foodborne illness, achieved by moving food safety from a mostly reactive approach to a connected…",
+   "topics": [
+    "food_safety"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Banana supply recovers in Australia after cyclones and cold weather",
+   "link": "https://www.freshplaza.com/article/9900778/banana-supply-recovers-in-australia-after-cyclones-and-cold-weather/",
+   "date": "2026-12-09",
+   "summary": "Australia's banana sector experienced supply disruptions, rising freight costs, and changes in retail sourcing throughout 2026. Tropical Cyclone Narelle affected Darwin-area growers in March, following damage from Cyclone Fina in November 2025. Cyclone-related damage also disrupted supplies in Carnarvon,…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
   {
    "title": "El Niño rains push up imported dragon fruit pricing",
    "link": "https://www.freshplaza.com/north-america/article/9900286/el-nino-rains-push-up-imported-dragon-fruit-pricing/",
