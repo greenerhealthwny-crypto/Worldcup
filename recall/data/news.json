@@ -1,13 +1,83 @@
 {
- "updated": "2026-12-10T03:17:43+00:00",
+ "updated": "2026-12-11T05:57:48+00:00",
  "sources": [
   {
    "name": "FreshPlaza",
    "ok": true,
-   "count": 4
+   "count": 7
   }
  ],
  "articles": [
+  {
+   "title": "Virus reduces citrus canker lesions by up to 60% in Brazilian trials",
+   "link": "https://www.freshplaza.com/north-america/article/9901249/virus-reduces-citrus-canker-lesions-by-up-to-60-in-brazilian-trials/",
+   "date": "2026-12-10",
+   "summary": "Researchers have identified a bacteriophage capable of controlling citrus canker, a bacterial disease affecting orange, lemon, and tangerine crops. Greenhouse trials showed that orange trees treated with bacteriophage P27 developed up to 60% fewer lesions than untreated plants. The study, published in…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "U.S. tomato prices climb as avocado, cucumber, and strawberry prices fall",
+   "link": "https://www.freshplaza.com/north-america/article/9901319/u-s-tomato-prices-climb-as-avocado-cucumber-and-strawberry-prices-fall/",
+   "date": "2026-12-10",
+   "summary": "The North American fresh produce market is showing mixed price movements, with limited tomato and asparagus supplies supporting prices for certain sizes. Mexican avocado, cucumber, and strawberry prices have declined, while Peruvian blueberry prices remain stable. AsparagusPeruvian asparagus imports through…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Winter vegetable prices surge in Bangladesh despite ample supply",
+   "link": "https://www.freshplaza.com/article/9901283/winter-vegetable-prices-surge-in-bangladesh-despite-ample-supply/",
+   "date": "2026-12-10",
+   "summary": "Retail vegetable prices in Dhaka have increased by Tk 20 to Tk 50 (US$0.16 to US$0.40) per kg over the past two weeks despite ample supplies during the peak winter season. Prices for some vegetables have doubled compared with December last year. Country beans and eggplants are retailing at Tk 100 to Tk…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "El Niño heat damages strawberry and winter vegetable crops in Vietnam",
+   "link": "https://www.freshplaza.com/article/9901300/el-nino-heat-damages-strawberry-and-winter-vegetable-crops-in-vietnam/",
+   "date": "2026-12-10",
+   "summary": "Prolonged heat linked to El Niño has affected strawberry and winter vegetable cultivation in northern Vietnam, increasing disease and pest pressure and reducing yields. In Mai Son and Moc Chau, Son La Province, high temperatures and rainfall during planting caused fungal diseases and plant mortality.…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Vietnam set to overtake Thailand with US$4.8 billion in durian exports",
+   "link": "https://www.freshplaza.com/article/9901308/vietnam-set-to-overtake-thailand-with-us-4-8-billion-in-durian-exports/",
+   "date": "2026-12-10",
+   "summary": "Vietnam's durian exports are expected to reach about US$4.8 billion in 2026, according to Dang Phuc Nguyen, secretary general of the Vietnam Fruit and Vegetable Association (VINAFRUIT). Vietnam Customs data show that durian exports approached US$4 billion as of October, up 19.5% year-on-year. Exports to…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Rain threatens to cut potato yields by 15% to 25% in Brazil's Guarapuava",
+   "link": "https://www.freshplaza.com/article/9901312/rain-threatens-to-cut-potato-yields-by-15-to-25-in-brazil-s-guarapuava/",
+   "date": "2026-12-10",
+   "summary": "Excessive rainfall has disrupted planting operations for the 2026/27 rainy-season potato crop in Guarapuava, Paraná, Brazil. According to sources consulted by Hortifrúti/Cepea, some growers completed planting during periods of dry weather, while others remain behind schedule due to operational capacity…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Mallorca potato growers to receive US$813,922 in storm damage aid",
+   "link": "https://www.freshplaza.com/article/9901467/mallorca-potato-growers-to-receive-us-813-922-in-storm-damage-aid/",
+   "date": "2026-12-10",
+   "summary": "The Balearic Government has announced €750,000 in emergency aid for Mallorca potato growers affected by strong winds and heavy rainfall between February and April 2026. The scheme targets growers who received crop insurance compensation but continue to face financial losses due to policy restrictions and…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
   {
    "title": "Flooding threatens Ecuador's banana and pineapple exports",
    "link": "https://www.freshplaza.com/north-america/article/9900506/flooding-threatens-ecuador-s-banana-and-pineapple-exports/",
