@@ -1,13 +1,44 @@
 {
- "updated": "2026-12-11T05:57:48+00:00",
+ "updated": "2026-12-12T05:57:23+00:00",
  "sources": [
   {
    "name": "FreshPlaza",
    "ok": true,
-   "count": 7
+   "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "Murcia draws on 25 years of temperature records to predict frost risk for fruit trees",
+   "link": "https://www.freshplaza.com/article/9901667/murcia-draws-on-25-years-of-temperature-records-to-predict-frost-risk-for-fruit-trees/",
+   "date": "2026-12-11",
+   "summary": "On Thursday, December 11, the Murcia Institute for Agricultural and Environmental Research and Development (Imida) presented its work on reducing frost damage to fruit trees in the Region of Murcia to the European Committee of the Regions in Brussels. Imida Director Andrés Antonio Martínez Bastida…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Water restrictions threaten crop irrigation in South Africa's Western Cape",
+   "link": "https://www.freshplaza.com/article/9901719/water-restrictions-threaten-crop-irrigation-in-south-africa-s-western-cape/",
+   "date": "2026-12-11",
+   "summary": "Declining dam levels have prompted water restrictions across South Africa's Western Cape from 1 December, raising concerns over irrigation availability during the growing season. Level 2 restrictions remain in force in Greater Knysna, while Breede Valley introduced level 1 restrictions in November,…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Labour shortages hamper hail damage recovery in South Korea's citrus orchards",
+   "link": "https://www.freshplaza.com/article/9901736/labour-shortages-hamper-hail-damage-recovery-in-south-korea-s-citrus-orchards/",
+   "date": "2026-12-11",
+   "summary": "Citrus growers in Jeju, South Korea, are removing hail-damaged fruit during the harvest season to prevent further crop losses, while labour shortages are hampering recovery efforts. On December 11, Jeju Provincial Council Chair Song Young-hoon, council members, and about 50 council staff members…",
+   "topics": [
+    "shortage",
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
   {
    "title": "Virus reduces citrus canker lesions by up to 60% in Brazilian trials",
    "link": "https://www.freshplaza.com/north-america/article/9901249/virus-reduces-citrus-canker-lesions-by-up-to-60-in-brazilian-trials/",

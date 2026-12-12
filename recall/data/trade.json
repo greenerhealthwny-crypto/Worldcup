@@ -1,6 +1,6 @@
 {
  "_about": "US trade in Caribbean produce from the US Census Bureau International Trade API. Values in US$ (general imports, total exports). Built by recall/tools/trade_stats.py.",
- "built": "2026-12-11T05:59:06+00:00",
+ "built": "2026-12-12T05:58:21+00:00",
  "source": {
   "api": "https://api.census.gov/data/timeseries/intltrade/",
   "tradestats_express": "https://www.trade.gov/tradestats-express-national-and-state-trade-data",

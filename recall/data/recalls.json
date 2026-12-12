@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:57:48+00:00",
+ "updated": "2026-12-12T05:57:23+00:00",
  "sources": [
   {
    "name": "FDA enforcement reports (openFDA)",
@@ -24,6 +24,72 @@
   }
  ],
  "recalls": [
+  {
+   "id": "fdarss-hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-becau",
+   "source": "FDA",
+   "title": "HANSCOMB & MARRA INC. DBA SAN FRANCISCO HERB COMPANY RECALLS YELLOW DOCK ROOT BECAUSE OF POSSIBLE HEALTH RISK",
+   "product": "HANSCOMB & MARRA INC. DBA SAN FRANCISCO HERB COMPANY RECALLS YELLOW DOCK ROOT BECAUSE OF POSSIBLE HEALTH RISK Hanscomb & Marra Inc. DBA San Francisco Herb Company of San Francisco, California is recalling 226 one-pound packages of Yellow Dock Root, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or e",
+   "reason": "HANSCOMB & MARRA INC. DBA SAN FRANCISCO HERB COMPANY RECALLS YELLOW DOCK ROOT BECAUSE OF POSSIBLE HEALTH RISK Hanscomb & Marra Inc. DBA San Francisco Herb Company of San Francisco, California is recalling 226 one-pound packages of Yellow Dock Root, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or e",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "CA"
+   ],
+   "date": "2026-12-11",
+   "reported": "2026-12-11",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
+   "hazards": [
+    "salmonella"
+   ],
+   "hazard": "salmonella",
+   "food": "seafood"
+  },
+  {
+   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "source": "FDA",
+   "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED TARANKA WITH CAVIAR”",
+   "product": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED TARANKA WITH CAVIAR” Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic pa",
+   "reason": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED TARANKA WITH CAVIAR” Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic pa",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-12-09",
+   "reported": "2026-12-09",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "hazards": [
+    "foreign_material"
+   ],
+   "hazard": "foreign_material",
+   "food": null
+  },
+  {
+   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "source": "FDA",
+   "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED GOBY”",
+   "product": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED GOBY” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a productio",
+   "reason": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED GOBY” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a productio",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-12-09",
+   "reported": "2026-12-09",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "hazards": [
+    "foreign_material"
+   ],
+   "hazard": "foreign_material",
+   "food": null
+  },
   {
    "id": "fdarss-sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-",
    "source": "FDA",
@@ -2351,51 +2417,6 @@
    "food": "seafood"
   },
   {
-   "id": "fdarss-family-farmstead-dairy-announces-recall-all-cheddar-cheese-products-because-poss",
-   "source": "FDA",
-   "title": "Family Farmstead Dairy Announces Recall of All Cheddar Cheese Products Because of Possible Health Risk",
-   "product": "Family Farmstead Dairy Announces Recall of All Cheddar Cheese Products Because of Possible Health Risk Worcester, New York – Family Farmstead Dairy is recalling all cheddar cheese products because it has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened",
-   "reason": "Family Farmstead Dairy Announces Recall of All Cheddar Cheese Products Because of Possible Health Risk Worcester, New York – Family Farmstead Dairy is recalling all cheddar cheese products because it has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "NY"
-   ],
-   "date": "2026-11-10",
-   "reported": "2026-11-10",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/family-farmstead-dairy-announces-recall-all-cheddar-cheese-products-because-possible-health-risk",
-   "hazards": [
-    "listeria"
-   ],
-   "hazard": "listeria",
-   "food": "dairy"
-  },
-  {
-   "id": "fdarss-fresh-ready-foods-llc-recalls-fresh-you-brand-sausage-egg-cheese-biscuit-sandwic",
-   "source": "FDA",
-   "title": "Fresh & Ready Foods LLC Recalls Fresh To You Brand Sausage, Egg & Cheese Biscuit Sandwich Due to Possible Health Risk",
-   "product": "Fresh & Ready Foods LLC Recalls Fresh To You Brand Sausage, Egg & Cheese Biscuit Sandwich Due to Possible Health Risk November 7, 2026, Fresh & Ready Foods LLC of Renton, WA is recalling 2,414 of Fresh To You Sausage, Egg & Cheese Biscuit Sandwiches (4.6 oz) because it has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young childr",
-   "reason": "Fresh & Ready Foods LLC Recalls Fresh To You Brand Sausage, Egg & Cheese Biscuit Sandwich Due to Possible Health Risk November 7, 2026, Fresh & Ready Foods LLC of Renton, WA is recalling 2,414 of Fresh To You Sausage, Egg & Cheese Biscuit Sandwiches (4.6 oz) because it has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young childr",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "WA"
-   ],
-   "date": "2026-11-08",
-   "reported": "2026-11-08",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-recalls-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-due-possible",
-   "hazards": [
-    "listeria",
-    "allergen"
-   ],
-   "hazard": "listeria",
-   "food": "beef"
-  },
-  {
    "id": "fda-H-0184-2027",
    "source": "FDA",
    "title": "Gluten Free Truly AIP Rustic Bread Mix, 14 oz",
@@ -2737,28 +2758,6 @@
    ],
    "hazard": "insanitary",
    "food": null
-  },
-  {
-   "id": "fdarss-snack-right-super-foods-inc-dba-brads-raw-chips-recalls-brads-crunchy-kale-veggi",
-   "source": "FDA",
-   "title": "Snack Right Super Foods, Inc. dba Brad's Raw Chips Recalls Brad's Crunchy Kale & Veggie Chips Due to Potential Thallium Contamination",
-   "product": "Snack Right Super Foods, Inc. dba Brad's Raw Chips Recalls Brad's Crunchy Kale & Veggie Chips Due to Potential Thallium Contamination Coral Gables, FL - Snack Right Super Foods, Inc., doing business as Brad's Raw Chips, is recalling certain Brad's Plant Based Crunchy Kale (2 oz) and Brad's Veggie Chips Kale (3 oz) products because they may contain thallium.",
-   "reason": "Snack Right Super Foods, Inc. dba Brad's Raw Chips Recalls Brad's Crunchy Kale & Veggie Chips Due to Potential Thallium Contamination Coral Gables, FL - Snack Right Super Foods, Inc., doing business as Brad's Raw Chips, is recalling certain Brad's Plant Based Crunchy Kale (2 oz) and Brad's Veggie Chips Kale (3 oz) products because they may contain thallium.",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "FL"
-   ],
-   "date": "2026-11-02",
-   "reported": "2026-11-02",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/snack-right-super-foods-inc-dba-brads-raw-chips-recalls-brads-crunchy-kale-veggie-chips-due",
-   "hazards": [
-    "heavy_metal"
-   ],
-   "hazard": "heavy_metal",
-   "food": "leafy_greens"
   },
   {
    "id": "fda-H-0130-2027",
