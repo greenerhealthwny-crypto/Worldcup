@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-14T03:50:59+00:00",
+ "updated": "2026-12-15T10:09:08+00:00",
  "sources": [
   {
    "name": "FDA enforcement reports (openFDA)",
    "ok": true,
-   "count": 359
+   "count": 367
   },
   {
    "name": "FDA recall announcements (RSS)",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 401: Unauthorized"
   },
   {
    "name": "USDA FSIS recalls",
@@ -89,6 +90,235 @@
    ],
    "hazard": "foreign_material",
    "food": null
+  },
+  {
+   "id": "fda-H-0239-2027",
+   "source": "FDA",
+   "title": "Fresh Location Edible Peanut Butter Cookie Dough Bites, 4",
+   "product": "Fresh Location Edible Peanut Butter Cookie Dough Bites, 4.75 oz cup UPC 850036694694",
+   "reason": "Foreign object: potential metal shavings",
+   "firm": "The H.T. Hackney Company",
+   "classification": "Class II",
+   "status": "Ongoing",
+   "distribution": "MI, IL, KY, MO",
+   "states": [
+    "IL",
+    "IN",
+    "KY",
+    "MI",
+    "MO"
+   ],
+   "date": "2026-11-17",
+   "reported": "2026-12-09",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "foreign_material"
+   ],
+   "hazard": "foreign_material",
+   "food": "peanuts"
+  },
+  {
+   "id": "fda-H-0247-2027",
+   "source": "FDA",
+   "title": "Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 count case of 6",
+   "product": "Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 count case of 6.25 oz. individually wrapped sandwiches, Net Wt. 9.38 LB, Item #: 7093747, UPC: 1024683900379, Keep Frozen / Perishable, MFG By: SK Food Group Groveport, OH 43125, distributed for institutional/foodservice use only",
+   "reason": "Product contains biscuits that were recalled by the supplier due to potential Listeria monocytogenes contamination",
+   "firm": "SK Food Group",
+   "classification": "Class I",
+   "status": "Ongoing",
+   "distribution": "One distributor in VA",
+   "states": [
+    "AZ",
+    "VA"
+   ],
+   "date": "2026-11-11",
+   "reported": "2026-12-09",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "listeria"
+   ],
+   "hazard": "listeria",
+   "food": "beef"
+  },
+  {
+   "id": "fda-H-0249-2027",
+   "source": "FDA",
+   "title": "Van Lang Foods Bacon, Egg and Cheese Biscuit Sandwich 4",
+   "product": "Van Lang Foods Bacon, Egg and Cheese Biscuit Sandwich 4.5 oz., item number #332203, 50 count case, GTIN 00813945024945. Packaged in trays with clear plastic bags; five trays per case, ten sandwiches per tray, 50 sandwiches total per case.",
+   "reason": "Potential listeria monocytogenes contamination",
+   "firm": "Van-Lang Enterprises, Inc.",
+   "classification": "Class II",
+   "status": "Ongoing",
+   "distribution": "IL",
+   "states": [
+    "IL"
+   ],
+   "date": "2026-11-18",
+   "reported": "2026-12-09",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "listeria"
+   ],
+   "hazard": "listeria",
+   "food": "beef"
+  },
+  {
+   "id": "fda-H-0242-2027",
+   "source": "FDA",
+   "title": "Simplot Simple Goodness Whole Edamame, frozen",
+   "product": "Simplot Simple Goodness Whole Edamame, frozen, Net Wt. 40 oz (2.5 lb) 1.13kg, in a poly bag with UPC: 071179003239, Distributed by J.R. Simplot Company Boise, ID 83707, Product of China; packed 6/2.5 lb bags per 15 lb case with SKU: 10071179003236 for institutional/food service distribution only (not for retail sale)",
+   "reason": "Product contains pesticide residues above tolerance levels (Chlorfenapyr and Lufenuron)",
+   "firm": "SIMPLOT GLOBAL FOOD LLC",
+   "classification": "Class III",
+   "status": "Ongoing",
+   "distribution": "27 distributors in AL, FL, GA, NC, OK, SC, TN, and TX",
+   "states": [
+    "AL",
+    "FL",
+    "GA",
+    "ID",
+    "NC",
+    "OK",
+    "SC",
+    "TN",
+    "TX"
+   ],
+   "date": "2026-11-13",
+   "reported": "2026-12-09",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "insanitary"
+   ],
+   "hazard": "insanitary",
+   "food": "supplements"
+  },
+  {
+   "id": "fda-H-0262-2027",
+   "source": "FDA",
+   "title": "a",
+   "product": "a.) FAMILY FARMSTEAD brand RAW CHEDDAR; MILD; AGED 3+ MONTHS; A2/A2: EASIER TO DIGEST; 100% GRASS FED; 8oz. (226g); INGREDIENTS: UNPASTEURIZED MILK*, SALT, CULTURES, AND ENZYMES. *NEVER HEATED OVER 103Fo; Family Farmstead Dairy, LLC 1644 County Highway 39 Worcester, NY 12197; Plant #36-1441 b.) FAMILY FARMSTEAD brand RAW SHARP CHEDDAR; AGED 9+ MONTHS; A2/A2; EASIER TO DIGEST; 100% GRASS FED; 8oz. (226g); INGREDIENTS: UNPASTEURIZED MILK*, SALT, CULTURES, AND ENZYMES. *NEVER HEATED OVER 103Fo; Family Farmstead Dairy, LLC 1644 County Highway 39 Worcester, NY 12197; Plant #36-1441",
+   "reason": "Product may be contaminated with Listeria monocytogenes.",
+   "firm": "Family Farmstead Dairy, LLC",
+   "classification": "Class II",
+   "status": "Completed",
+   "distribution": "NY, NJ, VT, NH, MA, PA, RI, CT, DE, VA, WV, and TN",
+   "states": [
+    "CT",
+    "DE",
+    "MA",
+    "NH",
+    "NJ",
+    "NY",
+    "PA",
+    "RI",
+    "TN",
+    "VA",
+    "VT",
+    "WV"
+   ],
+   "date": "2026-11-10",
+   "reported": "2026-12-09",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "listeria"
+   ],
+   "hazard": "listeria",
+   "food": "dairy"
+  },
+  {
+   "id": "fda-N/A",
+   "source": "FDA",
+   "title": "United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout powder 390 gm, Fruit Smoothie, UPC 72…",
+   "product": "United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout powder 390 gm, Fruit Smoothie, UPC 725272730843",
+   "reason": "Product contains 1,4-dimethylamylamine, or DMAA, not listed on the product label",
+   "firm": "Advanced Nutritional Supplements LLC",
+   "classification": "Not Yet Classified",
+   "status": "Ongoing",
+   "distribution": "Nationwide via internet sales. Products were also sold via their retail store.",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-11-24",
+   "reported": "2026-12-09",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "other"
+   ],
+   "hazard": "other",
+   "food": "infant"
+  },
+  {
+   "id": "fda-H-0259-2027",
+   "source": "FDA",
+   "title": "120/2",
+   "product": "120/2.5 OZ SYS RDY SPLT BTRMLK BISC Baker's Source (Sysco) SYSCO READY SPLIT BUTTERMILK BISCUIT 144/2.25 OZ CON RS CLSC SIMP SPLT BIS Conestoga (CHG) CONESTOGA REDUCED SODIUM CLASSIC SIMPLE SPLIT BISCUIT 144/2.25 OZ EL FRMS S SPLT BKD BISC Ellington Farms (BEK) ELLINGTON FARMS SIMPLE SPLIT BISCUIT 144/2.4 OZ SYS BKRSC RDY SPLT WFL BISC Baker's Source (Sysco) SYSCO BAKER'S SOURCE READY SPLIT WAFFLE BISCUIT 90/3.0 OZ GH SIMP SPLIT BM BISC Golden Harvest GOLDEN HARVEST SIMPLE SPLIT BUTTERMILK BISCUIT 144/2.25 OZ GH SS BM BKD BISC Golden Harvest GOLDEN HARVEST SIMPLE SPLIT BUTTERMILK PREPAKED BISC",
+   "reason": "Potential to be contaminated with Listeria monocytogenes",
+   "firm": "Pioneer Frozen Foods, LLC",
+   "classification": "Class I",
+   "status": "Ongoing",
+   "distribution": "FL, TN, GA",
+   "states": [
+    "FL",
+    "GA",
+    "TN",
+    "TX"
+   ],
+   "date": "2026-11-03",
+   "reported": "2026-12-09",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "listeria"
+   ],
+   "hazard": "listeria",
+   "food": "dairy"
+  },
+  {
+   "id": "fda-H-0248-2027",
+   "source": "FDA",
+   "title": "Roasted Garlic Pesto ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Roasted Garlic, Canola …",
+   "product": "Roasted Garlic Pesto ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Roasted Garlic, Canola Oil, Parmesan Cheese (pasteurized part skim cows' milk, cheese culture, salt, enzymes), Garlic, Water, Parsley, Salt, Sugar, Spices, Xanthan Gum, Nisin. Allergen Alert: Contains Milk NET WT. 30 OZ Mfg by Armanino Foods of Distinction, Inc., Hayward, CA 94544 UPC: 041622018073 Basil Pesto with Nuts ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Basil, Water, Olive Oil, Canola Oil, Parmesan Cheese (pasteurized part-skim cows, milk, cheese cultures, salt, enzymes), Garl",
+   "reason": "Undeclared tree nuts (pine nuts).",
+   "firm": "Armanino Foods of Distinction, Inc.",
+   "classification": "Class I",
+   "status": "Ongoing",
+   "distribution": "Domestic: CA, IL, TX. Foreign: Not applicable.",
+   "states": [
+    "CA",
+    "IL",
+    "TX"
+   ],
+   "date": "2026-11-06",
+   "reported": "2026-12-09",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "dairy"
+  },
+  {
+   "id": "fda-H-0246-2027",
+   "source": "FDA",
+   "title": "Sausage, Egg and Cheese Biscuit, Item 97007, 24 - 6",
+   "product": "Sausage, Egg and Cheese Biscuit, Item 97007, 24 - 6.25 oz portions, Net Wt. 9.38 lbs. Keep Frozen. For Institutional Use Only. UPC 10722652970070. Packed by: Buddy's Kitchen, Inc. Burnsville, MN 55337.",
+   "reason": "Potential Listeria monocytogenes contamination.",
+   "firm": "Buddy's Kitchen Inc",
+   "classification": "Class I",
+   "status": "Ongoing",
+   "distribution": "ME",
+   "states": [
+    "ME",
+    "MN"
+   ],
+   "date": "2026-11-11",
+   "reported": "2026-12-09",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "hazards": [
+    "listeria"
+   ],
+   "hazard": "listeria",
+   "food": "beef"
   },
   {
    "id": "fdarss-sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-",
@@ -984,6 +1214,28 @@
    "food": "tree_nuts"
   },
   {
+   "id": "fdarss-advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black",
+   "source": "FDA",
+   "title": "Advanced Nutritional Supplements LLC Issues Nationwide Recall of PRE-FORMANCE BLACK Due to Undeclared DMAA",
+   "product": "Advanced Nutritional Supplements LLC Issues Nationwide Recall of PRE-FORMANCE BLACK Due to Undeclared DMAA Advanced Nutritional Supplements LLC of Harrisburg, PA is recalling all lots and flavors of United Nutra PRE-FORMANCE BLACK, a powdered pre-workout dietary supplement, to the consumer level. Laboratory testing conducted by the U.S. Food and Drug Administration (FDA)",
+   "reason": "Advanced Nutritional Supplements LLC Issues Nationwide Recall of PRE-FORMANCE BLACK Due to Undeclared DMAA Advanced Nutritional Supplements LLC of Harrisburg, PA is recalling all lots and flavors of United Nutra PRE-FORMANCE BLACK, a powdered pre-workout dietary supplement, to the consumer level. Laboratory testing conducted by the U.S. Food and Drug Administration (FDA)",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-11-25",
+   "reported": "2026-11-25",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa",
+   "hazards": [
+    "labeling"
+   ],
+   "hazard": "labeling",
+   "food": "spices"
+  },
+  {
    "id": "fda-H-0218-2027",
    "source": "FDA",
    "title": "Smith Teamaker Wellness Tea Assortment",
@@ -1529,28 +1781,6 @@
    "food": "peppers"
   },
   {
-   "id": "fdarss-advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black",
-   "source": "FDA",
-   "title": "Advanced Nutritional Supplements LLC Issues Nationwide Recall of PRE-FORMANCE BLACK Due to Undeclared DMAA",
-   "product": "Advanced Nutritional Supplements LLC Issues Nationwide Recall of PRE-FORMANCE BLACK Due to Undeclared DMAA Advanced Nutritional Supplements LLC of Harrisburg, PA is recalling all lots and flavors of United Nutra PRE-FORMANCE BLACK, a powdered pre-workout dietary supplement, to the consumer level. Laboratory testing conducted by the U.S. Food and Drug Administration (FDA)",
-   "reason": "Advanced Nutritional Supplements LLC Issues Nationwide Recall of PRE-FORMANCE BLACK Due to Undeclared DMAA Advanced Nutritional Supplements LLC of Harrisburg, PA is recalling all lots and flavors of United Nutra PRE-FORMANCE BLACK, a powdered pre-workout dietary supplement, to the consumer level. Laboratory testing conducted by the U.S. Food and Drug Administration (FDA)",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "ALL"
-   ],
-   "date": "2026-11-25",
-   "reported": "2026-11-25",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa",
-   "hazards": [
-    "labeling"
-   ],
-   "hazard": "labeling",
-   "food": "spices"
-  },
-  {
    "id": "fdarss-prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-he",
    "source": "FDA",
    "title": "Prime Food Processing LLC Issues Safety Warning Regarding Uneviscerated “Dried Herring Fish”",
@@ -1616,6 +1846,28 @@
    ],
    "hazard": "listeria",
    "food": "beef"
+  },
+  {
+   "id": "fdarss-nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
+   "source": "FDA",
+   "title": "NUWATI HERBALS RECALLS TOXAWAY TEA BECAUSE OF POSSIBLE HEALTH RISK",
+   "product": "NUWATI HERBALS RECALLS TOXAWAY TEA BECAUSE OF POSSIBLE HEALTH RISK Nuwati Herbals of Trenton, Texas is recalling Nuwati Herbals brand Toxaway Tea, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems.",
+   "reason": "NUWATI HERBALS RECALLS TOXAWAY TEA BECAUSE OF POSSIBLE HEALTH RISK Nuwati Herbals of Trenton, Texas is recalling Nuwati Herbals brand Toxaway Tea, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems.",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "TX"
+   ],
+   "date": "2026-11-18",
+   "reported": "2026-11-18",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
+   "hazards": [
+    "salmonella"
+   ],
+   "hazard": "salmonella",
+   "food": "seafood"
   },
   {
    "id": "fda-H-0203-2027",
@@ -1875,28 +2127,6 @@
    ],
    "hazard": "salmonella",
    "food": "sprouts"
-  },
-  {
-   "id": "fdarss-nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
-   "source": "FDA",
-   "title": "NUWATI HERBALS RECALLS TOXAWAY TEA BECAUSE OF POSSIBLE HEALTH RISK",
-   "product": "NUWATI HERBALS RECALLS TOXAWAY TEA BECAUSE OF POSSIBLE HEALTH RISK Nuwati Herbals of Trenton, Texas is recalling Nuwati Herbals brand Toxaway Tea, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems.",
-   "reason": "NUWATI HERBALS RECALLS TOXAWAY TEA BECAUSE OF POSSIBLE HEALTH RISK Nuwati Herbals of Trenton, Texas is recalling Nuwati Herbals brand Toxaway Tea, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems.",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "TX"
-   ],
-   "date": "2026-11-18",
-   "reported": "2026-11-18",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
-   "hazards": [
-    "salmonella"
-   ],
-   "hazard": "salmonella",
-   "food": "seafood"
   },
   {
    "id": "fdarss-larbi-inc-recalls-yellow-dock-root-because-possible-health-risk",
@@ -2253,7 +2483,7 @@
    "reason": "Undeclared Sesame",
    "firm": "WinCo Foods LLC",
    "classification": "Class I",
-   "status": "Ongoing",
+   "status": "Terminated",
    "distribution": "Distributed in CA, ID, MT, NV, OR, UT, and WA.",
    "states": [
     "CA",
@@ -5335,7 +5565,7 @@
    "reason": "Contamination with Listeria monocytogenes",
    "firm": "GIAS FOOD INC.",
    "classification": "Class I",
-   "status": "Ongoing",
+   "status": "Terminated",
    "distribution": "Retail locations nationwide",
    "states": [
     "ALL"
@@ -6190,7 +6420,7 @@
    "reason": "Contamination with Listeria monocytogenes",
    "firm": "GIAS FOOD INC.",
    "classification": "Class I",
-   "status": "Ongoing",
+   "status": "Terminated",
    "distribution": "Walmart DCs and retail locations nationwide.",
    "states": [
     "ALL"
@@ -6347,7 +6577,7 @@
    "reason": "Product may contain foreign material: small stones and other hard objects.",
    "firm": "WWF Operating Company",
    "classification": "Class II",
-   "status": "Ongoing",
+   "status": "Completed",
    "distribution": "Product was distributed nationwide.",
    "states": [
     "ALL"
@@ -7975,7 +8205,7 @@
    "reason": "Potential Salmonella contamination",
    "firm": "FOODS ALIVE INC.",
    "classification": "Class I",
-   "status": "Ongoing",
+   "status": "Completed",
    "distribution": "Nationwide US and UAE. The recalled organic moringa leaf powder was distributed nationwide in retail stores and through online sellers including but not limited to www.foodsalive.com.",
    "states": [
     "ALL"
@@ -8627,67 +8857,6 @@
    ],
    "hazard": "foreign_material",
    "food": "grains"
-  },
-  {
-   "id": "fda-N/A",
-   "source": "FDA",
-   "title": "Food to Live Organic SuperGrass Powder",
-   "product": "Food to Live Organic SuperGrass Powder; 6 oz, 12 oz, 1 lb, 4 lb",
-   "reason": "Contaminated with Salmonella",
-   "firm": "Lexunder Inc",
-   "classification": "Class I",
-   "status": "Ongoing",
-   "distribution": "AK, AR, AZ, CA, CO, CT, DE, FL, GA, HI, IA, IL, IN, KY, LA, MA, MD, MI, MN, MO, MS, NC, NE, NH, NJ, NV, NY, OH, OK, OR, PA, RI, SC, TN, TX, UT, VA, VI, WA, WI, WV, and U.S. Virgin Islands.",
-   "states": [
-    "AK",
-    "AR",
-    "AZ",
-    "CA",
-    "CO",
-    "CT",
-    "DE",
-    "FL",
-    "GA",
-    "HI",
-    "IA",
-    "IL",
-    "IN",
-    "KY",
-    "LA",
-    "MA",
-    "MD",
-    "MI",
-    "MN",
-    "MO",
-    "MS",
-    "NC",
-    "NE",
-    "NH",
-    "NJ",
-    "NV",
-    "NY",
-    "OH",
-    "OK",
-    "OR",
-    "PA",
-    "RI",
-    "SC",
-    "TN",
-    "TX",
-    "UT",
-    "VA",
-    "WA",
-    "WI",
-    "WV"
-   ],
-   "date": "2026-08-07",
-   "reported": "2026-09-09",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-   "hazards": [
-    "salmonella"
-   ],
-   "hazard": "salmonella",
-   "food": "spices"
   },
   {
    "id": "fda-H-1309-2026",

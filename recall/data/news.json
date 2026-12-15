@@ -1,13 +1,53 @@
 {
- "updated": "2026-12-14T03:50:59+00:00",
+ "updated": "2026-12-15T10:09:08+00:00",
  "sources": [
   {
    "name": "FreshPlaza",
    "ok": true,
-   "count": 3
+   "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "Brazil faces 2027 apple season with good prospects despite El Niño",
+   "link": "https://www.freshplaza.com/north-america/article/9902090/brazil-faces-2027-apple-season-with-good-prospects-despite-el-nino/",
+   "date": "2026-12-14",
+   "summary": "After reaching a historic production record in 2026, Brazil's apple sector is expecting a smaller harvest in 2027, though the commercial outlook remains positive. Investments made in recent years, the modernization of orchards, and the expansion of the acreage could allow the country to more than double…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "El Niño rains put pressure on Ecuador's banana export season",
+   "link": "https://www.freshplaza.com/north-america/article/9902085/el-nino-rains-put-pressure-on-ecuador-s-banana-export-season/",
+   "date": "2026-12-14",
+   "summary": "The heavy rainfall linked to the El Niño phenomenon is taking a toll on the quality and productivity of Ecuadorian bananas. On top of the damage caused by waterlogging in the plantations, the sector is also dealing with logistical disruptions and rising operating costs, all while exporters are in the…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Berlin avocado conference to focus on avocado supply cycles and El Niño",
+   "link": "https://www.freshplaza.com/north-america/article/9902387/berlin-avocado-conference-to-focus-on-avocado-supply-cycles-and-el-nino/",
+   "date": "2026-12-14",
+   "summary": "The World Avocado Organisation (WAO) has opened registration for its annual Berlin conference, taking place on February 2, 2027, at the InterContinental Berlin ahead of Fruit Logistica. Under the theme \"Weathering the Cycles Together,\" the event will address avocado supply forecasts, El Niño,…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Zon seeks to acquire part of Funghi's operations",
+   "link": "https://www.freshplaza.com/article/9901967/zon-seeks-to-acquire-part-of-funghi-s-operations/",
+   "date": "2026-12-14",
+   "summary": "Growers' cooperative Zon intends to take over part of the business operations of the Funghi cooperative. On 4 December, the companies submitted an application to the Netherlands Authority for Consumers and Markets for approval of the proposed takeover. Zon is a cooperative that markets vegetables on…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
   {
    "title": "Murcia draws on 25 years of temperature records to predict frost risk for fruit trees",
    "link": "https://www.freshplaza.com/article/9901667/murcia-draws-on-25-years-of-temperature-records-to-predict-frost-risk-for-fruit-trees/",
