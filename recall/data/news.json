@@ -1,13 +1,94 @@
 {
- "updated": "2026-12-16T05:59:44+00:00",
+ "updated": "2026-12-16T21:12:48+00:00",
  "sources": [
   {
    "name": "FreshPlaza",
    "ok": true,
-   "count": 10
+   "count": 8
   }
  ],
  "articles": [
+  {
+   "title": "Rainfall threatens over 10,500 hectares of farmland in Piura, including export crops",
+   "link": "https://www.freshplaza.com/north-america/article/9903045/rainfall-threatens-over-10-500-hectares-of-farmland-in-piura-including-export-crops/",
+   "date": "2026-12-16",
+   "summary": "Heavy rain and river flooding in Piura have damaged crops in the provinces of Sullana, Morropón, and Piura. Producers warn that losses could worsen if the rain continues. In Sullana's Cieneguillo Centro and Sur, floodwaters submerged lemon, banana, and other crops. In Morropón, the Corral de Enmedio…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Stronger rand threatens South African fruit export margins as U.S. tariffs rise",
+   "link": "https://www.freshplaza.com/north-america/article/9903163/stronger-rand-threatens-south-african-fruit-export-margins-as-u-s-tariffs-rise/",
+   "date": "2026-12-16",
+   "summary": "Washington's intention to remove South Africa from the African Growth and Opportunity Act (AGOA) from the start of 2027 could increase duties on some agricultural products from 12.5% to 15.9%. However, exchange rate movements could place greater pressure on fruit exporters' margins. Since April 2025, the…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "\"The medium crop has meant markets are undersupplied, and demand has remained strong all season\"",
+   "link": "https://www.freshplaza.com/north-america/article/9902739/the-medium-crop-has-meant-markets-are-undersupplied-and-demand-has-remained-strong-all-season/",
+   "date": "2026-12-16",
+   "summary": "Australian grower Koala Cherries grows cherries across three production regions in Victoria to extend the season from November until late January. The company is currently around halfway through the season, harvesting in Yarck. \"Cobram is our early production area; we commenced harvest there in…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Italian apple production edged down 1% from 2025",
+   "link": "https://www.freshplaza.com/north-america/article/9903037/italian-apple-production-edged-down-1-from-2025/",
+   "date": "2026-12-16",
+   "summary": "The Marketing Committee of the producer organizations affiliated with Assomela held its regular meeting in person on 9 December 2026. The meeting focused on analyzing the latest data on Italian and European apple production and stockpiles. It also provided an overview of the sector's prospects and the…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "California floods cause estimated US$756 million in agricultural losses",
+   "link": "https://www.freshplaza.com/north-america/article/9903151/california-floods-cause-estimated-us-756-million-in-agricultural-losses/",
+   "date": "2026-12-16",
+   "summary": "Farms on California's southern and central coast suffered major losses early this month after a storm flooded fields and washed away agricultural equipment and infrastructure. On the Oxnard Plain in Ventura County, berry and vegetable fields were inundated or buried in mud and debris after more than a…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Prolonged drought damages pineapple crops in Fiji",
+   "link": "https://www.freshplaza.com/article/9903129/prolonged-drought-damages-pineapple-crops-in-fiji/",
+   "date": "2026-12-16",
+   "summary": "Prolonged dry weather has stalled pineapple growth and caused crop losses in Votualevu, Nadi, Fiji, according to grower Sakaraia Tuva. Speaking at his farm on Monday, Tuva said the lack of rainfall had affected crop development. \"The pineapple produce is not growing at all because of the dry weather and…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Tunisian citrus harvest forecast down 13% due to water shortages",
+   "link": "https://www.freshplaza.com/article/9903166/tunisian-citrus-harvest-forecast-down-13-due-to-water-shortages/",
+   "date": "2026-12-16",
+   "summary": "Limited rainfall and irrigation disruptions have affected citrus yields and fruit quality in Tunisia, according to Bechir Aounallah, president of the local union of agriculture and fisheries of Beni Khaled. Speaking to Tunis Afrique Presse (TAP), Aounallah reported fruit damage in orchards across Menzel…",
+   "topics": [
+    "shortage",
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Pakistan-Bangladesh trade deal threatens Indian potato and onion exports",
+   "link": "https://www.freshplaza.com/article/9903172/pakistan-bangladesh-trade-deal-threatens-indian-potato-and-onion-exports/",
+   "date": "2026-12-16",
+   "summary": "A five-year trade agreement between Pakistan and Bangladesh could affect India's fresh produce exports, particularly potatoes and onions, as Bangladesh gains an alternative procurement channel. Bangladesh is a market for Indian fresh fruits and vegetables. However, experts say India's intermittent onion…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
   {
    "title": "Potato planting delayed in Larache as seed prices soar",
    "link": "https://www.freshplaza.com/north-america/article/9902874/potato-planting-delayed-in-larache-as-seed-prices-soar/",
