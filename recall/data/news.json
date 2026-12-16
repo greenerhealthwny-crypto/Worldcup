@@ -1,13 +1,113 @@
 {
- "updated": "2026-12-15T10:09:08+00:00",
+ "updated": "2026-12-16T05:59:44+00:00",
  "sources": [
   {
    "name": "FreshPlaza",
    "ok": true,
-   "count": 4
+   "count": 10
   }
  ],
  "articles": [
+  {
+   "title": "Potato planting delayed in Larache as seed prices soar",
+   "link": "https://www.freshplaza.com/north-america/article/9902874/potato-planting-delayed-in-larache-as-seed-prices-soar/",
+   "date": "2026-12-15",
+   "summary": "Potato planting in the Larache region of north-west Morocco is running late this season. Growers blame high seed prices, the after-effects of this year's floods and unpaid subsidies. Oussama Didouch, a potato grower at Zaairi Farm, explains the situation. Didouch says, \"Planting in the Larache region is…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "USDA declines Mexican avocado orchard inspections as pest detections rise 35.4%",
+   "link": "https://www.freshplaza.com/north-america/article/9902869/usda-declines-mexican-avocado-orchard-inspections-as-pest-detections-rise-35-4/",
+   "date": "2026-12-15",
+   "summary": "The U.S. Department of Agriculture (USDA) has declined a request from the California Avocado Commission (CAC) to conduct in-person inspections at avocado orchards in Mexico's Michoacán and Jalisco states, citing security concerns. Mexico intercepted 52 metric tons of avocados containing avocado seed…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "El Niño causes US$170 million in agricultural losses in the Philippines",
+   "link": "https://www.freshplaza.com/north-america/article/9902677/el-nino-causes-us-170-million-in-agricultural-losses-in-the-philippines/",
+   "date": "2026-12-15",
+   "summary": "The ongoing El Niño phenomenon has caused P10.92 billion (US$170.28 million) in agricultural damage and losses across the Philippines, according to the Department of Agriculture (DA). Across 16 regions, 353,857 farmers and fisherfolk have been affected, with damage recorded across 343,363 hectares of…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Slimmer Mexican guava supply following hail and lack of rain",
+   "link": "https://www.freshplaza.com/north-america/article/9902141/slimmer-mexican-guava-supply-following-hail-and-lack-of-rain/",
+   "date": "2026-12-15",
+   "summary": "The supply of guava from Mexico is tighter than this time last year. \"This year during the summer, there was not enough rain which is just part of the issue,\" says Alberto Diaz of Spring Valley Fruits. \"Another important part is in the Aguascalientes region, there was about 30 percent hail damage to…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "\"Blueberry shortages drive increased air freight shipments from Chile\"",
+   "link": "https://www.freshplaza.com/article/9902469/blueberry-shortages-drive-increased-air-freight-shipments-from-chile/",
+   "date": "2026-12-15",
+   "summary": "Blueberry imports are being severely affected by El Niño. \"We're receiving only about 60 per cent of the volume from Peru that we had expected,\" says Harm Valckx of Berry Packing Services in Venlo. \"Overall, Peruvian volumes are down by around 20 to 30 per cent, but the impact on Europe is greater…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Trade balance for Italian fruit and vegetables in deficit in the first three quarters of 2026",
+   "link": "https://www.freshplaza.com/article/9902559/trade-balance-for-italian-fruit-and-vegetables-in-deficit-in-the-first-three-quarters-of-2026/",
+   "date": "2026-12-15",
+   "summary": "ISTAT figures for the first nine months of 2026 reveal negative trends for Italy's trade balance in fresh fruit and vegetables: imports are growing at a faster rate than exports, resulting in a deficit of over 210 million euros. In terms of volume, the gap - which was already negative in the same period…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Mango yields decline by up to 50% in Australia's Darwin region",
+   "link": "https://www.freshplaza.com/article/9902651/mango-yields-decline-by-up-to-50-in-australia-s-darwin-region/",
+   "date": "2026-12-15",
+   "summary": "Mango growers in Australia's Northern Territory have faced reduced yields during the 2026 season following wet conditions, warm temperatures, and persistent moisture that delayed flowering across the Darwin region. According to Elders agronomist Callum Hutcheson, yields declined by as much as 50 per cent…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Carnarvon mango growers face near-total crop losses in Western Australia",
+   "link": "https://www.freshplaza.com/article/9902652/carnarvon-mango-growers-face-near-total-crop-losses-in-western-australia/",
+   "date": "2026-12-15",
+   "summary": "Mango growers in Western Australia's Gascoyne region are facing crop losses following heatwaves and cyclones. During the 2025/26 season, Carnarvon harvested 228,433 trays of mangoes, equivalent to more than 1,800 tons. Grower Garry Brown harvested 24,000 kilograms of Kensington Pride and R2E2 mangoes…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Integrated pest management reduces apple crop losses by 6% in Brazil",
+   "link": "https://www.freshplaza.com/article/9902673/integrated-pest-management-reduces-apple-crop-losses-by-6-in-brazil/",
+   "date": "2026-12-15",
+   "summary": "According to the Agricultural Research and Rural Extension Company of Santa Catarina (Epagri), integrated pest management (IPM) reduces apple crop losses by approximately 6%, equivalent to 2,100 kilograms of fruit per hectare. Introduced by Epagri in 2007, the system is now implemented across 29,333…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Gas shortages damage Iran's greenhouse tomato crops and drive up prices",
+   "link": "https://www.freshplaza.com/article/9902679/gas-shortages-damage-iran-s-greenhouse-tomato-crops-and-drive-up-prices/",
+   "date": "2026-12-15",
+   "summary": "Gas supply interruptions and reduced pressure are affecting greenhouse cultivation in Iran, with tomato crop losses reported in Isfahan, Tehran, and other provinces. According to local reports, disruptions to greenhouse heating systems have caused temperatures inside structures to drop, exposing tomato…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
   {
    "title": "Brazil faces 2027 apple season with good prospects despite El Niño",
    "link": "https://www.freshplaza.com/north-america/article/9902090/brazil-faces-2027-apple-season-with-good-prospects-despite-el-nino/",

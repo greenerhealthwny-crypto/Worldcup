@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:09:08+00:00",
+ "updated": "2026-12-16T05:59:44+00:00",
  "sources": [
   {
    "name": "FDA enforcement reports (openFDA)",
@@ -8,9 +8,8 @@
   },
   {
    "name": "FDA recall announcements (RSS)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 401: Unauthorized"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "USDA FSIS recalls",
@@ -25,6 +24,29 @@
   }
  ],
  "recalls": [
+  {
+   "id": "fdarss-rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
+   "source": "FDA",
+   "title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk",
+   "product": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk December 8, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because the bars contain undeclared milk. People who have a milk allergy or severe sensitivity to milk run the risk of a serious or life-t",
+   "reason": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk December 8, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because the bars contain undeclared milk. People who have a milk allergy or severe sensitivity to milk run the risk of a serious or life-t",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "CA"
+   ],
+   "date": "2026-12-14",
+   "reported": "2026-12-14",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "dairy"
+  },
   {
    "id": "fdarss-hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-becau",
    "source": "FDA",
@@ -46,50 +68,6 @@
    ],
    "hazard": "salmonella",
    "food": "seafood"
-  },
-  {
-   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "source": "FDA",
-   "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED GOBY”",
-   "product": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED GOBY” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a productio",
-   "reason": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED GOBY” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a productio",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "ALL"
-   ],
-   "date": "2026-12-09",
-   "reported": "2026-12-09",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "hazards": [
-    "foreign_material"
-   ],
-   "hazard": "foreign_material",
-   "food": null
-  },
-  {
-   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "source": "FDA",
-   "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED TARANKA WITH CAVIAR”",
-   "product": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED TARANKA WITH CAVIAR” Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic pa",
-   "reason": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED TARANKA WITH CAVIAR” Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic pa",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "ALL"
-   ],
-   "date": "2026-12-09",
-   "reported": "2026-12-09",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "hazards": [
-    "foreign_material"
-   ],
-   "hazard": "foreign_material",
-   "food": null
   },
   {
    "id": "fda-H-0239-2027",
@@ -321,6 +299,50 @@
    "food": "beef"
   },
   {
+   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "source": "FDA",
+   "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED GOBY”",
+   "product": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED GOBY” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a productio",
+   "reason": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED GOBY” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a productio",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-12-09",
+   "reported": "2026-12-09",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "hazards": [
+    "foreign_material"
+   ],
+   "hazard": "foreign_material",
+   "food": null
+  },
+  {
+   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "source": "FDA",
+   "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED TARANKA WITH CAVIAR”",
+   "product": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED TARANKA WITH CAVIAR” Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic pa",
+   "reason": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED TARANKA WITH CAVIAR” Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic pa",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-12-09",
+   "reported": "2026-12-09",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "hazards": [
+    "foreign_material"
+   ],
+   "hazard": "foreign_material",
+   "food": null
+  },
+  {
    "id": "fdarss-sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-",
    "source": "FDA",
    "title": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix due to Undeclared Peanut",
@@ -393,8 +415,8 @@
    "id": "fdarss-raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
    "source": "FDA",
    "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
-   "product": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning. Amanita muscaria, also known as fly agaric, contains muscimol, ibotenic",
-   "reason": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning. Amanita muscaria, also known as fly agaric, contains muscimol, ibotenic",
+   "product": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning. Amanita muscaria, also known as fly agaric, contains muscimol, iboteni",
+   "reason": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning. Amanita muscaria, also known as fly agaric, contains muscimol, iboteni",
    "firm": null,
    "classification": "Press release",
    "status": "Announced",
@@ -1172,32 +1194,11 @@
    "food": "dairy"
   },
   {
-   "id": "fdarss-kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allerge",
-   "source": "FDA",
-   "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
-   "product": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions",
-   "reason": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [],
-   "date": "2026-11-30",
-   "reported": "2026-11-30",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
-   "hazards": [
-    "allergen",
-    "labeling"
-   ],
-   "hazard": "allergen",
-   "food": "peanuts"
-  },
-  {
    "id": "fdarss-abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-al",
    "source": "FDA",
-   "title": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to undeclared allergen",
-   "product": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to undeclared allergen Abdallah Candies is voluntarily recalling a specific lot of Chocolate Fudge due to undeclared Walnut allergen. People who have an allergy or severe sensitivity to walnuts run the risk of serious or life-threatening allergic reaction if they consume this product.",
-   "reason": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to undeclared allergen Abdallah Candies is voluntarily recalling a specific lot of Chocolate Fudge due to undeclared Walnut allergen. People who have an allergy or severe sensitivity to walnuts run the risk of serious or life-threatening allergic reaction if they consume this product.",
+   "title": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to Undeclared Allergen",
+   "product": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to Undeclared Allergen Abdallah Candies is voluntarily recalling a specific lot of Chocolate Fudge due to undeclared Walnut allergen. People who have an allergy or severe sensitivity to walnuts run the risk of serious or life-threatening allergic reaction if they consume this product.",
+   "reason": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to Undeclared Allergen Abdallah Candies is voluntarily recalling a specific lot of Chocolate Fudge due to undeclared Walnut allergen. People who have an allergy or severe sensitivity to walnuts run the risk of serious or life-threatening allergic reaction if they consume this product.",
    "firm": null,
    "classification": "Press release",
    "status": "Announced",
@@ -1214,26 +1215,25 @@
    "food": "tree_nuts"
   },
   {
-   "id": "fdarss-advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black",
+   "id": "fdarss-kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allerge",
    "source": "FDA",
-   "title": "Advanced Nutritional Supplements LLC Issues Nationwide Recall of PRE-FORMANCE BLACK Due to Undeclared DMAA",
-   "product": "Advanced Nutritional Supplements LLC Issues Nationwide Recall of PRE-FORMANCE BLACK Due to Undeclared DMAA Advanced Nutritional Supplements LLC of Harrisburg, PA is recalling all lots and flavors of United Nutra PRE-FORMANCE BLACK, a powdered pre-workout dietary supplement, to the consumer level. Laboratory testing conducted by the U.S. Food and Drug Administration (FDA)",
-   "reason": "Advanced Nutritional Supplements LLC Issues Nationwide Recall of PRE-FORMANCE BLACK Due to Undeclared DMAA Advanced Nutritional Supplements LLC of Harrisburg, PA is recalling all lots and flavors of United Nutra PRE-FORMANCE BLACK, a powdered pre-workout dietary supplement, to the consumer level. Laboratory testing conducted by the U.S. Food and Drug Administration (FDA)",
+   "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
+   "product": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions",
+   "reason": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions",
    "firm": null,
    "classification": "Press release",
    "status": "Announced",
    "distribution": "",
-   "states": [
-    "ALL"
-   ],
-   "date": "2026-11-25",
-   "reported": "2026-11-25",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa",
+   "states": [],
+   "date": "2026-11-27",
+   "reported": "2026-11-27",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
    "hazards": [
+    "allergen",
     "labeling"
    ],
-   "hazard": "labeling",
-   "food": "spices"
+   "hazard": "allergen",
+   "food": "peanuts"
   },
   {
    "id": "fda-H-0218-2027",
@@ -1781,6 +1781,28 @@
    "food": "peppers"
   },
   {
+   "id": "fdarss-ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-p",
+   "source": "FDA",
+   "title": "OCPP, LLC. Voluntarily Removes OC Raw Freeze Dried Chicken Hearts from the Market Because of Potential Health Risk",
+   "product": "OCPP, LLC. Voluntarily Removes OC Raw Freeze Dried Chicken Hearts from the Market Because of Potential Health Risk OCPP, LLC of Corona, California is removing from the market 144 lbs. of Freeze Dried Chicken Hearts because it has the potential to be contaminated with Salmonella. Salmonella can affect animals eating the products and there is risk to humans from handling contaminated pet products",
+   "reason": "OCPP, LLC. Voluntarily Removes OC Raw Freeze Dried Chicken Hearts from the Market Because of Potential Health Risk OCPP, LLC of Corona, California is removing from the market 144 lbs. of Freeze Dried Chicken Hearts because it has the potential to be contaminated with Salmonella. Salmonella can affect animals eating the products and there is risk to humans from handling contaminated pet products",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "CA"
+   ],
+   "date": "2026-11-25",
+   "reported": "2026-11-25",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-potential-health-risk",
+   "hazards": [
+    "salmonella"
+   ],
+   "hazard": "salmonella",
+   "food": "poultry"
+  },
+  {
    "id": "fdarss-prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-he",
    "source": "FDA",
    "title": "Prime Food Processing LLC Issues Safety Warning Regarding Uneviscerated “Dried Herring Fish”",
@@ -1846,28 +1868,6 @@
    ],
    "hazard": "listeria",
    "food": "beef"
-  },
-  {
-   "id": "fdarss-nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
-   "source": "FDA",
-   "title": "NUWATI HERBALS RECALLS TOXAWAY TEA BECAUSE OF POSSIBLE HEALTH RISK",
-   "product": "NUWATI HERBALS RECALLS TOXAWAY TEA BECAUSE OF POSSIBLE HEALTH RISK Nuwati Herbals of Trenton, Texas is recalling Nuwati Herbals brand Toxaway Tea, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems.",
-   "reason": "NUWATI HERBALS RECALLS TOXAWAY TEA BECAUSE OF POSSIBLE HEALTH RISK Nuwati Herbals of Trenton, Texas is recalling Nuwati Herbals brand Toxaway Tea, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems.",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "TX"
-   ],
-   "date": "2026-11-18",
-   "reported": "2026-11-18",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
-   "hazards": [
-    "salmonella"
-   ],
-   "hazard": "salmonella",
-   "food": "seafood"
   },
   {
    "id": "fda-H-0203-2027",
@@ -2127,6 +2127,28 @@
    ],
    "hazard": "salmonella",
    "food": "sprouts"
+  },
+  {
+   "id": "fdarss-nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
+   "source": "FDA",
+   "title": "NUWATI HERBALS RECALLS TOXAWAY TEA BECAUSE OF POSSIBLE HEALTH RISK",
+   "product": "NUWATI HERBALS RECALLS TOXAWAY TEA BECAUSE OF POSSIBLE HEALTH RISK Nuwati Herbals of Trenton, Texas is recalling Nuwati Herbals brand Toxaway Tea, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems.",
+   "reason": "NUWATI HERBALS RECALLS TOXAWAY TEA BECAUSE OF POSSIBLE HEALTH RISK Nuwati Herbals of Trenton, Texas is recalling Nuwati Herbals brand Toxaway Tea, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems.",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "TX"
+   ],
+   "date": "2026-11-18",
+   "reported": "2026-11-18",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
+   "hazards": [
+    "salmonella"
+   ],
+   "hazard": "salmonella",
+   "food": "seafood"
   },
   {
    "id": "fdarss-larbi-inc-recalls-yellow-dock-root-because-possible-health-risk",
@@ -2623,28 +2645,6 @@
    ],
    "hazard": "other",
    "food": null
-  },
-  {
-   "id": "fdarss-prime-food-processing-llc-issues-safety-warning-regarding-two-uneviscerated-drie",
-   "source": "FDA",
-   "title": "Prime Food Processing LLC Issues Safety Warning Regarding Two Uneviscerated Dried Fish Products",
-   "product": "Prime Food Processing LLC Issues Safety Warning Regarding Two Uneviscerated Dried Fish Products Brooklyn, NY – Prime Food Processing LLC is voluntarily recalling 200 cases of Dried Croaker Fish under 2 different Item numbers because the products were not adequately eviscerated. The sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostr",
-   "reason": "Prime Food Processing LLC Issues Safety Warning Regarding Two Uneviscerated Dried Fish Products Brooklyn, NY – Prime Food Processing LLC is voluntarily recalling 200 cases of Dried Croaker Fish under 2 different Item numbers because the products were not adequately eviscerated. The sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostr",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "NY"
-   ],
-   "date": "2026-11-10",
-   "reported": "2026-11-10",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-two-uneviscerated-dried-fish-products",
-   "hazards": [
-    "allergen"
-   ],
-   "hazard": "allergen",
-   "food": "seafood"
   },
   {
    "id": "fda-H-0184-2027",
