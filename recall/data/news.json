@@ -1,13 +1,114 @@
 {
- "updated": "2026-12-17T06:04:46+00:00",
+ "updated": "2026-12-17T17:57:20+00:00",
  "sources": [
   {
    "name": "FreshPlaza",
    "ok": true,
-   "count": 8
+   "count": 10
   }
  ],
  "articles": [
+  {
+   "title": "U.S. Northwest apple crop down 6.4% as pear prices rise 10% to 16%",
+   "link": "https://www.freshplaza.com/north-america/article/9903594/u-s-northwest-apple-crop-down-6-4-as-pear-prices-rise-10-to-16/",
+   "date": "2026-12-17",
+   "summary": "The Northwest's 2026 apple harvest is largely complete, and producer sentiment has improved over the last quarter. Washington State Tree Fruit Association's December Storage report points to a Northwest crop of 123.5 million boxes, down 6.4% from the 2025 crop and slightly above the five-year average.…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Texas citrus movement picking up following late drought-related start",
+   "link": "https://www.freshplaza.com/north-america/article/9903538/texas-citrus-movement-picking-up-following-late-drought-related-start/",
+   "date": "2026-12-17",
+   "summary": "After a later start to the Texas citrus season this year, shipments are behind in the state. \"We had that long, hot dry summer with 70-80 straight days of 100 degree weather so we probably started three weeks later than normal because of that,\" says Dale Murden, president of Texas Citrus Mutual. With…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Dry here, wet there: El Niño throws global fresh produce growing into disarray",
+   "link": "https://www.freshplaza.com/north-america/article/9903383/dry-here-wet-there-el-nino-throws-global-fresh-produce-growing-into-disarray/",
+   "date": "2026-12-17",
+   "summary": "El Niño, the Christmas child of the Pacific, shakes up harvests worldwide. This year, in just a few months, an El Niño has grown in the Pacific that, by traditional measures, is the strongest ever. It alters rainfall and temperature, above all on the west coast of South America, and therefore what…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Organic dried apricots recalled in the U.S. over undeclared sulfites",
+   "link": "https://www.freshplaza.com/north-america/article/9903619/organic-dried-apricots-recalled-in-the-u-s-over-undeclared-sulfites/",
+   "date": "2026-12-17",
+   "summary": "Delicious Food Distribution Inc., based in Brooklyn, New York, is recalling Ayyub Natural Organic Apricots with Pits due to undeclared sulfites. The company announced the recall on September 11, 2026, with the U.S. Food and Drug Administration (FDA) publishing the notice on December 16, 2026. The…",
+   "topics": [
+    "food_safety"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Turkish apples regain lost ground in India after frost-hit season",
+   "link": "https://www.freshplaza.com/north-america/article/9903552/turkish-apples-regain-lost-ground-in-india-after-frost-hit-season/",
+   "date": "2026-12-17",
+   "summary": "After frost pushed up apple prices last season, Turkish exporters have moved quickly to win back their place in India. Tayfun Kaya, export manager at Turkish fresh produce exporter Anı Tarım, looks back on the first months of the campaign. \"We started our apple season as Anı Tarım in August and have been…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "U.S. recalls 19,584 cans of peaches over elevated lead levels",
+   "link": "https://www.freshplaza.com/north-america/article/9903780/u-s-recalls-19-584-cans-of-peaches-over-elevated-lead-levels/",
+   "date": "2026-12-17",
+   "summary": "The U.S. Food and Drug Administration (FDA) has classified a recall involving 19,584 cans of peaches sold through Walmart and Food Lion as Class II due to elevated lead levels. The peaches were processed by Pacific Coast Producers, a grower-owned cooperative in Lodi, California, and distributed under the…",
+   "topics": [
+    "food_safety"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Drought drives vegetable shortages and price increases in Fiji",
+   "link": "https://www.freshplaza.com/article/9903542/drought-drives-vegetable-shortages-and-price-increases-in-fiji/",
+   "date": "2026-12-17",
+   "summary": "Market vendors in Nadi, Fiji, are sourcing vegetables from Suva, Lautoka, and Wainibuka as a prolonged El Niño-induced drought restricts local availability and drives up prices ahead of Christmas. According to market vendor Unaisi Naulago, shortages are affecting cabbage, rourou, ota, and root crops,…",
+   "topics": [
+    "shortage",
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "West Africa moves to standardize cross-border food safety inspections",
+   "link": "https://www.freshplaza.com/article/9903602/west-africa-moves-to-standardize-cross-border-food-safety-inspections/",
+   "date": "2026-12-17",
+   "summary": "More than 20 experts from member countries of the Economic Community of West African States (Ecowas) met in Lomé, Togo, on December 15, 2026, for a two-day review of revised food safety inspection guidelines. Differences in national inspection procedures for fruit, vegetables, and processed foods…",
+   "topics": [
+    "food_safety"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Philippine mango yields fall to 3.9 tons per hectare",
+   "link": "https://www.freshplaza.com/article/9903608/philippine-mango-yields-fall-to-3-9-tons-per-hectare/",
+   "date": "2026-12-17",
+   "summary": "Declining yields, rising cultivation costs, and postharvest losses are constraining the Philippine mango industry, according to the University of Asia and the Pacific's Center for Food and Agri Business (UA&P-CFA). Mango yields fell from 4.3 tons per hectare in 2024 to 3.9 tons in 2025, despite a 2.9 per…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Vegetable prices nearly double in Malaysia as rain reduces yields",
+   "link": "https://www.freshplaza.com/article/9903610/vegetable-prices-nearly-double-in-malaysia-as-rain-reduces-yields/",
+   "date": "2026-12-17",
+   "summary": "Persistent rainfall and limited sunlight have reduced vegetable yields in Malaysia's Cameron Highlands, while declining imports from China have contributed to rising prices. Cameron Highlands Agricultural Association president Choy Nam Hong said fruit and vegetable supplies remain sufficient despite…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
   {
    "title": "Rainfall threatens over 10,500 hectares of farmland in Piura, including export crops",
    "link": "https://www.freshplaza.com/north-america/article/9903045/rainfall-threatens-over-10-500-hectares-of-farmland-in-piura-including-export-crops/",
