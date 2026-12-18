@@ -1,13 +1,83 @@
 {
- "updated": "2026-12-18T05:34:49+00:00",
+ "updated": "2026-12-18T17:45:27+00:00",
  "sources": [
   {
    "name": "FreshPlaza",
    "ok": true,
-   "count": 10
+   "count": 7
   }
  ],
  "articles": [
+  {
+   "title": "El Niño threatens Latin American fruit exports into 2027",
+   "link": "https://www.freshplaza.com/north-america/article/9904097/el-nino-threatens-latin-american-fruit-exports-into-2027/",
+   "date": "2026-12-18",
+   "summary": "El Niño is affecting fruit cultivation and export forecasts across Latin America, with the World Meteorological Organization (WMO) estimating an 80% probability of conditions persisting between March and May 2027. Peru's mango exports are forecast at approximately 135,000 tons, nearly 40% below the…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "El Niño reduces carrot yields and drives up prices in Brazil",
+   "link": "https://www.freshplaza.com/article/9904096/el-nino-reduces-carrot-yields-and-drives-up-prices-in-brazil/",
+   "date": "2026-12-18",
+   "summary": "Increased rainfall associated with El Niño has affected carrot cultivation in Brazil's Cerrado region since mid-September 2026. High humidity and temperatures have favored phytosanitary issues, including leaf spot and soft rot, with field discard rates reaching approximately 35% in the second half of…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Bangladesh expands bag-grown ginger and protected cultivation after floods",
+   "link": "https://www.freshplaza.com/article/9904141/bangladesh-expands-bag-grown-ginger-and-protected-cultivation-after-floods/",
+   "date": "2026-12-18",
+   "summary": "Farmers in Bangladesh's Cumilla and Chattogram regions are adopting alternative cultivation methods and irrigation technologies following the August 2024 floods, which damaged vegetable crops, fruit orchards, and agricultural infrastructure. The Bangladesh Sustainable Recovery, Emergency Preparedness and…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Only 12.55% of Vietnam's registered agricultural products have traceability data",
+   "link": "https://www.freshplaza.com/article/9904142/only-12-55-of-vietnam-s-registered-agricultural-products-have-traceability-data/",
+   "date": "2026-12-18",
+   "summary": "Vietnam's Ministry of Agriculture and Environment held a forum on December 18 to assess the implementation of its Agricultural, Forestry and Aquatic Product Traceability System and address compliance with export market requirements. According to Nguyen Van Long, Director of the Department of Science and…",
+   "topics": [
+    "food_safety"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Pakistan to introduce QR-based traceability for Chaunsa mangoes",
+   "link": "https://www.freshplaza.com/article/9904143/pakistan-to-introduce-qr-based-traceability-for-chaunsa-mangoes/",
+   "date": "2026-12-18",
+   "summary": "Pakistan is introducing QR-based traceability and smart farming technology for Chaunsa mangoes to verify geographical origin, monitor cultivation conditions, and support export market access. The initiative includes a proposed Internet of Things (IoT)-based ground station at a Chaunsa orchard in Multan…",
+   "topics": [
+    "food_safety"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Scottish Brussels sprouts escape UK heatwave damage",
+   "link": "https://www.freshplaza.com/article/9904256/scottish-brussels-sprouts-escape-uk-heatwave-damage/",
+   "date": "2026-12-18",
+   "summary": "Brussels sprout growers in Scotland are reporting sufficient supplies ahead of Christmas, despite summer heatwaves and drought affecting crops in parts of England and Wales, where some growers have reported smaller sprouts. More than 370 million Brussels sprouts are consumed annually across the UK, with…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Onion prices surge 152.7% in New Zealand",
+   "link": "https://www.freshplaza.com/article/9904259/onion-prices-surge-152-7-in-new-zealand/",
+   "date": "2026-12-18",
+   "summary": "New Zealand's fruit and vegetable prices increased by 7.4 per cent year-on-year in November 2026, according to Stats NZ, while overall food prices rose by 3.2 per cent. Onions recorded the largest annual price increase at 152.7 per cent, reaching an average of NZ$4.17 per kilogram. Avocado prices…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
   {
    "title": "U.S. Northwest apple crop down 6.4% as pear prices rise 10% to 16%",
    "link": "https://www.freshplaza.com/north-america/article/9903594/u-s-northwest-apple-crop-down-6-4-as-pear-prices-rise-10-to-16/",
