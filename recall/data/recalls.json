@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:45:27+00:00",
+ "updated": "2026-12-19T05:25:36+00:00",
  "sources": [
   {
    "name": "FDA enforcement reports (openFDA)",
@@ -8,9 +8,8 @@
   },
   {
    "name": "FDA recall announcements (RSS)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 401: Unauthorized"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "USDA FSIS recalls",
@@ -138,50 +137,6 @@
    ],
    "hazard": "salmonella",
    "food": "seafood"
-  },
-  {
-   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "source": "FDA",
-   "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby”",
-   "product": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
-   "reason": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "ALL"
-   ],
-   "date": "2026-12-09",
-   "reported": "2026-12-09",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "hazards": [
-    "foreign_material"
-   ],
-   "hazard": "foreign_material",
-   "food": null
-  },
-  {
-   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "source": "FDA",
-   "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar”",
-   "product": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar” Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic p",
-   "reason": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar” Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic p",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "ALL"
-   ],
-   "date": "2026-12-09",
-   "reported": "2026-12-09",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "hazards": [
-    "foreign_material"
-   ],
-   "hazard": "foreign_material",
-   "food": null
   },
   {
    "id": "fda-H-0239-2027",
@@ -411,6 +366,50 @@
    ],
    "hazard": "listeria",
    "food": "beef"
+  },
+  {
+   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "source": "FDA",
+   "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby”",
+   "product": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
+   "reason": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-12-09",
+   "reported": "2026-12-09",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "hazards": [
+    "foreign_material"
+   ],
+   "hazard": "foreign_material",
+   "food": null
+  },
+  {
+   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "source": "FDA",
+   "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar”",
+   "product": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar” Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic p",
+   "reason": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar” Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic p",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-12-09",
+   "reported": "2026-12-09",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "hazards": [
+    "foreign_material"
+   ],
+   "hazard": "foreign_material",
+   "food": null
   },
   {
    "id": "fdarss-post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
@@ -1305,28 +1304,6 @@
    "food": "peanuts"
   },
   {
-   "id": "fdarss-ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-p",
-   "source": "FDA",
-   "title": "OCPP, LLC. Voluntarily Removes OC Raw Freeze Dried Chicken Hearts from the Market Because of Potential Health Risk",
-   "product": "OCPP, LLC. Voluntarily Removes OC Raw Freeze Dried Chicken Hearts from the Market Because of Potential Health Risk OCPP, LLC of Corona, California is removing from the market 144 lbs. of Freeze Dried Chicken Hearts because it has the potential to be contaminated with Salmonella. Salmonella can affect animals eating the products and there is risk to humans from handling contaminated pet products",
-   "reason": "OCPP, LLC. Voluntarily Removes OC Raw Freeze Dried Chicken Hearts from the Market Because of Potential Health Risk OCPP, LLC of Corona, California is removing from the market 144 lbs. of Freeze Dried Chicken Hearts because it has the potential to be contaminated with Salmonella. Salmonella can affect animals eating the products and there is risk to humans from handling contaminated pet products",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "CA"
-   ],
-   "date": "2026-11-25",
-   "reported": "2026-11-25",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-potential-health-risk",
-   "hazards": [
-    "salmonella"
-   ],
-   "hazard": "salmonella",
-   "food": "poultry"
-  },
-  {
    "id": "fda-H-0218-2027",
    "source": "FDA",
    "title": "Smith Teamaker Wellness Tea Assortment",
@@ -1872,6 +1849,28 @@
    "food": "peppers"
   },
   {
+   "id": "fdarss-ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-p",
+   "source": "FDA",
+   "title": "OCPP, LLC. Voluntarily Removes OC Raw Freeze Dried Chicken Hearts from the Market Because of Potential Health Risk",
+   "product": "OCPP, LLC. Voluntarily Removes OC Raw Freeze Dried Chicken Hearts from the Market Because of Potential Health Risk OCPP, LLC of Corona, California is removing from the market 144 lbs. of Freeze Dried Chicken Hearts because it has the potential to be contaminated with Salmonella. Salmonella can affect animals eating the products and there is risk to humans from handling contaminated pet products",
+   "reason": "OCPP, LLC. Voluntarily Removes OC Raw Freeze Dried Chicken Hearts from the Market Because of Potential Health Risk OCPP, LLC of Corona, California is removing from the market 144 lbs. of Freeze Dried Chicken Hearts because it has the potential to be contaminated with Salmonella. Salmonella can affect animals eating the products and there is risk to humans from handling contaminated pet products",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "CA"
+   ],
+   "date": "2026-11-25",
+   "reported": "2026-11-25",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-potential-health-risk",
+   "hazards": [
+    "salmonella"
+   ],
+   "hazard": "salmonella",
+   "food": "poultry"
+  },
+  {
    "id": "fdarss-prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-he",
    "source": "FDA",
    "title": "Prime Food Processing LLC Issues Safety Warning Regarding Uneviscerated “Dried Herring Fish”",
@@ -1937,28 +1936,6 @@
    ],
    "hazard": "listeria",
    "food": "beef"
-  },
-  {
-   "id": "fdarss-nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
-   "source": "FDA",
-   "title": "Nuwati Herbals Recalls Toxaway Tea Because of Possible Health Risk",
-   "product": "Nuwati Herbals Recalls Toxaway Tea Because of Possible Health Risk Nuwati Herbals of Trenton, Texas is recalling Nuwati Herbals brand Toxaway Tea, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems.",
-   "reason": "Nuwati Herbals Recalls Toxaway Tea Because of Possible Health Risk Nuwati Herbals of Trenton, Texas is recalling Nuwati Herbals brand Toxaway Tea, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems.",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "TX"
-   ],
-   "date": "2026-11-18",
-   "reported": "2026-11-18",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
-   "hazards": [
-    "salmonella"
-   ],
-   "hazard": "salmonella",
-   "food": "seafood"
   },
   {
    "id": "fda-H-0203-2027",
@@ -2218,6 +2195,28 @@
    ],
    "hazard": "salmonella",
    "food": "sprouts"
+  },
+  {
+   "id": "fdarss-nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
+   "source": "FDA",
+   "title": "Nuwati Herbals Recalls Toxaway Tea Because of Possible Health Risk",
+   "product": "Nuwati Herbals Recalls Toxaway Tea Because of Possible Health Risk Nuwati Herbals of Trenton, Texas is recalling Nuwati Herbals brand Toxaway Tea, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems.",
+   "reason": "Nuwati Herbals Recalls Toxaway Tea Because of Possible Health Risk Nuwati Herbals of Trenton, Texas is recalling Nuwati Herbals brand Toxaway Tea, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems.",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "TX"
+   ],
+   "date": "2026-11-18",
+   "reported": "2026-11-18",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
+   "hazards": [
+    "salmonella"
+   ],
+   "hazard": "salmonella",
+   "food": "seafood"
   },
   {
    "id": "fdarss-larbi-inc-recalls-yellow-dock-root-because-possible-health-risk",
