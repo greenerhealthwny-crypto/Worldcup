@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:25:36+00:00",
+ "updated": "2026-12-19T17:11:15+00:00",
  "sources": [
   {
    "name": "FDA enforcement reports (openFDA)",
@@ -24,6 +24,28 @@
   }
  ],
  "recalls": [
+  {
+   "id": "fdarss-gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-",
+   "source": "FDA",
+   "title": "GoMacro Voluntarily Recalls Select Lots of Cherries + Berries MacroBar and Breakfast Variety Pack Due to Potential Health Risk From Cherry Pits and Fragments",
+   "product": "GoMacro Voluntarily Recalls Select Lots of Cherries + Berries MacroBar and Breakfast Variety Pack Due to Potential Health Risk From Cherry Pits and Fragments December 17, 2026 – GoMacro, Viola, WI is voluntarily recalling four lots of its Cherries + Berries MacroBar (2 oz) and five lots of its Breakfast Variety Packs because the recalled Cherries + Berries MacroBars (including those in the recalled Breakfast Variety Packs) may contain cherry pits or pit",
+   "reason": "GoMacro Voluntarily Recalls Select Lots of Cherries + Berries MacroBar and Breakfast Variety Pack Due to Potential Health Risk From Cherry Pits and Fragments December 17, 2026 – GoMacro, Viola, WI is voluntarily recalling four lots of its Cherries + Berries MacroBar (2 oz) and five lots of its Breakfast Variety Packs because the recalled Cherries + Berries MacroBars (including those in the recalled Breakfast Variety Packs) may contain cherry pits or pit",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "WI"
+   ],
+   "date": "2026-12-17",
+   "reported": "2026-12-17",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
+   "hazards": [
+    "other"
+   ],
+   "hazard": "other",
+   "food": "berries"
+  },
   {
    "id": "fdarss-rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-",
    "source": "FDA",
@@ -434,29 +456,6 @@
    "food": "grains"
   },
   {
-   "id": "fdarss-blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-me",
-   "source": "FDA",
-   "title": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley",
-   "product": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
-   "reason": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "UT"
-   ],
-   "date": "2026-12-04",
-   "reported": "2026-12-04",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
-   "hazards": [
-    "allergen",
-    "labeling"
-   ],
-   "hazard": "allergen",
-   "food": "grains"
-  },
-  {
    "id": "fdarss-sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-",
    "source": "FDA",
    "title": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix Due to Undeclared Peanut",
@@ -478,6 +477,29 @@
    ],
    "hazard": "allergen",
    "food": "peanuts"
+  },
+  {
+   "id": "fdarss-blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-me",
+   "source": "FDA",
+   "title": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley",
+   "product": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
+   "reason": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "UT"
+   ],
+   "date": "2026-12-04",
+   "reported": "2026-12-04",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "grains"
   },
   {
    "id": "fdarss-raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
@@ -502,9 +524,9 @@
   {
    "id": "fdarss-novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
    "source": "FDA",
-   "title": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK",
-   "product": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is issuing a recall regarding multiple cake products because the product has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people",
-   "reason": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is issuing a recall regarding multiple cake products because the product has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people",
+   "title": "Novacab S.A.P.I. de C.V. Recalls Multiple Cake Products Because of Possible Health Risk",
+   "product": "Novacab S.A.P.I. de C.V. Recalls Multiple Cake Products Because of Possible Health Risk Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is issuing a recall regarding multiple cake products because the product has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people",
+   "reason": "Novacab S.A.P.I. de C.V. Recalls Multiple Cake Products Because of Possible Health Risk Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is issuing a recall regarding multiple cake products because the product has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people",
    "firm": null,
    "classification": "Press release",
    "status": "Announced",
@@ -2212,28 +2234,6 @@
    "date": "2026-11-18",
    "reported": "2026-11-18",
    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
-   "hazards": [
-    "salmonella"
-   ],
-   "hazard": "salmonella",
-   "food": "seafood"
-  },
-  {
-   "id": "fdarss-larbi-inc-recalls-yellow-dock-root-because-possible-health-risk",
-   "source": "FDA",
-   "title": "Larbi Inc. Recalls Yellow Dock Root Because of Possible Health Risk",
-   "product": "Larbi Inc. Recalls Yellow Dock Root Because of Possible Health Risk Larbi Inc. of Valley Cottage, NY, is recalling three lots of Herb To Body Yellow Dock Root C/S 4oz, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened",
-   "reason": "Larbi Inc. Recalls Yellow Dock Root Because of Possible Health Risk Larbi Inc. of Valley Cottage, NY, is recalling three lots of Herb To Body Yellow Dock Root C/S 4oz, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "NY"
-   ],
-   "date": "2026-11-17",
-   "reported": "2026-11-17",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/larbi-inc-recalls-yellow-dock-root-because-possible-health-risk",
    "hazards": [
     "salmonella"
    ],
