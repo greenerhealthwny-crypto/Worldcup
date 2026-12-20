@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:11:15+00:00",
+ "updated": "2026-12-20T05:15:30+00:00",
  "sources": [
   {
    "name": "FDA enforcement reports (openFDA)",
@@ -390,28 +390,6 @@
    "food": "beef"
   },
   {
-   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "source": "FDA",
-   "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby”",
-   "product": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
-   "reason": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "ALL"
-   ],
-   "date": "2026-12-09",
-   "reported": "2026-12-09",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "hazards": [
-    "foreign_material"
-   ],
-   "hazard": "foreign_material",
-   "food": null
-  },
-  {
    "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
    "source": "FDA",
    "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar”",
@@ -427,6 +405,28 @@
    "date": "2026-12-09",
    "reported": "2026-12-09",
    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "hazards": [
+    "foreign_material"
+   ],
+   "hazard": "foreign_material",
+   "food": null
+  },
+  {
+   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "source": "FDA",
+   "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby”",
+   "product": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
+   "reason": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-12-09",
+   "reported": "2026-12-09",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
    "hazards": [
     "foreign_material"
    ],
