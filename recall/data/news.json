@@ -1,13 +1,103 @@
 {
- "updated": "2026-12-21T05:52:00+00:00",
+ "updated": "2026-12-21T21:09:06+00:00",
  "sources": [
   {
    "name": "FreshPlaza",
    "ok": true,
-   "count": 7
+   "count": 9
   }
  ],
  "articles": [
+  {
+   "title": "Fresh pre-cut mango identified as likely source of UK Salmonella outbreak",
+   "link": "https://www.freshplaza.com/north-america/article/9904720/fresh-pre-cut-mango-identified-as-likely-source-of-uk-salmonella-outbreak/",
+   "date": "2026-12-21",
+   "summary": "Fresh pre-cut mango has been identified as the most likely vehicle of infection in an outbreak of Salmonella Typhimurium ST1805 across the UK and Crown Dependencies, according to an investigation led by the UK Health Security Agency (UKHSA). A total of 43 cases were reported, with sample dates ranging…",
+   "topics": [
+    "food_safety"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "El Niño dents Peru's grape exports as world fruit markets shift",
+   "link": "https://www.freshplaza.com/north-america/article/9904587/el-nino-dents-peru-s-grape-exports-as-world-fruit-markets-shift/",
+   "date": "2026-12-21",
+   "summary": "Peru's table grape exports are forecast to fall nearly 30 per cent to 550,000 metric tons in 2026/27, down from a record 763,000 tons, while global fresh apple production is forecast to rise 3 per cent to 84.0 million tons, pears 3 per cent to 27.8 million tons, and table grapes by 1.0 million tons to…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "\"We are in a market driven by a shortage of supply rather than by demand\"",
+   "link": "https://www.freshplaza.com/north-america/article/9904396/we-are-in-a-market-driven-by-a-shortage-of-supply-rather-than-by-demand/",
+   "date": "2026-12-21",
+   "summary": "As the festive season approaches, the French pepper market is experiencing significant price variations depending on color and origin. Difficulties in the Almería and Agadir growing regions are limiting supply, even though this is not traditionally the peak season for consumption of this vegetable. A…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "QR-based traceability links tomato harvest and packing dates",
+   "link": "https://www.freshplaza.com/north-america/article/9904463/qr-based-traceability-links-tomato-harvest-and-packing-dates/",
+   "date": "2026-12-21",
+   "summary": "A buyer rings the packing shed. \"I've got a carton of Roma tomatoes here. The paperwork says it was packed on the 10th. Is that when you picked them?\" \"Can you read me the batch code?\" the packer asks. Two cartons packed on the same day could contain fruit from different pickings. The code gives the shed…",
+   "topics": [
+    "food_safety"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "U.S. snack bar recall over cherry pit contamination",
+   "link": "https://www.freshplaza.com/north-america/article/9904503/u-s-snack-bar-recall-over-cherry-pit-contamination/",
+   "date": "2026-12-21",
+   "summary": "Wisconsin-based GoMacro has announced a voluntary recall of four lots of its Cherries + Berries MacroBar (2 oz) and five lots of its Breakfast Variety Packs due to the potential presence of cherry pits or pit fragments, which could present a choking hazard or cause dental injuries. The recall was…",
+   "topics": [
+    "food_safety"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "European apple shortage could create export opportunities for Azerbaijan",
+   "link": "https://www.freshplaza.com/article/9904513/european-apple-shortage-could-create-export-opportunities-for-azerbaijan/",
+   "date": "2026-12-21",
+   "summary": "The World Apple and Pear Association (WAPA) forecasts European apple output to decline by 17% to 9.4 million tons in the 2026/2027 season, the second-lowest level in a decade. Apple stocks across eight reporting European countries stood at 2.96 million tons on November 1, down 14.6% year-on-year. Spring…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Summer drought reduces UK vegetable yields ahead of Christmas",
+   "link": "https://www.freshplaza.com/article/9904516/summer-drought-reduces-uk-vegetable-yields-ahead-of-christmas/",
+   "date": "2026-12-21",
+   "summary": "Vegetable growers in southwest England and the Channel Islands are reporting reduced yields, smaller crop sizes, and financial losses following summer heatwaves and drought. Potatoes, carrots, and parsnips have failed to reach their usual sizes, while dry soil conditions prevented some growers from…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Heavy winter rainfall causes garlic crop losses in South Korea",
+   "link": "https://www.freshplaza.com/article/9904704/heavy-winter-rainfall-causes-garlic-crop-losses-in-south-korea/",
+   "date": "2026-12-21",
+   "summary": "The North Gyeongsang Provincial NH Agricultural Cooperative has inspected garlic-growing areas in South Korea following prolonged winter rainfall that caused crop damage. Officials visited garlic farms in the Sinnyeong area of Yeongcheon and the Geumseong area of Uiseong to assess crop conditions and…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Pests and a hot summer make quality the major challenge for clementines this season",
+   "link": "https://www.freshplaza.com/article/9904591/pests-and-a-hot-summer-make-quality-the-major-challenge-for-clementines-this-season/",
+   "date": "2026-12-21",
+   "summary": "Fruit quality has become one of the season's main marketing challenges for clementines. Higher temperatures during the summer and autumn have fueled a rise in pest incidence, making the early part of the season particularly difficult and increasing waste in both the orchard and the packing process. As a…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
   {
    "title": "El Niño threatens Latin American fruit exports into 2027",
    "link": "https://www.freshplaza.com/north-america/article/9904097/el-nino-threatens-latin-american-fruit-exports-into-2027/",

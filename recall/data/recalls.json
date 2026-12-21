@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:52:00+00:00",
+ "updated": "2026-12-21T21:09:06+00:00",
  "sources": [
   {
    "name": "FDA enforcement reports (openFDA)",
@@ -182,9 +182,9 @@
   {
    "id": "fdarss-hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-becau",
    "source": "FDA",
-   "title": "HANSCOMB & MARRA INC. DBA SAN FRANCISCO HERB COMPANY RECALLS YELLOW DOCK ROOT BECAUSE OF POSSIBLE HEALTH RISK",
-   "product": "HANSCOMB & MARRA INC. DBA SAN FRANCISCO HERB COMPANY RECALLS YELLOW DOCK ROOT BECAUSE OF POSSIBLE HEALTH RISK Hanscomb & Marra Inc. DBA San Francisco Herb Company of San Francisco, California is recalling 226 one-pound packages of Yellow Dock Root, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or e",
-   "reason": "HANSCOMB & MARRA INC. DBA SAN FRANCISCO HERB COMPANY RECALLS YELLOW DOCK ROOT BECAUSE OF POSSIBLE HEALTH RISK Hanscomb & Marra Inc. DBA San Francisco Herb Company of San Francisco, California is recalling 226 one-pound packages of Yellow Dock Root, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or e",
+   "title": "Hanscomb & Marra Inc. dba San Francisco Herb Company Recalls Yellow Dock Root Because of Possible Health Risk",
+   "product": "Hanscomb & Marra Inc. dba San Francisco Herb Company Recalls Yellow Dock Root Because of Possible Health Risk Hanscomb & Marra Inc. DBA San Francisco Herb Company of San Francisco, California is recalling 226 one-pound packages of Yellow Dock Root, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or e",
+   "reason": "Hanscomb & Marra Inc. dba San Francisco Herb Company Recalls Yellow Dock Root Because of Possible Health Risk Hanscomb & Marra Inc. DBA San Francisco Herb Company of San Francisco, California is recalling 226 one-pound packages of Yellow Dock Root, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or e",
    "firm": null,
    "classification": "Press release",
    "status": "Announced",
@@ -495,6 +495,28 @@
    ],
    "hazard": "foreign_material",
    "food": "grains"
+  },
+  {
+   "id": "fdarss-iyasa-holistics-llc-recalls-8-oz-organic-neem-leaf-powder-lot-no-25247-due-possi",
+   "source": "FDA",
+   "title": "Iyasa Holistics LLC Recalls 8 oz Organic Neem Leaf Powder (Lot No. 25247) Due to Possible Salmonella Health Risk",
+   "product": "Iyasa Holistics LLC Recalls 8 oz Organic Neem Leaf Powder (Lot No. 25247) Due to Possible Salmonella Health Risk Iyasa Holistics LLC of Mechanicsburg, PA is voluntarily recalling its 8 oz packages of Organic Neem Leaf Powder, Lot No. 25247, because it has the potential to be contaminated with Salmonella",
+   "reason": "Iyasa Holistics LLC Recalls 8 oz Organic Neem Leaf Powder (Lot No. 25247) Due to Possible Salmonella Health Risk Iyasa Holistics LLC of Mechanicsburg, PA is voluntarily recalling its 8 oz packages of Organic Neem Leaf Powder, Lot No. 25247, because it has the potential to be contaminated with Salmonella",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "PA"
+   ],
+   "date": "2026-12-05",
+   "reported": "2026-12-05",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/iyasa-holistics-llc-recalls-8-oz-organic-neem-leaf-powder-lot-no-25247-due-possible-salmonella",
+   "hazards": [
+    "salmonella"
+   ],
+   "hazard": "salmonella",
+   "food": "seafood"
   },
   {
    "id": "fdarss-blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-me",
@@ -1954,27 +1976,6 @@
     "allergen"
    ],
    "hazard": "botulism",
-   "food": "seafood"
-  },
-  {
-   "id": "fdarss-shanghai-san-niu-food-co-ltd-recalling-sanniu-evergeen-biscuits-due-undeclared-m",
-   "source": "FDA",
-   "title": "Shanghai San Niu Food Co., LTD. Is Recalling Sanniu Evergeen Biscuits Due to Undeclared Milk and Sanniu Salt and Pepper Soda Biscuits Due to Undeclared Milk and Shrimp",
-   "product": "Shanghai San Niu Food Co., LTD. Is Recalling Sanniu Evergeen Biscuits Due to Undeclared Milk and Sanniu Salt and Pepper Soda Biscuits Due to Undeclared Milk and Shrimp Shanghai San Niu Food Co., Ltd.of Shanghai, China is recalling all Sanniu Evergreen Biscuits and Salt and Pepper Soda Biscuits, because it may contain undeclared milk in Sanniu Evergreen Biscuits (三牛万年青饼干) and undeclared milk and shrimp in Sanniu Salt and Pepper Soda Biscuits (三牛苏打饼干椒盐味). People",
-   "reason": "Shanghai San Niu Food Co., LTD. Is Recalling Sanniu Evergeen Biscuits Due to Undeclared Milk and Sanniu Salt and Pepper Soda Biscuits Due to Undeclared Milk and Shrimp Shanghai San Niu Food Co., Ltd.of Shanghai, China is recalling all Sanniu Evergreen Biscuits and Salt and Pepper Soda Biscuits, because it may contain undeclared milk in Sanniu Evergreen Biscuits (三牛万年青饼干) and undeclared milk and shrimp in Sanniu Salt and Pepper Soda Biscuits (三牛苏打饼干椒盐味). People",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [],
-   "date": "2026-11-20",
-   "reported": "2026-11-20",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/shanghai-san-niu-food-co-ltd-recalling-sanniu-evergeen-biscuits-due-undeclared-milk-and-sanniu-salt",
-   "hazards": [
-    "allergen",
-    "labeling"
-   ],
-   "hazard": "allergen",
    "food": "seafood"
   },
   {
