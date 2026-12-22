@@ -11,6 +11,8 @@ A static GitHub Pages site with three tabs:
 
 Site address once Pages is on: `https://greenerhealthwny-crypto.github.io/Worldcup/recall/`
 
+The **Crop Log** tab opens the crop log at `https://greenerhealthwny-crypto.github.io/recall-watch.html/crop-log/`. It lives in the `recall-watch.html` repo, so change it there. Entries stay in the visitor's browser.
+
 ## Data
 
 | File | What it holds | Updated by |
