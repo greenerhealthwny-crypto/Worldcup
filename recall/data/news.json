@@ -1,13 +1,83 @@
 {
- "updated": "2026-12-22T06:50:07+00:00",
+ "updated": "2026-12-22T19:26:00+00:00",
  "sources": [
   {
    "name": "FreshPlaza",
    "ok": true,
-   "count": 9
+   "count": 7
   }
  ],
  "articles": [
+  {
+   "title": "Peruvian mandarin exports forecast at 227,000 tons despite El Niño challenges",
+   "link": "https://www.freshplaza.com/north-america/article/9905091/peruvian-mandarin-exports-forecast-at-227-000-tons-despite-el-nino-challenges/",
+   "date": "2026-12-22",
+   "summary": "Peru's fresh tangerine and mandarin output is forecast at 540,000 tons in the 2026/27 marketing year, with exports projected at 227,000 tons, according to the U.S. Department of Agriculture's (USDA) latest Citrus Annual Report. Persistent El Niño conditions are expected to affect fruit development,…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Shortage of Brazilian mango and high prices at the source are jeopardizing exports to Europe",
+   "link": "https://www.freshplaza.com/north-america/article/9904977/shortage-of-brazilian-mango-and-high-prices-at-the-source-are-jeopardizing-exports-to-europe/",
+   "date": "2026-12-22",
+   "summary": "Extreme temperatures in northeastern Brazil have significantly reduced mango supply and pushed prices at the source to more than double their usual levels for this time of year. With exports to Europe no longer profitable, many Brazilian companies are considering temporarily suspending shipments until…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "U.S. apple industry navigates smaller crop and changing market dynamics",
+   "link": "https://www.freshplaza.com/north-america/article/9905024/u-s-apple-industry-navigates-smaller-crop-and-changing-market-dynamics/",
+   "date": "2026-12-22",
+   "summary": "Apple exports have slowed, the import season has shifted and more Cosmic Crisp apples are coming. These are just some of the developments that Chris Gerlach, vice president of insights and analytics for USApple, presented in last week's annual harvest wrap up webinar. Gerlach started with production,…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "400 cases of baby spring mix recalled in U.S. over Listeria risk",
+   "link": "https://www.freshplaza.com/north-america/article/9905088/400-cases-of-baby-spring-mix-recalled-in-u-s-over-listeria-risk/",
+   "date": "2026-12-22",
+   "summary": "California-based organicgirl announced on December 19, 2026, a recall of 400 cases of its 16 oz. Baby Spring Mix due to potential contamination with Listeria monocytogenes. The recalled product was distributed to customers in California, Washington, Oregon, Iowa, Idaho, and Pennsylvania. The recall was…",
+   "topics": [
+    "food_safety"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "UK apple and pear technical day to cover pest control and orchard management",
+   "link": "https://www.freshplaza.com/article/9905061/uk-apple-and-pear-technical-day-to-cover-pest-control-and-orchard-management/",
+   "date": "2026-12-22",
+   "summary": "British Apples and Pears Ltd (BAPL) and Niab will hold their annual Apple and Pear Technical Day on Tuesday 9 February 2027 at Niab's East Malling research site in Kent. The event will be held in person at the Mumford Building and streamed live online. The day will give growers an update on research…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Pineapple price adjustments planned as El Niño threatens Philippine output",
+   "link": "https://www.freshplaza.com/article/9905064/pineapple-price-adjustments-planned-as-el-nino-threatens-philippine-output/",
+   "date": "2026-12-22",
+   "summary": "Del Monte Pacific Ltd. (DMPL) plans to adjust prices and improve supply chain efficiency as it anticipates lower pineapple output due to El Niño and volatility in operating costs. In its annual general meeting presentation disclosed to the Philippine Stock Exchange (PSE), the company said El Niño could…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Nipah virus concerns deter mango traders from leasing orchards in India",
+   "link": "https://www.freshplaza.com/article/9905073/nipah-virus-concerns-deter-mango-traders-from-leasing-orchards-in-india/",
+   "date": "2026-12-22",
+   "summary": "Mango growers and traders in India's Jagtial district are concerned about the upcoming marketing season following a decline in fruit sales linked to the spread of Nipah virus. Jagtial has more than 14,164 hectares of mango orchards, supplying domestic markets and export destinations, including the UAE,…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
   {
    "title": "Fresh pre-cut mango identified as likely source of UK Salmonella outbreak",
    "link": "https://www.freshplaza.com/north-america/article/9904720/fresh-pre-cut-mango-identified-as-likely-source-of-uk-salmonella-outbreak/",
