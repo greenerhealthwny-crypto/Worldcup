@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:13:10+00:00",
+ "updated": "2026-12-23T19:06:19+00:00",
  "sources": [
   {
    "name": "FDA enforcement reports (openFDA)",
@@ -19,9 +19,8 @@
   },
   {
    "name": "CDC outbreak notices",
-   "ok": false,
-   "count": 0,
-   "error": "ParseError: no element found: line 1, column 0"
+   "ok": true,
+   "count": 2
   }
  ],
  "recalls": [
@@ -70,6 +69,26 @@
    ],
    "hazard": "allergen",
    "food": "herbs"
+  },
+  {
+   "id": "fdarss-cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
+   "source": "FDA",
+   "title": "Cub Foods Issues Allergy Alert on Two-Count Filled Chocolate Croissants",
+   "product": "Cub Foods Issues Allergy Alert on Two-Count Filled Chocolate Croissants EDINA, Minn. (December 22, 2026) – Cub Foods recently became aware of a labeling issue involving a limited number of two-count filled chocolate croissants sold at three Cub locations. The product labels did not identify the product as two count Chocolate Hazelnut Filled Croissants and hazelnuts were",
+   "reason": "Cub Foods Issues Allergy Alert on Two-Count Filled Chocolate Croissants EDINA, Minn. (December 22, 2026) – Cub Foods recently became aware of a labeling issue involving a limited number of two-count filled chocolate croissants sold at three Cub locations. The product labels did not identify the product as two count Chocolate Hazelnut Filled Croissants and hazelnuts were",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [],
+   "date": "2026-12-22",
+   "reported": "2026-12-22",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
+   "hazards": [
+    "allergen"
+   ],
+   "hazard": "allergen",
+   "food": "tree_nuts"
   },
   {
    "id": "fdarss-kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-le",
@@ -2282,27 +2301,6 @@
    ],
    "hazard": "botulism",
    "food": "dairy"
-  },
-  {
-   "id": "fdarss-abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-al",
-   "source": "FDA",
-   "title": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to Undeclared Allergen",
-   "product": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to Undeclared Allergen Abdallah Candies is voluntarily recalling a specific lot of Chocolate Fudge due to undeclared Walnut allergen. People who have an allergy or severe sensitivity to walnuts run the risk of serious or life-threatening allergic reaction if they consume this product.",
-   "reason": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to Undeclared Allergen Abdallah Candies is voluntarily recalling a specific lot of Chocolate Fudge due to undeclared Walnut allergen. People who have an allergy or severe sensitivity to walnuts run the risk of serious or life-threatening allergic reaction if they consume this product.",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [],
-   "date": "2026-11-27",
-   "reported": "2026-11-27",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
-   "hazards": [
-    "allergen",
-    "labeling"
-   ],
-   "hazard": "allergen",
-   "food": "tree_nuts"
   },
   {
    "id": "fda-H-0218-2027",

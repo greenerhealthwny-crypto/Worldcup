@@ -1,13 +1,53 @@
 {
- "updated": "2026-12-23T06:13:10+00:00",
+ "updated": "2026-12-23T19:06:19+00:00",
  "sources": [
   {
    "name": "FreshPlaza",
    "ok": true,
-   "count": 7
+   "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "El Niño flooding raises road freight costs to Paraguay by 16%",
+   "link": "https://www.freshplaza.com/north-america/article/9905480/el-nino-flooding-raises-road-freight-costs-to-paraguay-by-16/",
+   "date": "2026-12-23",
+   "summary": "River flooding associated with El Niño is disrupting Paraguay's import logistics, with border crossing closures and operational restrictions at river ports expected to affect cargo movements throughout December and January. According to Iván Dumot, president of the Paraguayan Importers Center (CIP), the…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "EFSA assesses food safety risks of EU fresh produce plastic packaging restrictions",
+   "link": "https://www.freshplaza.com/north-america/article/9905512/efsa-assesses-food-safety-risks-of-eu-fresh-produce-plastic-packaging-restrictions/",
+   "date": "2026-12-23",
+   "summary": "The European Food Safety Authority (EFSA) has assessed the microbiological implications of replacing single-use plastic packaging with alternative materials or loose presentation for fresh fruit, vegetables, and herbs ahead of restrictions under the European Union's Packaging and Packaging Waste…",
+   "topics": [
+    "food_safety"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "El Niño raises global potato crop concerns as Brazil cuts forecast by 10%",
+   "link": "https://www.freshplaza.com/north-america/article/9905479/el-nino-raises-global-potato-crop-concerns-as-brazil-cuts-forecast-by-10/",
+   "date": "2026-12-23",
+   "summary": "Brazil's Paraná state has reduced its first potato crop forecast by 10%, from 533,500 tons in November to 480,148 tons, reflecting lower yields and reduced planted area. By December 15, growers had harvested 101,362 tons from 3,912 hectares, representing about 25% of the revised planted area of 15,591…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Taiwan rejects Japanese strawberries over pesticide residues",
+   "link": "https://www.freshplaza.com/article/9905496/taiwan-rejects-japanese-strawberries-over-pesticide-residues/",
+   "date": "2026-12-23",
+   "summary": "Taiwan's Food and Drug Administration (FDA) has rejected 176 kg of strawberries imported from Japan after detecting pesticide residues exceeding permitted limits, according to CNA. Laboratory tests detected 0.04 parts per million (ppm) of spirotetramat and 0.01 ppm of fosthiazate. According to the FDA,…",
+   "topics": [
+    "food_safety"
+   ],
+   "source": "FreshPlaza"
+  },
   {
    "title": "Peruvian mandarin exports forecast at 227,000 tons despite El Niño challenges",
    "link": "https://www.freshplaza.com/north-america/article/9905091/peruvian-mandarin-exports-forecast-at-227-000-tons-despite-el-nino-challenges/",
