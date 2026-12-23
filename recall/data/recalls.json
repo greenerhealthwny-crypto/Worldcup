@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:26:00+00:00",
+ "updated": "2026-12-23T06:13:10+00:00",
  "sources": [
   {
    "name": "FDA enforcement reports (openFDA)",
@@ -19,11 +19,58 @@
   },
   {
    "name": "CDC outbreak notices",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0,
+   "error": "ParseError: no element found: line 1, column 0"
   }
  ],
  "recalls": [
+  {
+   "id": "fdarss-church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-d",
+   "source": "FDA",
+   "title": "Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg",
+   "product": "Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg Church Brothers Farms of Salinas, California is voluntarily recalling 295 cases of Little Gems Salad Kit, Champagne because it may contain undeclared egg. People who have an allergy or severe sensitivity to eggs run the risk of serious or life-threatening allergic reaction if they consume this produ",
+   "reason": "Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg Church Brothers Farms of Salinas, California is voluntarily recalling 295 cases of Little Gems Salad Kit, Champagne because it may contain undeclared egg. People who have an allergy or severe sensitivity to eggs run the risk of serious or life-threatening allergic reaction if they consume this produ",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "CA"
+   ],
+   "date": "2026-12-22",
+   "reported": "2026-12-22",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "eggs"
+  },
+  {
+   "id": "fdarss-california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-humm",
+   "source": "FDA",
+   "title": "California Snax Issues Allergy Alert on Undeclared Sesame in Raw Sprouted Organic Hummus and Flavor Variants",
+   "product": "California Snax Issues Allergy Alert on Undeclared Sesame in Raw Sprouted Organic Hummus and Flavor Variants December 22, 2026, Calif Snax of Pacific Palisades, CA is recalling their Original Raw Sprouted Hummus, Kalamata Olive Hummus, Zattar Hummus, and Cilantro Jalapeno Hummus, because they may contain undeclared sesame. People who have an allergy or severe sensitivity to sesame run the risk of serious o",
+   "reason": "California Snax Issues Allergy Alert on Undeclared Sesame in Raw Sprouted Organic Hummus and Flavor Variants December 22, 2026, Calif Snax of Pacific Palisades, CA is recalling their Original Raw Sprouted Hummus, Kalamata Olive Hummus, Zattar Hummus, and Cilantro Jalapeno Hummus, because they may contain undeclared sesame. People who have an allergy or severe sensitivity to sesame run the risk of serious o",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "CA"
+   ],
+   "date": "2026-12-22",
+   "reported": "2026-12-22",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "herbs"
+  },
   {
    "id": "fdarss-kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-le",
    "source": "FDA",
@@ -1321,28 +1368,6 @@
    "food": "beef"
   },
   {
-   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "source": "FDA",
-   "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby”",
-   "product": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
-   "reason": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "ALL"
-   ],
-   "date": "2026-12-09",
-   "reported": "2026-12-09",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "hazards": [
-    "foreign_material"
-   ],
-   "hazard": "foreign_material",
-   "food": null
-  },
-  {
    "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
    "source": "FDA",
    "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar”",
@@ -1358,6 +1383,28 @@
    "date": "2026-12-09",
    "reported": "2026-12-09",
    "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "hazards": [
+    "foreign_material"
+   ],
+   "hazard": "foreign_material",
+   "food": null
+  },
+  {
+   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "source": "FDA",
+   "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby”",
+   "product": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
+   "reason": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-12-09",
+   "reported": "2026-12-09",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
    "hazards": [
     "foreign_material"
    ],
@@ -1409,29 +1456,6 @@
    "food": "seafood"
   },
   {
-   "id": "fdarss-blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-me",
-   "source": "FDA",
-   "title": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley",
-   "product": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
-   "reason": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "UT"
-   ],
-   "date": "2026-12-04",
-   "reported": "2026-12-04",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
-   "hazards": [
-    "allergen",
-    "labeling"
-   ],
-   "hazard": "allergen",
-   "food": "grains"
-  },
-  {
    "id": "fdarss-sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-",
    "source": "FDA",
    "title": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix Due to Undeclared Peanut",
@@ -1453,6 +1477,29 @@
    ],
    "hazard": "allergen",
    "food": "peanuts"
+  },
+  {
+   "id": "fdarss-blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-me",
+   "source": "FDA",
+   "title": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley",
+   "product": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
+   "reason": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "UT"
+   ],
+   "date": "2026-12-04",
+   "reported": "2026-12-04",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "grains"
   },
   {
    "id": "fdarss-raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
@@ -2258,27 +2305,6 @@
    "food": "tree_nuts"
   },
   {
-   "id": "fdarss-kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allerge",
-   "source": "FDA",
-   "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
-   "product": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions",
-   "reason": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [],
-   "date": "2026-11-27",
-   "reported": "2026-11-27",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
-   "hazards": [
-    "allergen",
-    "labeling"
-   ],
-   "hazard": "allergen",
-   "food": "peanuts"
-  },
-  {
    "id": "fda-H-0218-2027",
    "source": "FDA",
    "title": "Smith Teamaker Wellness Tea Assortment",
@@ -2822,28 +2848,6 @@
    ],
    "hazard": "allergen",
    "food": "peppers"
-  },
-  {
-   "id": "fdarss-ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-p",
-   "source": "FDA",
-   "title": "OCPP, LLC. Voluntarily Removes OC Raw Freeze Dried Chicken Hearts from the Market Because of Potential Health Risk",
-   "product": "OCPP, LLC. Voluntarily Removes OC Raw Freeze Dried Chicken Hearts from the Market Because of Potential Health Risk OCPP, LLC of Corona, California is removing from the market 144 lbs. of Freeze Dried Chicken Hearts because it has the potential to be contaminated with Salmonella. Salmonella can affect animals eating the products and there is risk to humans from handling contaminated pet products",
-   "reason": "OCPP, LLC. Voluntarily Removes OC Raw Freeze Dried Chicken Hearts from the Market Because of Potential Health Risk OCPP, LLC of Corona, California is removing from the market 144 lbs. of Freeze Dried Chicken Hearts because it has the potential to be contaminated with Salmonella. Salmonella can affect animals eating the products and there is risk to humans from handling contaminated pet products",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "CA"
-   ],
-   "date": "2026-11-25",
-   "reported": "2026-11-25",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-potential-health-risk",
-   "hazards": [
-    "salmonella"
-   ],
-   "hazard": "salmonella",
-   "food": "poultry"
   },
   {
    "id": "fda-H-0203-2027",
