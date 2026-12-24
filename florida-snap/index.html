@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Florida SNAP Store Finder</title>
-<meta name="description" content="Find the nearest Florida grocery stores, farms and markets that take SNAP (EBT). Search by town, ZIP code or your location.">
+<title>Florida Food Finder: SNAP stores and food pantries</title>
+<meta name="description" content="Find Florida stores that take SNAP (EBT) and food pantries with the days they give out food. Search by town, ZIP code or your location.">
 <style>
 :root{--bg:#f3f1ea;--card:#fbfaf6;--ink:#2c3a34;--muted:#5d6b64;--line:#dcd9cd;--teal:#2f6f64;--soft:#dfeae4;--clay:#94552f;--claysoft:#f3e5d9;--on:#fbfaf6;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--bg:#1b2320;--card:#232d29;--ink:#e3e9e4;--muted:#a3b2aa;--line:#37443e;--teal:#86c4b4;--soft:#2b3f38;--clay:#e0a981;--claysoft:#40312a;--on:#1b2320}}
@@ -42,15 +42,27 @@ li.s{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:14px 0;bor
 ul.help{padding-left:20px;margin:0}
 ul.help li{margin-bottom:8px}
 footer{padding:26px 18px 48px;margin-top:34px;border-top:1px solid var(--line)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--line);border-radius:14px;padding:4px;margin-top:16px}
+.seg button{border:0;background:transparent;border-radius:11px;min-height:44px;font-weight:650;color:var(--ink)}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--teal)}
+.check{display:flex;gap:10px;align-items:center;min-height:44px}
+.check input{width:22px;height:22px;accent-color:var(--teal);flex:none}
+.when{grid-column:1/-1;margin:4px 0 2px;padding:0;list-style:none}
+.when li{padding:2px 0}
+.when b{color:var(--teal)}
+.links{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 20px}
+.links .go{grid-column:auto}
+.src{grid-column:1/-1;color:var(--muted);font-size:.84rem}
 [hidden]{display:none!important}
 </style>
 </head>
 <body>
 <header>
-  <h1>Florida SNAP Store Finder</h1>
-  <p class="muted">Stores, farms and markets that take SNAP (EBT), nearest first.</p>
+  <h1>Florida Food Finder</h1>
+  <p class="muted">Stores that take SNAP (EBT), and food pantries with the days they give out food. Nearest first.</p>
 </header>
 <main>
+  <div class="seg" role="group" aria-label="What to find"><button type="button" id="mStore" aria-pressed="true">SNAP stores</button><button type="button" id="mPantry" aria-pressed="false">Food pantries</button></div>
   <form id="f">
     <label for="q" hidden>Town or ZIP code</label>
     <input type="text" id="q" list="towns" placeholder="Town or ZIP code" autocomplete="off" aria-label="Town or ZIP code">
@@ -61,6 +73,10 @@ footer{padding:26px 18px 48px;margin-top:34px;border-top:1px solid var(--line)}
   <p class="muted" style="margin-top:8px">Your location stays on your phone. This site does not save or send it.</p>
 
   <fieldset id="types"><legend>Show</legend></fieldset>
+  <div id="pantryOpts" hidden>
+    <fieldset id="days"><legend>Gives out food on</legend></fieldset>
+    <label class="check"><input type="checkbox" id="noDays"> Also show places with no days listed</label>
+  </div>
 
   <div id="msg" role="status" aria-live="polite"></div>
   <ol id="list"></ol>
@@ -71,11 +87,13 @@ footer{padding:26px 18px 48px;margin-top:34px;border-top:1px solid var(--line)}
     <ul class="help">
       <li><a href="https://www.fns.usda.gov/snap/online" target="_blank" rel="noopener">Order groceries online with EBT</a>. Check each store's own website to see if it delivers to you. SNAP pays for the food but not for delivery fees.</li>
       <li>Call <a href="tel:211">211</a> to ask about food pantries, meal delivery and rides near you.</li>
+      <li>In Alachua, Gilchrist, Levy and nearby counties, the <a href="https://breadofthemighty.org/find-food-now/" target="_blank" rel="noopener">Bread of the Mighty food map</a> has the latest pantry hours.</li>
     </ul>
   </section>
 </main>
 <footer class="muted">
   <p>Store list: USDA SNAP retailer data<span id="when"></span>. Distances are straight lines, so the drive is longer. Call before you go: stores can close or change.</p>
+  <p>Pantry list: Data from <a href="https://feedam.org" target="_blank" rel="noopener">Feed America</a>, feedam.org, EIN 92-1761881 (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>), with duplicates removed, times reformatted, and some places near Newberry and Gainesville replaced with details from the food bank or the pantry itself.</p>
   <p>This site is not run by USDA or the State of Florida. Made by Steven Jeanty. See also the <a href="../florida-crops/">Florida Crops Tracker</a>.</p>
 </footer>
 <script>
@@ -89,7 +107,8 @@ const GROUPS=[
   {id:"other",label:"Dollar, drug and other",types:["Other"],on:false}];
 const KIND={"Supermarket":"Supermarket","Super Store":"Large store","Grocery Store":"Grocery store","Farmers and Markets":"Farm or market","Specialty Store":"Specialty food","Convenience Store":"Convenience store","Other":"Dollar, drug or other"};
 const PAGE=15;
-let STORES=[],ZIPS={},TOWNS={},here=null,shown=PAGE;
+const DAY=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],ORD=["","1st","2nd","3rd","4th","5th"];
+let STORES=[],PANTRIES=null,ZIPS={},TOWNS={},here=null,shown=PAGE,mode="store",day="any";
 
 function miles(a,b){const r=x=>x*Math.PI/180,dl=r(b[0]-a[0]),dn=r(b[1]-a[1]);
   const h=Math.sin(dl/2)**2+Math.cos(r(a[0]))*Math.cos(r(b[0]))*Math.sin(dn/2)**2;return 7917.6*Math.asin(Math.sqrt(h))}
@@ -102,8 +121,39 @@ function drawChips(){
   for(const g of GROUPS){const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=g.label;b.setAttribute("aria-pressed",g.on);
     b.onclick=()=>{g.on=!g.on;b.setAttribute("aria-pressed",g.on);shown=PAGE;draw()};$("#types").append(b)}
 }
+const isOn=(slot,date)=>slot[0]===date.getDay()&&(!slot[1]||slot[1].includes(Math.ceil(date.getDate()/7)));
+const opens=p=>day==="any"||(day==="today"?p[8].some(s=>isOn(s,new Date())):p[8].some(s=>s[0]===+day));
+function slotText(s){const d=s[1]?s[1].map(w=>ORD[w]).join(" and ")+" "+DAY[s[0]]+" of the month":DAY[s[0]];return `<b>${esc(d)}</b> ${esc(s[2]||"time not clear, call first")}${s[3]?" ("+esc(s[3])+")":""}`}
+function schedule(p){
+  if(!p[8].length)return "<li>Days not listed. Call before you go.</li>";
+  const s=p[8];
+  if(s.length>=4&&s.every(x=>!x[1]&&!x[3]&&x[2]===s[0][2])&&s.every((x,i)=>!i||x[0]===s[i-1][0]+1))return `<li><b>${DAY[s[0][0]]} to ${DAY[s[s.length-1][0]]}</b> ${esc(s[0][2]||"time not clear, call first")}</li>`;
+  return s.map(x=>`<li>${slotText(x)}</li>`).join("")}
+const monthYear=t=>t?new Date(t+"T12:00:00").toLocaleDateString("en-US",{month:"long",year:"numeric"}):"date unknown";
+function drawPantries(){
+  if(!PANTRIES){say("The pantry list did not load. Reload the page, or call 211.",true);return}
+  const extra=$("#noDays").checked&&day==="any";
+  const rows=PANTRIES.filter(p=>p[8].length?opens(p):extra).map(p=>({p,d:miles(here.at,[p[6],p[7]])})).sort((a,b)=>a.d-b.d);
+  const label=day==="any"?"":day==="today"?" usually open today":" on "+DAY[day]+"s";
+  if(!rows.length){$("#list").innerHTML="";$("#more").hidden=true;say("Nothing listed for that day. Try another day, or call 211.",true);return}
+  $("#msg").innerHTML=`<div class="sum${rows[0].d>15?" far":""}">Nearest food pantry to ${esc(here.name)}${label}<br><b>${esc(rows[0].p[0])}, ${far(rows[0].d)}</b></div><p class="muted">Days and times change, and holidays can close a pantry. Call first.</p>`;
+  $("#list").innerHTML=rows.slice(0,shown).map(({p,d})=>{const addr=[p[1],p[2],("FL "+p[3]).trim()].filter(Boolean).join(", "),q=encodeURIComponent(p[0]+", "+addr),tel=p[4].replace(/\D/g,"");
+    return `<li class="s"><span class="n">${esc(p[0])}</span><span class="d">${far(d)}</span><ul class="when">${schedule(p)}</ul>${p[9]?`<span class="a">${esc(p[9])}</span>`:""}<span class="a">${esc(addr)}</span>
+    <span class="links">${tel.length>=10?`<a class="go" href="tel:${tel}">Call ${esc(p[4])}</a>`:`<a class="go" href="https://www.google.com/search?q=${q}%20phone" target="_blank" rel="noopener">Look up phone</a>`}<a class="go" href="https://www.google.com/maps/dir/?api=1&destination=${q}" target="_blank" rel="noopener" aria-label="Directions to ${esc(p[0])}">Directions</a></span>
+    <span class="src">${esc(p[5])}. Listed by ${esc(p[10])}, ${monthYear(p[11])}.</span></li>`}).join("");
+  $("#more").hidden=rows.length<=shown;
+}
+function drawDays(){
+  const box=$("#days");box.querySelectorAll("button").forEach(b=>b.remove());
+  for(const [v,l] of [["any","Any day"],["today","Today"],...[1,2,3,4,5,6,0].map(n=>[String(n),DAY[n].slice(0,3)])]){const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=l;if(v.length===1)b.setAttribute("aria-label",DAY[v]);b.setAttribute("aria-pressed",String(day===v));
+    b.onclick=()=>{day=v;shown=PAGE;drawDays();draw()};box.append(b)}
+  $("#noDays").disabled=day!=="any";
+}
+function setMode(m){mode=m;shown=PAGE;$("#mStore").setAttribute("aria-pressed",String(m==="store"));$("#mPantry").setAttribute("aria-pressed",String(m==="pantry"));
+  $("#types").hidden=m!=="store";$("#pantryOpts").hidden=m!=="pantry";if(here)draw();else say("")}
 function draw(){
   if(!here||!STORES.length)return;
+  if(mode==="pantry"){drawPantries();return}
   const want=new Set(GROUPS.filter(g=>g.on).flatMap(g=>g.types));
   const rows=STORES.filter(s=>want.has(s[5])).map(s=>({s,d:miles(here.at,[s[6],s[7]])})).sort((a,b)=>a.d-b.d);
   if(!rows.length){$("#list").innerHTML="";$("#more").hidden=true;say("Pick at least one kind of store above.",true);return}
@@ -117,7 +167,7 @@ function draw(){
 }
 function search(text){
   const q=text.trim();if(!q){say("Type a Florida town or ZIP code.",true);return}
-  if(!STORES.length){say("The store list is still loading. Try again in a moment.",true);return}
+  if(!STORES.length){say("The list is still loading. Try again in a moment.",true);return}
   const zip=q.match(/\b\d{5}\b/);
   if(zip){if(!ZIPS[zip[0]]){say(`${esc(zip[0])} is not a Florida ZIP code on our list. Try a town name.`,true);return}
     here={at:ZIPS[zip[0]],name:zip[0]}}
@@ -128,28 +178,29 @@ function search(text){
   shown=PAGE;draw();
 }
 $("#f").onsubmit=e=>{e.preventDefault();$("#q").blur();search($("#q").value)};
+$("#mStore").onclick=()=>setMode("store");$("#mPantry").onclick=()=>setMode("pantry");$("#noDays").onchange=()=>{shown=PAGE;draw()};
 $("#more").onclick=()=>{shown+=PAGE;draw()};
 $("#geo").onclick=()=>{
   if(!navigator.geolocation){say("This browser cannot share a location. Type a town or ZIP code.",true);return}
   say("Finding you...");
   navigator.geolocation.getCurrentPosition(p=>{here={at:[p.coords.latitude,p.coords.longitude],name:"you"};shown=PAGE;
-    if(here.at[0]<24||here.at[0]>31.5||here.at[1]<-88||here.at[1]>-79.5){here=null;$("#list").innerHTML="";$("#more").hidden=true;say("You look to be outside Florida. This list covers Florida only.",true);return}
-    if(!STORES.length){say("The store list is still loading. Try again in a moment.",true);return}
+    if(here.at[0]<24||here.at[0]>31.5||here.at[1]<-88||here.at[1]>-79.5){here=null;$("#list").innerHTML="";$("#more").hidden=true;say("You look to be outside Florida. This site covers Florida only.",true);return}
+    if(!STORES.length){say("The list is still loading. Try again in a moment.",true);return}
     draw()},
     ()=>say("Location is off or blocked. Type a town or ZIP code instead.",true),{timeout:12000,maximumAge:300000});
 };
 async function load(url){const r=await fetch(url);if(!r.ok)throw new Error(url+" "+r.status);return r.json()}
 (async()=>{
-  drawChips();say("Loading stores...");
+  drawChips();drawDays();say("Loading...");
   try{
-    const [d,z]=await Promise.all([load("stores.json"),load("zips.json")]);
-    STORES=d.stores;ZIPS=z;
+    const [d,z,f]=await Promise.all([load("stores.json"),load("zips.json"),load("pantries.json").catch(e=>{console.error(e);return null})]);
+    STORES=d.stores;ZIPS=z;PANTRIES=f&&f.pantries;
     const by={};for(const s of STORES)(by[s[2]]=by[s[2]]||[]).push(s);
     for(const [n,l] of Object.entries(by))TOWNS[n.toLowerCase().replace(/\./g,"").replace(/\bsaint\b/g,"st")]={name:n,n:l.length,at:[median(l.map(s=>s[6])),median(l.map(s=>s[7]))]};
     $("#towns").innerHTML=Object.keys(by).sort().map(n=>`<option value="${esc(n)}">`).join("");
     const w=new Date(d.usda_updated+"T12:00:00");$("#when").textContent=", updated "+w.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"});
     say("");
-    const start=new URLSearchParams(location.search).get("near");if(start){$("#q").value=start;search(start)}
+    const params=new URLSearchParams(location.search),start=params.get("near");if(params.get("show")==="pantries")setMode("pantry");if(start){$("#q").value=start;search(start)}
   }catch(e){console.error(e);say("The store list did not load. Check your connection and reload the page.",true)}
 })();
 </script>
