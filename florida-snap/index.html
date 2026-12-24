@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Florida SNAP Store Finder</title>
+<meta name="description" content="Find the nearest Florida grocery stores, farms and markets that take SNAP (EBT). Search by town, ZIP code or your location.">
+<style>
+:root{--bg:#f3f1ea;--card:#fbfaf6;--ink:#2c3a34;--muted:#5d6b64;--line:#dcd9cd;--teal:#2f6f64;--soft:#dfeae4;--clay:#94552f;--claysoft:#f3e5d9;--on:#fbfaf6;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#1b2320;--card:#232d29;--ink:#e3e9e4;--muted:#a3b2aa;--line:#37443e;--teal:#86c4b4;--soft:#2b3f38;--clay:#e0a981;--claysoft:#40312a;--on:#1b2320}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+main,header,footer{max-width:680px;margin:0 auto;padding:0 18px}
+header{padding-top:26px}
+h1{font-size:1.7rem;line-height:1.2;margin:0 0 6px;text-wrap:balance}
+h2{font-size:1.15rem;margin:34px 0 8px}
+p{margin:0 0 10px}
+a{color:var(--teal)}
+.muted{color:var(--muted);font-size:.92rem}
+form{display:flex;gap:8px;margin:18px 0 10px}
+input[type=text]{flex:1;min-width:0;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 14px;min-height:48px}
+button{font:inherit;color:inherit;cursor:pointer;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:10px 16px}
+.main{background:var(--teal);border-color:var(--teal);color:var(--on);font-weight:650}
+.wide{width:100%}
+:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+fieldset{border:0;padding:0;margin:16px 0 4px;display:flex;flex-wrap:wrap;gap:8px}
+legend{padding:0 0 6px;font-weight:650}
+.chip{min-height:44px;padding:8px 14px;border-radius:999px;font-size:.95rem}
+.chip[aria-pressed=true]{background:var(--soft);border-color:var(--teal);color:var(--teal);font-weight:650}
+.sum{background:var(--soft);border-radius:14px;padding:14px 16px;margin:18px 0 6px}
+.sum b{font-size:1.15rem}
+.sum.far{background:var(--claysoft)}
+ol{list-style:none;margin:0;padding:0}
+li.s{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.n{font-weight:650;overflow-wrap:anywhere}
+.d{font-weight:650;font-variant-numeric:tabular-nums;white-space:nowrap}
+.a{grid-column:1/-1;color:var(--muted);font-size:.94rem}
+.k{color:var(--muted);font-size:.88rem}
+.k.farm{color:var(--teal);font-weight:650}
+.go{display:inline-block;padding:9px 0;grid-column:1/-1}
+.err{background:var(--claysoft);color:var(--ink);border-radius:12px;padding:12px 14px}
+ul.help{padding-left:20px;margin:0}
+ul.help li{margin-bottom:8px}
+footer{padding:26px 18px 48px;margin-top:34px;border-top:1px solid var(--line)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+  <h1>Florida SNAP Store Finder</h1>
+  <p class="muted">Stores, farms and markets that take SNAP (EBT), nearest first.</p>
+</header>
+<main>
+  <form id="f">
+    <label for="q" hidden>Town or ZIP code</label>
+    <input type="text" id="q" list="towns" placeholder="Town or ZIP code" autocomplete="off" aria-label="Town or ZIP code">
+    <datalist id="towns"></datalist>
+    <button class="main" type="submit">Find</button>
+  </form>
+  <button class="wide" id="geo" type="button">Use my location</button>
+  <p class="muted" style="margin-top:8px">Your location stays on your phone. This site does not save or send it.</p>
+
+  <fieldset id="types"><legend>Show</legend></fieldset>
+
+  <div id="msg" role="status" aria-live="polite"></div>
+  <ol id="list"></ol>
+  <button class="wide" id="more" type="button" hidden style="margin-top:14px">Show more</button>
+
+  <section>
+    <h2>No car, or the store is far?</h2>
+    <ul class="help">
+      <li><a href="https://www.fns.usda.gov/snap/online" target="_blank" rel="noopener">Order groceries online with EBT</a>. Check each store's own website to see if it delivers to you. SNAP pays for the food but not for delivery fees.</li>
+      <li>Call <a href="tel:211">211</a> to ask about food pantries, meal delivery and rides near you.</li>
+    </ul>
+  </section>
+</main>
+<footer class="muted">
+  <p>Store list: USDA SNAP retailer data<span id="when"></span>. Distances are straight lines, so the drive is longer. Call before you go: stores can close or change.</p>
+  <p>This site is not run by USDA or the State of Florida. Made by Steven Jeanty. See also the <a href="../florida-crops/">Florida Crops Tracker</a>.</p>
+</footer>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const GROUPS=[
+  {id:"grocery",label:"Grocery stores",types:["Supermarket","Super Store","Grocery Store"],on:true},
+  {id:"farm",label:"Farms and markets",types:["Farmers and Markets"],on:true},
+  {id:"special",label:"Specialty food",types:["Specialty Store"],on:false},
+  {id:"conv",label:"Convenience stores",types:["Convenience Store"],on:false},
+  {id:"other",label:"Dollar, drug and other",types:["Other"],on:false}];
+const KIND={"Supermarket":"Supermarket","Super Store":"Large store","Grocery Store":"Grocery store","Farmers and Markets":"Farm or market","Specialty Store":"Specialty food","Convenience Store":"Convenience store","Other":"Dollar, drug or other"};
+const PAGE=15;
+let STORES=[],ZIPS={},TOWNS={},here=null,shown=PAGE;
+
+function miles(a,b){const r=x=>x*Math.PI/180,dl=r(b[0]-a[0]),dn=r(b[1]-a[1]);
+  const h=Math.sin(dl/2)**2+Math.cos(r(a[0]))*Math.cos(r(b[0]))*Math.sin(dn/2)**2;return 7917.6*Math.asin(Math.sqrt(h))}
+const median=a=>{const s=[...a].sort((x,y)=>x-y);return s[Math.floor(s.length/2)]};
+const say=(t,bad)=>{$("#msg").innerHTML=t?`<p class="${bad?"err":""}">${t}</p>`:""};
+const far=m=>m<0.1?"under 0.1 mi":m<10?m.toFixed(1)+" mi":Math.round(m)+" mi";
+
+function drawChips(){
+  $("#types").querySelectorAll("button").forEach(b=>b.remove());
+  for(const g of GROUPS){const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=g.label;b.setAttribute("aria-pressed",g.on);
+    b.onclick=()=>{g.on=!g.on;b.setAttribute("aria-pressed",g.on);shown=PAGE;draw()};$("#types").append(b)}
+}
+function draw(){
+  if(!here||!STORES.length)return;
+  const want=new Set(GROUPS.filter(g=>g.on).flatMap(g=>g.types));
+  const rows=STORES.filter(s=>want.has(s[5])).map(s=>({s,d:miles(here.at,[s[6],s[7]])})).sort((a,b)=>a.d-b.d);
+  if(!rows.length){$("#list").innerHTML="";$("#more").hidden=true;say("Pick at least one kind of store above.",true);return}
+  const groc=new Set(GROUPS[0].types);let near=Infinity,nearest=null;
+  for(const s of STORES)if(groc.has(s[5])){const d=miles(here.at,[s[6],s[7]]);if(d<near){near=d;nearest=s}}
+  $("#msg").innerHTML=`<div class="sum${near>5?" far":""}">Nearest grocery store to ${esc(here.name)}<br><b>${esc(nearest[0])}, ${far(near)}</b></div>`;
+  $("#list").innerHTML=rows.slice(0,shown).map(({s,d})=>{const addr=`${s[1]}, ${s[2]}, FL ${s[3]}`;
+    return `<li class="s"><span class="n">${esc(s[0])}</span><span class="d">${far(d)}</span><span class="a">${esc(addr)}</span><span class="k${s[5]==="Farmers and Markets"?" farm":""}">${esc(KIND[s[5]]||s[5])}</span>
+    <a class="go" href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(s[0]+", "+addr)}" target="_blank" rel="noopener" aria-label="Directions to ${esc(s[0])}">Directions</a></li>`}).join("");
+  $("#more").hidden=rows.length<=shown;
+}
+function search(text){
+  const q=text.trim();if(!q){say("Type a Florida town or ZIP code.",true);return}
+  if(!STORES.length){say("The store list is still loading. Try again in a moment.",true);return}
+  const zip=q.match(/\b\d{5}\b/);
+  if(zip){if(!ZIPS[zip[0]]){say(`${esc(zip[0])} is not a Florida ZIP code on our list. Try a town name.`,true);return}
+    here={at:ZIPS[zip[0]],name:zip[0]}}
+  else{const k=q.toLowerCase().replace(/,?\s*(fl|florida)\.?$/,"").replace(/\bsaint\b/g,"st").replace(/\./g,"").trim();
+    const hit=TOWNS[k]||Object.entries(TOWNS).filter(([n])=>k.length>2&&n.startsWith(k)).sort((a,b)=>b[1].n-a[1].n).map(x=>x[1])[0];
+    if(!hit){say(`No town called "${esc(q)}" on the list. Check the spelling or use a ZIP code.`,true);return}
+    here={at:hit.at,name:hit.name}}
+  shown=PAGE;draw();
+}
+$("#f").onsubmit=e=>{e.preventDefault();$("#q").blur();search($("#q").value)};
+$("#more").onclick=()=>{shown+=PAGE;draw()};
+$("#geo").onclick=()=>{
+  if(!navigator.geolocation){say("This browser cannot share a location. Type a town or ZIP code.",true);return}
+  say("Finding you...");
+  navigator.geolocation.getCurrentPosition(p=>{here={at:[p.coords.latitude,p.coords.longitude],name:"you"};shown=PAGE;
+    if(here.at[0]<24||here.at[0]>31.5||here.at[1]<-88||here.at[1]>-79.5){here=null;$("#list").innerHTML="";$("#more").hidden=true;say("You look to be outside Florida. This list covers Florida only.",true);return}
+    if(!STORES.length){say("The store list is still loading. Try again in a moment.",true);return}
+    draw()},
+    ()=>say("Location is off or blocked. Type a town or ZIP code instead.",true),{timeout:12000,maximumAge:300000});
+};
+async function load(url){const r=await fetch(url);if(!r.ok)throw new Error(url+" "+r.status);return r.json()}
+(async()=>{
+  drawChips();say("Loading stores...");
+  try{
+    const [d,z]=await Promise.all([load("stores.json"),load("zips.json")]);
+    STORES=d.stores;ZIPS=z;
+    const by={};for(const s of STORES)(by[s[2]]=by[s[2]]||[]).push(s);
+    for(const [n,l] of Object.entries(by))TOWNS[n.toLowerCase().replace(/\./g,"").replace(/\bsaint\b/g,"st")]={name:n,n:l.length,at:[median(l.map(s=>s[6])),median(l.map(s=>s[7]))]};
+    $("#towns").innerHTML=Object.keys(by).sort().map(n=>`<option value="${esc(n)}">`).join("");
+    const w=new Date(d.usda_updated+"T12:00:00");$("#when").textContent=", updated "+w.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"});
+    say("");
+    const start=new URLSearchParams(location.search).get("near");if(start){$("#q").value=start;search(start)}
+  }catch(e){console.error(e);say("The store list did not load. Check your connection and reload the page.",true)}
+})();
+</script>
+</body>
+</html>

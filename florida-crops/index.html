@@ -140,10 +140,12 @@ th{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mu
       <button class="tab" role="tab" id="tab-find" aria-selected="true" aria-controls="p-find">Find crops and farms<small>What is in season, who to call</small></button>
       <button class="tab" role="tab" id="tab-sig" aria-selected="false" aria-controls="p-sig">Price signals<small>Weather and recalls that can move prices</small></button>
       <button class="tab" role="tab" id="tab-deals" aria-selected="false" aria-controls="p-deals">Deals and log<small>Deal log and what to do with a bulk buy</small></button>
+      <button class="tab" role="tab" id="tab-sell" aria-selected="false" aria-controls="p-sell">Places to sell<small>Farm sellers, markets and stores near Newberry</small></button>
     </div>
     <div class="msep">More from Steven</div>
     <a class="mlink" href="https://greenerhealthwny-crypto.github.io/Greenerhealthlinktree/">Link tree</a>
     <a class="mlink" href="https://greenerhealthwny-crypto.github.io/Worldcup/recall/">Recall Radar</a>
+    <a class="mlink" href="https://greenerhealthwny-crypto.github.io/Worldcup/florida-snap/">SNAP Store Finder</a>
   </div>
 </nav>
 </div>
@@ -211,7 +213,7 @@ th{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mu
 
 <!-- ================= TAB 2 ================= -->
 <section class="panel" id="p-sig" role="tabpanel" aria-labelledby="tab-sig" hidden>
-  <div class="warn">These are early-warning flags, not price forecasts. A wet region can mean fewer or later crops, but only a call to a grower or a price report confirms it. Prices are not connected yet (see the last card).</div>
+  <div class="warn">These are early-warning flags, not price forecasts. A wet region can mean fewer or later crops, but only a call to a grower or a price report confirms it. Live wholesale prices are not connected yet, but average store prices are at the bottom.</div>
 
   <div class="card">
     <h2>What to watch right now</h2>
@@ -234,9 +236,31 @@ th{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mu
     <p style="margin:0 0 8px">USDA Market News publishes daily terminal-market prices for watermelon, tomato and most other crops. Its data service needs a free key, and the site could not reach it without one. Once a key is added, this card can show each crop's price against its 4-week average, which is the clearest buy signal.</p>
     <p class="small" style="margin:0">Until then, compare prices by hand at <a href="https://www.ams.usda.gov/market-news/fruits-vegetables" target="_blank" rel="noopener">USDA Market News for fruits and vegetables</a>.</p>
   </div>
+
+  <div class="card" style="margin-top:16px">
+    <h2>Average store prices <span class="small">(USDA, 2023)</span></h2>
+    <p class="small" style="margin-top:0">What shoppers paid per pound for fresh produce, as a US average. Use it as a rough ceiling: the gap between this and a grower's price is your room for fuel, spoilage and profit. Local prices will differ, and these are 2023 prices.</p>
+    <div class="tblwrap" id="retail"></div>
+    <p class="note">Source: <a href="https://www.ers.usda.gov/data-products/fruit-and-vegetable-prices" target="_blank" rel="noopener">USDA Economic Research Service, Fruit and Vegetable Prices</a>. USDA lists no price for cilantro, eggplant, endive, escarole, peanuts or pineberries.</p>
+  </div>
 </section>
 
 <!-- ================= TAB 3 ================= -->
+<!-- ================= PLACES TO SELL ================= -->
+<section class="panel" id="p-sell" role="tabpanel" aria-labelledby="tab-sell" hidden>
+  <div class="controls">
+    <div class="field"><label for="sellkind">Kind of place</label><select id="sellkind">
+      <option value="farm">Farms and markets</option><option value="small">Small grocery stores</option><option value="special">Specialty food stores</option><option value="big">Supermarkets</option><option value="conv">Convenience stores</option><option value="other">Dollar, drug and other</option></select></div>
+    <div class="field"><label for="sellarea">Area</label><select id="sellarea"><option value="near">Within 75 miles</option><option value="all">Everything listed</option></select></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h2 id="sellhead">Places to sell</h2>
+    <p class="small" style="margin-top:0">Leads to call about selling or buying produce, nearest to Newberry first. All of them take SNAP. Being listed does not mean they buy from outside growers, so ask first. Farms and markets cover all of Florida; the other kinds cover Alachua County.</p>
+    <div id="selllist"></div>
+    <p class="note" id="sellnote"></p>
+  </div>
+</section>
+
 <section class="panel" id="p-deals" role="tabpanel" aria-labelledby="tab-deals" hidden>
   <div class="warn">This page does not scan Facebook Marketplace for you. Marketplace needs your login, and a website cannot sign in as you. What it does: one-tap Marketplace searches for each crop in season, and a log that works out your cost per piece and profit. Turn on notifications for a Marketplace search inside Facebook so new listings reach your phone.</div>
 
@@ -284,6 +308,7 @@ th{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mu
 <script src="crops.js"></script>
 <script src="farms.js"></script>
 <script src="geo.js"></script>
+<script src="places.js"></script>
 <script src="ideas.js"></script>
 <script>
 const MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
@@ -316,10 +341,22 @@ function renderCrops(){
   const pick=`<div class="field" style="margin-bottom:10px"><label for="cropsel">Crop</label><select id="cropsel">${opts}</select></div>`;
   $("#crops").innerHTML=pick+(!list.length?'<div class="empty">Nothing matches. Try a longer window.</div>':!sel?'<div class="empty">Pick a crop to see the farms that sell it.</div>':[sel].map(({c,s})=>{
     const strip=MN.map((m,i)=>`<i class="${c.months.includes(i+1)?"on":""} ${win.includes(i+1)&&st.h<12?"win":""}" title="${MFULL[i]}">${m[0]}</i>`).join("");
-    return `<div class="croprow"><button class="crop" data-c="${esc(c.name)}" aria-pressed="${st.crop===c.name}"><span class="em" aria-hidden="true">${c.emoji}</span><span><span class="nm">${esc(c.name)}</span><span class="badge ${s.cls}">${esc(s.txt)}</span></span><span class="strip" aria-hidden="true">${strip}</span></button><button class="btn ghost cheap" data-cheap="${esc(c.name)}">Find cheapest price per lb</button></div>`;
+    return `<div class="croprow"><button class="crop" data-c="${esc(c.name)}" aria-pressed="${st.crop===c.name}"><span class="em" aria-hidden="true">${c.emoji}</span><span><span class="nm">${esc(c.name)}</span><span class="badge ${s.cls}">${esc(s.txt)}</span></span><span class="strip" aria-hidden="true">${strip}</span></button><button class="btn ghost cheap" data-cheap="${esc(c.name)}">Find cheapest price per lb</button></div>${retailLine(c.name)}`;
   }).join(""));
   renderFarms();
 }
+// ---------- average US store prices ----------
+// USDA ERS "Fruit and Vegetable Prices", 2023 retail scanner data, fresh form, dollars per pound (file updated 12/9/2025).
+const RETAIL={"Avocado": [2.26], "Bell Pepper": [1.5, "green"], "Blackberry": [6.83], "Blueberry": [5.13], "Broccoli": [3.02, "heads"], "Cabbage": [0.83, "green"], "Cantaloupe": [0.79], "Carrot": [1.01], "Cauliflower": [2.12, "heads"], "Celery": [1.33], "Collard Greens": [2.48], "Cucumber": [1.09], "Grapefruit": [1.4], "Lettuce": [2.44, "romaine heads"], "Mango": [1.46], "Mushroom": [4.15, "whole"], "Orange": [1.44], "Peach": [2.46], "Potato": [0.92], "Radish": [1.85], "Snap Beans": [2.66, "green beans"], "Spinach": [4.5], "Squash": [1.64, "zucchini"], "Strawberry": [3.08], "Sweet Corn": [2.1], "Tangerine": [1.59, "clementines"], "Tomato": [2.14, "large round"], "Watermelon": [0.41]};
+const RETAIL_URL="https://www.ers.usda.gov/data-products/fruit-and-vegetable-prices";
+function retailLine(n){const r=RETAIL[n];
+  return r?`<p class="note" style="margin:0 0 10px">Average US store price: <b>$${r[0].toFixed(2)} per lb</b>${r[1]?" ("+esc(r[1])+")":""}. Compare it with the grower's price to see your room for profit. <a href="${RETAIL_URL}" target="_blank" rel="noopener">USDA, 2023 prices</a></p>`
+    :`<p class="note" style="margin:0 0 10px">USDA has no average store price for ${esc(n.toLowerCase())}.</p>`}
+function renderRetail(){const el=$("#retail");if(!el)return;
+  const now=new Date().getMonth()+1;
+  const rows=CROPS.filter(c=>RETAIL[c.name]).sort((a,b)=>RETAIL[b.name][0]-RETAIL[a.name][0]);
+  el.innerHTML='<table><thead><tr><th>Crop</th><th>Store price per lb</th><th>In season now</th></tr></thead><tbody>'+rows.map(c=>{const r=RETAIL[c.name];return `<tr><td>${c.emoji} ${esc(c.name)}${r[1]?` <span class="small">(${esc(r[1])})</span>`:""}</td><td><b>$${r[0].toFixed(2)}</b></td><td>${c.months.includes(now)?'<span class="pos">Yes</span>':"No"}</td></tr>`}).join("")+"</tbody></table>"}
+
 function farmMatches(f,win){
   const q=$("#q").value.trim().toLowerCase(), reg=$("#region").value, k=$("#fkind").value;
   if(reg&&f.region!==reg)return false;
@@ -586,15 +623,16 @@ $("#crops").onclick=e=>{const cb=e.target.closest("[data-cheap]");if(cb){st.crop
 $("#copy").onclick=async()=>{try{await navigator.clipboard.writeText($("#msg").value);$("#copied").textContent="Copied"}catch(e){$("#msg").select();$("#copied").textContent="Press copy on your keyboard"}setTimeout(()=>$("#copied").textContent="",2500)};
 $("#hideProc").onchange=renderRecalls;
 $("#dirs").innerHTML=DIRECTORIES.map(d=>`<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.name)}</a> <span class="small">· ${esc(d.note)}</span></li>`).join("");
-const TABNAME={find:"Find crops and farms",sig:"Price signals",deals:"Deals and log"};
+const TABNAME={find:"Find crops and farms",sig:"Price signals",deals:"Deals and log",sell:"Places to sell"};
 function setMenu(open){
   $("#menulist").hidden=!open;$("#menubtn").setAttribute("aria-expanded",String(open));
 }
 function showTab(which){
-  for(const k of ["find","sig","deals"]){$("#p-"+k).hidden=k!==which;$("#tab-"+k).setAttribute("aria-selected",String(k===which))}
+  for(const k of ["find","sig","deals","sell"]){$("#p-"+k).hidden=k!==which;$("#tab-"+k).setAttribute("aria-selected",String(k===which))}
   $("#mlabel").textContent=TABNAME[which];setMenu(false);
   if(which==="sig")loadSignals();
   if(which==="deals")renderDeals();
+  if(which==="sell")renderSell();
 }
 $("#menubtn").onclick=()=>{const o=$("#menulist").hidden;setMenu(o);if(o){const a=$("#menulist [aria-selected=true]")||$("#tab-find");a.focus()}};
 document.addEventListener("click",e=>{if(!e.target.closest(".menu"))setMenu(false)});
@@ -605,9 +643,20 @@ $("#menulist").addEventListener("keydown",e=>{
   else if(e.key==="Escape"){setMenu(false);$("#menubtn").focus()}
 });
 $("#wx").addEventListener("click",e=>{if(e.target.closest("[data-retry]"))retryWeather()});
-$("#tab-find").onclick=()=>showTab("find");$("#tab-sig").onclick=()=>showTab("sig");$("#tab-deals").onclick=()=>showTab("deals");
+$("#tab-find").onclick=()=>showTab("find");$("#tab-sig").onclick=()=>showTab("sig");$("#tab-deals").onclick=()=>showTab("deals");$("#tab-sell").onclick=()=>showTab("sell");
 fillCounties();
 renderCrops();
+renderRetail();
+
+// ---------- places to sell ----------
+function renderSell(){
+  const kind=$("#sellkind").value, all=$("#sellarea").value==="all";
+  const list=SELLPLACES.rows.filter(r=>r[5]===kind).map(r=>({r,d:hav([ORIGIN.lat,ORIGIN.lon],[r[6],r[7]])})).filter(x=>all||x.d<=75).sort((a,b)=>a.d-b.d);
+  $("#sellhead").textContent=$("#sellkind").selectedOptions[0].textContent+" ("+list.length+")";
+  $("#selllist").innerHTML=list.length?list.map(({r,d})=>{const addr=r[1]+", "+r[2]+", FL "+r[3],q=encodeURIComponent(r[0]+", "+addr);
+    return `<div class="farm"><h3>${esc(r[0])}</h3><div class="meta">${esc(addr)} · ${esc(r[4])} County · about ${Math.round(d)} mi</div><div class="actions"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">Map, phone and hours</a></div></div>`}).join(""):'<div class="empty">None in this area. Try "Everything listed".</div>';
+  $("#sellnote").innerHTML=`Source: USDA SNAP retailer list, updated ${esc(SELLPLACES.updated)}. For every SNAP store in Florida, use the <a href="https://greenerhealthwny-crypto.github.io/Worldcup/florida-snap/" target="_blank" rel="noopener">Florida SNAP Store Finder</a>.`}
+$("#sellkind").onchange=renderSell;$("#sellarea").onchange=renderSell;
 
 // ---------- tab 3: deals ----------
 const FOCUS=["Watermelon","Strawberry","Blueberry"];
@@ -743,6 +792,7 @@ function updateQuotes(){
   $("#qcmp").innerHTML=list.length?`<table><thead><tr><th>Vendor</th><th>$ per lb</th><th>Quoted</th><th>Note</th></tr></thead><tbody>${list.map((x,i)=>`<tr><td>${i===0?"<b>Cheapest:</b> ":""}${esc(x.f.name)}</td><td class="${i===0?"pos":""}"><b>${usd(x.p)}</b></td><td>${usd(+x.q.price)} per ${!x.q.unit||x.q.unit==="lb"?"lb":x.q.unit==="each"?"piece":"case"}</td><td>${esc(x.q.note||"")}</td></tr>`).join("")}</tbody></table>`:'<p class="small">No quotes yet. Enter a price above and it shows up here.</p>'}
 if(location.hash==="#signals")showTab("sig");
 if(location.hash==="#deals")showTab("deals");
+if(location.hash==="#sell")showTab("sell");
 </script>
 </body>
 </html>
