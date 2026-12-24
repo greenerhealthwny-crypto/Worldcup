@@ -1,13 +1,43 @@
 {
- "updated": "2026-12-24T06:20:46+00:00",
+ "updated": "2026-12-24T18:54:51+00:00",
  "sources": [
   {
    "name": "FreshPlaza",
    "ok": true,
-   "count": 4
+   "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "IFPA targets contamination prevention and case-level produce traceability",
+   "link": "https://www.freshplaza.com/north-america/article/9905870/ifpa-targets-contamination-prevention-and-case-level-produce-traceability/",
+   "date": "2026-12-24",
+   "summary": "The International Fresh Produce Association (IFPA) has introduced its Food Safety Moonshot, a 10-pillar framework aimed at reducing foodborne illnesses through prevention, infrastructure improvements, data sharing, and supply chain traceability. Speaking to RFD-TV, IFPA's Dr. Max Teplitski said recent…",
+   "topics": [
+    "food_safety"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "Mexican tomato prices surge 58.20% as inflation accelerates",
+   "link": "https://www.freshplaza.com/article/9905859/mexican-tomato-prices-surge-58-20-as-inflation-accelerates/",
+   "date": "2026-12-24",
+   "summary": "Mexico's annual inflation reached 4.68% in early December, up from 3.80% in late November and exceeding the Bloomberg median forecast of 4%, according to the country's statistics agency. Tomatoes were among the main contributors to the increase, with prices rising 58.20% year-on-year. Prices for potatoes…",
+   "topics": [
+    "shortage"
+   ],
+   "source": "FreshPlaza"
+  },
+  {
+   "title": "South Korea declares disaster areas after hail damages 3,425 hectares of crops",
+   "link": "https://www.freshplaza.com/article/9905883/south-korea-declares-disaster-areas-after-hail-damages-3-425-hectares-of-crops/",
+   "date": "2026-12-24",
+   "summary": "South Korea has designated Namwon-eup, Seongsan-eup, and Pyoseon-myeon in Jeju's Seogwipo City as special disaster areas following hail damage on December 6. This marks the country's first special disaster area designation for hail damage. Heavy rainfall, hail, and strong winds damaged 4,412 hectares of…",
+   "topics": [
+    "crop_issue"
+   ],
+   "source": "FreshPlaza"
+  },
   {
    "title": "El Niño flooding raises road freight costs to Paraguay by 16%",
    "link": "https://www.freshplaza.com/north-america/article/9905480/el-nino-flooding-raises-road-freight-costs-to-paraguay-by-16/",
