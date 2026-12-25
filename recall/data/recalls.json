@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:23:14+00:00",
+ "updated": "2026-12-25T18:48:31+00:00",
  "sources": [
   {
    "name": "FDA enforcement reports (openFDA)",
@@ -8,9 +8,8 @@
   },
   {
    "name": "FDA recall announcements (RSS)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 401: Unauthorized"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "USDA FSIS recalls",
@@ -25,6 +24,28 @@
   }
  ],
  "recalls": [
+  {
+   "id": "fdarss-ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce",
+   "source": "FDA",
+   "title": "Ballerina Farm Issues Voluntary Recall on Tomato Relish and Chunky Pear & Apple Sauce Because of Possible Health Risk",
+   "product": "Ballerina Farm Issues Voluntary Recall on Tomato Relish and Chunky Pear & Apple Sauce Because of Possible Health Risk Ballerina Farm of Kamas, Utah is voluntarily recalling all jars of Ballerina Farm Tomato Relish and Chunky Pear & Apple Sauce because they have the potential to be contaminated with Clostridium botulinum, a bacterium that can cause life-threatening illness or death. Consumers are warned not to use t",
+   "reason": "Ballerina Farm Issues Voluntary Recall on Tomato Relish and Chunky Pear & Apple Sauce Because of Possible Health Risk Ballerina Farm of Kamas, Utah is voluntarily recalling all jars of Ballerina Farm Tomato Relish and Chunky Pear & Apple Sauce because they have the potential to be contaminated with Clostridium botulinum, a bacterium that can cause life-threatening illness or death. Consumers are warned not to use t",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "UT"
+   ],
+   "date": "2026-12-24",
+   "reported": "2026-12-24",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
+   "hazards": [
+    "botulism"
+   ],
+   "hazard": "botulism",
+   "food": "tomatoes"
+  },
   {
    "id": "fdarss-church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-d",
    "source": "FDA",
@@ -198,29 +219,6 @@
    ],
    "hazard": "other",
    "food": "berries"
-  },
-  {
-   "id": "fdarss-rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-",
-   "source": "FDA",
-   "title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy",
-   "product": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy December 16, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because all three flavors contain undeclared milk and soy. The Shortcake Dream and Cookies and Cream lots also contain undeclared wheat.",
-   "reason": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy December 16, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because all three flavors contain undeclared milk and soy. The Shortcake Dream and Cookies and Cream lots also contain undeclared wheat.",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "CA"
-   ],
-   "date": "2026-12-16",
-   "reported": "2026-12-16",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
-   "hazards": [
-    "allergen",
-    "labeling"
-   ],
-   "hazard": "allergen",
-   "food": "dairy"
   },
   {
    "id": "fda-H-0264-2027",
@@ -984,6 +982,29 @@
    "food": "spices"
   },
   {
+   "id": "fdarss-rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-",
+   "source": "FDA",
+   "title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy",
+   "product": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy December 16, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because all three flavors contain undeclared milk and soy. The Shortcake Dream and Cookies and Cream lots also contain undeclared wheat.",
+   "reason": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy December 16, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because all three flavors contain undeclared milk and soy. The Shortcake Dream and Cookies and Cream lots also contain undeclared wheat.",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "CA"
+   ],
+   "date": "2026-12-16",
+   "reported": "2026-12-16",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "dairy"
+  },
+  {
    "id": "fdarss-amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared",
    "source": "FDA",
    "title": "Amy’s Kitchen, LLC Recalls Gluten Free Breakfast Tofu Scramble Wrap Due to Undeclared Milk",
@@ -1073,50 +1094,6 @@
    ],
    "hazard": "salmonella",
    "food": "seafood"
-  },
-  {
-   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "source": "FDA",
-   "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar”",
-   "product": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar” Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic p",
-   "reason": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar” Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic p",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "ALL"
-   ],
-   "date": "2026-12-09",
-   "reported": "2026-12-09",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "hazards": [
-    "foreign_material"
-   ],
-   "hazard": "foreign_material",
-   "food": null
-  },
-  {
-   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "source": "FDA",
-   "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby”",
-   "product": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
-   "reason": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "ALL"
-   ],
-   "date": "2026-12-09",
-   "reported": "2026-12-09",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "hazards": [
-    "foreign_material"
-   ],
-   "hazard": "foreign_material",
-   "food": null
   },
   {
    "id": "fda-H-0239-2027",
@@ -1454,6 +1431,50 @@
    "food": "beef"
   },
   {
+   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "source": "FDA",
+   "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby”",
+   "product": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
+   "reason": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-12-09",
+   "reported": "2026-12-09",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "hazards": [
+    "foreign_material"
+   ],
+   "hazard": "foreign_material",
+   "food": null
+  },
+  {
+   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "source": "FDA",
+   "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar”",
+   "product": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar” Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic p",
+   "reason": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar” Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic p",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "ALL"
+   ],
+   "date": "2026-12-09",
+   "reported": "2026-12-09",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "hazards": [
+    "foreign_material"
+   ],
+   "hazard": "foreign_material",
+   "food": null
+  },
+  {
    "id": "fdarss-post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
    "source": "FDA",
    "title": "Post Consumer Brands Recalls Select Cereal Products Due to Potential Health Risk",
@@ -1498,29 +1519,6 @@
    "food": "seafood"
   },
   {
-   "id": "fdarss-blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-me",
-   "source": "FDA",
-   "title": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley",
-   "product": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
-   "reason": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "UT"
-   ],
-   "date": "2026-12-04",
-   "reported": "2026-12-04",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
-   "hazards": [
-    "allergen",
-    "labeling"
-   ],
-   "hazard": "allergen",
-   "food": "grains"
-  },
-  {
    "id": "fdarss-sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-",
    "source": "FDA",
    "title": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix Due to Undeclared Peanut",
@@ -1544,24 +1542,27 @@
    "food": "peanuts"
   },
   {
-   "id": "fdarss-raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+   "id": "fdarss-blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-me",
    "source": "FDA",
-   "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
-   "product": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning. Amanita muscaria, also known as fly agaric, contains muscimol, iboteni",
-   "reason": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning. Amanita muscaria, also known as fly agaric, contains muscimol, iboteni",
+   "title": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley",
+   "product": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
+   "reason": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
    "firm": null,
    "classification": "Press release",
    "status": "Announced",
    "distribution": "",
-   "states": [],
-   "date": "2026-12-03",
-   "reported": "2026-12-03",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
-   "hazards": [
-    "other"
+   "states": [
+    "UT"
    ],
-   "hazard": "other",
-   "food": null
+   "date": "2026-12-04",
+   "reported": "2026-12-04",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "grains"
   },
   {
    "id": "fda-H-0232-2027",
