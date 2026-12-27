@@ -7,7 +7,7 @@ GEOCODER = "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress"
 LOCAL_CHECKED = "2026-12-24"
 KINDS = {"food_pantry": "Food pantry", "food_bank": "Food bank", "soup_kitchen": "Hot meals", "mobile_pantry": "Mobile pantry"}
 DAYS = {"sun": 0, "mon": 1, "tue": 2, "wed": 3, "thu": 4, "fri": 5, "sat": 6}
-NOT_A_PANTRY = re.compile(r"\bWIC\b|Public Schools|Auto Sales|Red Cross", re.I)
+NOT_A_PANTRY = re.compile(r"\bWIC\b|Public Schools|Auto Sales|Red Cross|^Bread of the Mighty", re.I)  # Bread of the Mighty: its warehouse gives out no groceries
 MIN_EXPECTED = 2000
 
 def get_json(url, params):
