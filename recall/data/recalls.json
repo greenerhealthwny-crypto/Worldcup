@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:53:54+00:00",
+ "updated": "2026-12-28T22:38:48+00:00",
  "sources": [
   {
    "name": "FDA enforcement reports (openFDA)",
@@ -153,6 +153,28 @@
    ],
    "hazard": "allergen",
    "food": "tree_nuts"
+  },
+  {
+   "id": "fdarss-superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-di",
+   "source": "FDA",
+   "title": "Superior Foods Company Issues Allergy Alert on Undeclared Egg in Hy-Vee Brand Ranch Dip",
+   "product": "Superior Foods Company Issues Allergy Alert on Undeclared Egg in Hy-Vee Brand Ranch Dip KENTWOOD, Mich. — Superior Foods Company is voluntarily recalling a specific production lot of Hy-Vee brand 11 oz. Ranch Dip because certain packages contain undeclared egg. People who have an allergy or severe sensitivity to egg run the risk of a serious or life-threatening allergic reaction if the",
+   "reason": "Superior Foods Company Issues Allergy Alert on Undeclared Egg in Hy-Vee Brand Ranch Dip KENTWOOD, Mich. — Superior Foods Company is voluntarily recalling a specific production lot of Hy-Vee brand 11 oz. Ranch Dip because certain packages contain undeclared egg. People who have an allergy or severe sensitivity to egg run the risk of a serious or life-threatening allergic reaction if the",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [],
+   "date": "2026-12-22",
+   "reported": "2026-12-22",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip",
+   "hazards": [
+    "allergen",
+    "foreign_material",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "eggs"
   },
   {
    "id": "fdarss-kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-le",
@@ -1537,29 +1559,6 @@
    ],
    "hazard": "salmonella",
    "food": "seafood"
-  },
-  {
-   "id": "fdarss-sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-",
-   "source": "FDA",
-   "title": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix Due to Undeclared Peanut",
-   "product": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix Due to Undeclared Peanut Sunflower Food Company of Lenexa, Kansas is recalling 96 units of Rabbit Creek brand Butterscotch Cookie Mix because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions if they cons",
-   "reason": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix Due to Undeclared Peanut Sunflower Food Company of Lenexa, Kansas is recalling 96 units of Rabbit Creek brand Butterscotch Cookie Mix because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions if they cons",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "KS"
-   ],
-   "date": "2026-12-04",
-   "reported": "2026-12-04",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
-   "hazards": [
-    "allergen",
-    "labeling"
-   ],
-   "hazard": "allergen",
-   "food": "peanuts"
   },
   {
    "id": "fda-H-0232-2027",
