@@ -93,7 +93,7 @@ footer{padding:26px 18px 48px;margin-top:34px;border-top:1px solid var(--line)}
 </main>
 <footer class="muted">
   <p>Store list: USDA SNAP retailer data<span id="when"></span>. Distances are straight lines, so the drive is longer. Call before you go: stores can close or change.</p>
-  <p>Pantry list: Data from <a href="https://feedam.org" target="_blank" rel="noopener">Feed America</a>, feedam.org, EIN 92-1761881 (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>), with duplicates removed, times reformatted, and some places near Newberry and Gainesville replaced with details from the food bank or the pantry itself.</p>
+  <p>Pantry list: Data from <a href="https://feedam.org" target="_blank" rel="noopener">Feed America</a>, feedam.org, EIN 92-1761881 (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>), with duplicates removed, times reformatted, and many places in and around Alachua County replaced with details from the food bank or the pantry itself.</p>
   <p>This site is not run by USDA or the State of Florida. Made by Steven Jeanty. See also the <a href="../florida-crops/">Florida Crops Tracker</a>.</p>
 </footer>
 <script>
@@ -121,9 +121,11 @@ function drawChips(){
   for(const g of GROUPS){const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=g.label;b.setAttribute("aria-pressed",g.on);
     b.onclick=()=>{g.on=!g.on;b.setAttribute("aria-pressed",g.on);shown=PAGE;draw()};$("#types").append(b)}
 }
-const isOn=(slot,date)=>slot[0]===date.getDay()&&(!slot[1]||slot[1].includes(Math.ceil(date.getDate()/7)));
+// slot[1] is 0 for every week, or a list of weeks of the month; -1 means the last one
+const isLast=date=>new Date(date.getFullYear(),date.getMonth(),date.getDate()+7).getMonth()!==date.getMonth();
+const isOn=(slot,date)=>slot[0]===date.getDay()&&(!slot[1]||slot[1].includes(Math.ceil(date.getDate()/7))||(slot[1].includes(-1)&&isLast(date)));
 const opens=p=>day==="any"||(day==="today"?p[8].some(s=>isOn(s,new Date())):p[8].some(s=>s[0]===+day));
-function slotText(s){const d=s[1]?s[1].map(w=>ORD[w]).join(" and ")+" "+DAY[s[0]]+" of the month":DAY[s[0]];return `<b>${esc(d)}</b> ${esc(s[2]||"time not clear, call first")}${s[3]?" ("+esc(s[3])+")":""}`}
+function slotText(s){const d=s[1]?s[1].map(w=>w===-1?"Last":ORD[w]).join(s[1].length>2?", ":" and ")+" "+DAY[s[0]]+" of the month":DAY[s[0]];return `<b>${esc(d)}</b> ${esc(s[2]||"time not clear, call first")}${s[3]?" ("+esc(s[3])+")":""}`}
 function schedule(p){
   if(!p[8].length)return "<li>Days not listed. Call before you go.</li>";
   const s=p[8];
@@ -134,7 +136,7 @@ function drawPantries(){
   if(!PANTRIES){say("The pantry list did not load. Reload the page, or call 211.",true);return}
   const extra=$("#noDays").checked&&day==="any";
   const rows=PANTRIES.filter(p=>p[8].length?opens(p):extra).map(p=>({p,d:miles(here.at,[p[6],p[7]])})).sort((a,b)=>a.d-b.d);
-  const label=day==="any"?"":day==="today"?" usually open today":" on "+DAY[day]+"s";
+  const label=day==="any"?"":day==="today"?" usually open today":" on some or all "+DAY[day]+"s";
   if(!rows.length){$("#list").innerHTML="";$("#more").hidden=true;say("Nothing listed for that day. Try another day, or call 211.",true);return}
   $("#msg").innerHTML=`<div class="sum${rows[0].d>15?" far":""}">Nearest food pantry to ${esc(here.name)}${label}<br><b>${esc(rows[0].p[0])}, ${far(rows[0].d)}</b></div><p class="muted">Days and times change, and holidays can close a pantry. Call first.</p>`;
   $("#list").innerHTML=rows.slice(0,shown).map(({p,d})=>{const addr=[p[1],p[2],("FL "+p[3]).trim()].filter(Boolean).join(", "),q=encodeURIComponent(p[0]+", "+addr),tel=p[4].replace(/\D/g,"");
