@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:38:48+00:00",
+ "updated": "2026-12-29T20:07:06+00:00",
  "sources": [
   {
    "name": "FDA enforcement reports (openFDA)",
@@ -24,6 +24,28 @@
   }
  ],
  "recalls": [
+  {
+   "id": "fdarss-south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+   "source": "FDA",
+   "title": "South Asian Food Inc. Issues Alert on Uneviscerated “Dry Silver Pomfret”",
+   "product": "South Asian Food Inc. Issues Alert on Uneviscerated “Dry Silver Pomfret” South Asian Food Inc. of Maspeth, NY, is recalling its 200gm packages of “Dry Silver Pomfret” because the product was found to be uneviscerated.",
+   "reason": "South Asian Food Inc. Issues Alert on Uneviscerated “Dry Silver Pomfret” South Asian Food Inc. of Maspeth, NY, is recalling its 200gm packages of “Dry Silver Pomfret” because the product was found to be uneviscerated.",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "NY"
+   ],
+   "date": "2026-12-28",
+   "reported": "2026-12-28",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+   "hazards": [
+    "other"
+   ],
+   "hazard": "other",
+   "food": null
+  },
   {
    "id": "fdarss-ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce",
    "source": "FDA",
@@ -1537,28 +1559,6 @@
    ],
    "hazard": "foreign_material",
    "food": "grains"
-  },
-  {
-   "id": "fdarss-iyasa-holistics-llc-recalls-8-oz-organic-neem-leaf-powder-lot-no-25247-due-possi",
-   "source": "FDA",
-   "title": "Iyasa Holistics LLC Recalls 8 oz Organic Neem Leaf Powder (Lot No. 25247) Due to Possible Salmonella Health Risk",
-   "product": "Iyasa Holistics LLC Recalls 8 oz Organic Neem Leaf Powder (Lot No. 25247) Due to Possible Salmonella Health Risk Iyasa Holistics LLC of Mechanicsburg, PA is voluntarily recalling its 8 oz packages of Organic Neem Leaf Powder, Lot No. 25247, because it has the potential to be contaminated with Salmonella",
-   "reason": "Iyasa Holistics LLC Recalls 8 oz Organic Neem Leaf Powder (Lot No. 25247) Due to Possible Salmonella Health Risk Iyasa Holistics LLC of Mechanicsburg, PA is voluntarily recalling its 8 oz packages of Organic Neem Leaf Powder, Lot No. 25247, because it has the potential to be contaminated with Salmonella",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "PA"
-   ],
-   "date": "2026-12-05",
-   "reported": "2026-12-05",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/iyasa-holistics-llc-recalls-8-oz-organic-neem-leaf-powder-lot-no-25247-due-possible-salmonella",
-   "hazards": [
-    "salmonella"
-   ],
-   "hazard": "salmonella",
-   "food": "seafood"
   },
   {
    "id": "fda-H-0232-2027",
