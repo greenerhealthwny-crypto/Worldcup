@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:46:44+00:00",
+ "updated": "2026-12-30T19:41:25+00:00",
  "sources": [
   {
    "name": "FDA enforcement reports (openFDA)",
@@ -8,9 +8,8 @@
   },
   {
    "name": "FDA recall announcements (RSS)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "USDA FSIS recalls",
@@ -25,6 +24,29 @@
   }
  ],
  "recalls": [
+  {
+   "id": "fdarss-original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-all",
+   "source": "FDA",
+   "title": "The Original Sandwich King Issues a Voluntary Recall Due to Undeclared Sesame and Egg Allergens",
+   "product": "The Original Sandwich King Issues a Voluntary Recall Due to Undeclared Sesame and Egg Allergens Chagrin Falls, Ohio (December 28, 2026) – The Original Sandwich King is voluntarily recalling its wholesale subs and sandwiches, sold individually, due to undeclared sesame and egg allergens. This recall has been initiated because the ingredient labels did not state the sesame in the sub rolls or th",
+   "reason": "The Original Sandwich King Issues a Voluntary Recall Due to Undeclared Sesame and Egg Allergens Chagrin Falls, Ohio (December 28, 2026) – The Original Sandwich King is voluntarily recalling its wholesale subs and sandwiches, sold individually, due to undeclared sesame and egg allergens. This recall has been initiated because the ingredient labels did not state the sesame in the sub rolls or th",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "OH"
+   ],
+   "date": "2026-12-29",
+   "reported": "2026-12-29",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "eggs"
+  },
   {
    "id": "fdarss-south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
    "source": "FDA",
@@ -46,6 +68,26 @@
    ],
    "hazard": "other",
    "food": null
+  },
+  {
+   "id": "fdarss-novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-possible-healt",
+   "source": "FDA",
+   "title": "Novacab S.A.P.I. de C.V. Expands Recalls of Multiple Cake Products Because of Possible Health Risk",
+   "product": "Novacab S.A.P.I. de C.V. Expands Recalls of Multiple Cake Products Because of Possible Health Risk Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is expanding its previously announced recall (originally issued on December 3, 2026) of multiple cake products to include two additional lot codes: L12086 and L12096, because the products have the potential to be contaminated with Listeria monocyto",
+   "reason": "Novacab S.A.P.I. de C.V. Expands Recalls of Multiple Cake Products Because of Possible Health Risk Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is expanding its previously announced recall (originally issued on December 3, 2026) of multiple cake products to include two additional lot codes: L12086 and L12096, because the products have the potential to be contaminated with Listeria monocyto",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [],
+   "date": "2026-12-28",
+   "reported": "2026-12-28",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-possible-health-risk",
+   "hazards": [
+    "listeria"
+   ],
+   "hazard": "listeria",
+   "food": "seafood"
   },
   {
    "id": "fdarss-ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce",
@@ -284,29 +326,6 @@
    ],
    "hazard": "other",
    "food": "berries"
-  },
-  {
-   "id": "fdarss-rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-",
-   "source": "FDA",
-   "title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy",
-   "product": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy December 16, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because all three flavors contain undeclared milk and soy. The Shortcake Dream and Cookies and Cream lots also contain undeclared wheat.",
-   "reason": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy December 16, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because all three flavors contain undeclared milk and soy. The Shortcake Dream and Cookies and Cream lots also contain undeclared wheat.",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "CA"
-   ],
-   "date": "2026-12-16",
-   "reported": "2026-12-16",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
-   "hazards": [
-    "allergen",
-    "labeling"
-   ],
-   "hazard": "allergen",
-   "food": "dairy"
   },
   {
    "id": "fda-H-0264-2027",
@@ -1070,6 +1089,29 @@
    "food": "spices"
   },
   {
+   "id": "fdarss-rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-",
+   "source": "FDA",
+   "title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy",
+   "product": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy December 16, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because all three flavors contain undeclared milk and soy. The Shortcake Dream and Cookies and Cream lots also contain undeclared wheat.",
+   "reason": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy December 16, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because all three flavors contain undeclared milk and soy. The Shortcake Dream and Cookies and Cream lots also contain undeclared wheat.",
+   "firm": null,
+   "classification": "Press release",
+   "status": "Announced",
+   "distribution": "",
+   "states": [
+    "CA"
+   ],
+   "date": "2026-12-16",
+   "reported": "2026-12-16",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
+   "hazards": [
+    "allergen",
+    "labeling"
+   ],
+   "hazard": "allergen",
+   "food": "dairy"
+  },
+  {
    "id": "fdarss-amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared",
    "source": "FDA",
    "title": "Amy’s Kitchen, LLC Recalls Gluten Free Breakfast Tofu Scramble Wrap Due to Undeclared Milk",
@@ -1159,50 +1201,6 @@
    ],
    "hazard": "salmonella",
    "food": "seafood"
-  },
-  {
-   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "source": "FDA",
-   "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar”",
-   "product": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar” Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic p",
-   "reason": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar” Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic p",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "ALL"
-   ],
-   "date": "2026-12-09",
-   "reported": "2026-12-09",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "hazards": [
-    "foreign_material"
-   ],
-   "hazard": "foreign_material",
-   "food": null
-  },
-  {
-   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "source": "FDA",
-   "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby”",
-   "product": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
-   "reason": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby” Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
-   "firm": null,
-   "classification": "Press release",
-   "status": "Announced",
-   "distribution": "",
-   "states": [
-    "ALL"
-   ],
-   "date": "2026-12-09",
-   "reported": "2026-12-09",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "hazards": [
-    "foreign_material"
-   ],
-   "hazard": "foreign_material",
-   "food": null
   },
   {
    "id": "fda-H-0239-2027",
@@ -1540,26 +1538,26 @@
    "food": "beef"
   },
   {
-   "id": "fdarss-post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
+   "id": "fdarss-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
    "source": "FDA",
-   "title": "Post Consumer Brands Recalls Select Cereal Products Due to Potential Health Risk",
-   "product": "Post Consumer Brands Recalls Select Cereal Products Due to Potential Health Risk LAKEVILLE, Minn., December 4, 2026 -- Post Consumer Brands (Post), Lakeville, MN, is initiating a voluntary recall of the cereal products outlined below due to a potential choking hazard.",
-   "reason": "Post Consumer Brands Recalls Select Cereal Products Due to Potential Health Risk LAKEVILLE, Minn., December 4, 2026 -- Post Consumer Brands (Post), Lakeville, MN, is initiating a voluntary recall of the cereal products outlined below due to a potential choking hazard.",
+   "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar”",
+   "product": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar” Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic p",
+   "reason": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar” Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic p",
    "firm": null,
    "classification": "Press release",
    "status": "Announced",
    "distribution": "",
    "states": [
-    "MN"
+    "ALL"
    ],
-   "date": "2026-12-07",
-   "reported": "2026-12-07",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
+   "date": "2026-12-09",
+   "reported": "2026-12-09",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
    "hazards": [
     "foreign_material"
    ],
    "hazard": "foreign_material",
-   "food": "grains"
+   "food": null
   },
   {
    "id": "fda-H-0232-2027",
